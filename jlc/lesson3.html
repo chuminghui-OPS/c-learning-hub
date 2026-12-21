@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0Y1JV7MKYT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0Y1JV7MKYT');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>嘉立创使用三：PCB布线与布局教程 · 嘉立创 EDA 教程</title>
+  <meta name="description" content="嘉立创使用三：PCB布线与布局教程" />
+  <link rel="stylesheet" href="jlc.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录">☰</button>
+    <a class="book-brand" href="index.html">嘉立创 EDA 教程</a>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar">
+      <nav class="side-nav">
+        <div class="side-label">教程目录</div>
+        <a class="side-link" href="index.html">学习首页</a>
+        <a class="side-link " href="lesson1.html">
+          <span class="num">01</span> 电子元件基础与指南
+        </a>
+        <a class="side-link " href="lesson2.html">
+          <span class="num">02</span> 如何绘制原理图
+        </a>
+        <a class="side-link active" href="lesson3.html">
+          <span class="num">03</span> PCB 布线与布局
+        </a>
+      </nav>
+    </aside>
+    <main class="book-main" id="main">
+      <article class="prose">
+        <h1>嘉立创使用三：PCB布线与布局教程</h1>
+        <p>‌单片机（Single Chip Microcomputer）‌，也称为单片微控制器，是一种将中央处理器（CPU）、随机存取存储器（RAM）、只读存储器（ROM）、输入/输出端口（I/O）等主要计算机功能部件集成在一块集成电路芯片上的微型计算机。这种芯片通常具有数据处理能力，并且可以集成多种外围设备如定时器、中断系统等，形成一个完整的微型计算机系统。‌</p>
+
+        <h3>第一部分：转换原理图到PCB</h3>
+        <img src="images/lesson3_slide2_1.jpg" alt="第一部分：转换原理图到PCB" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide2_2.jpg" alt="第一部分：转换原理图到PCB" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide2_3.jpg" alt="第一部分：转换原理图到PCB" class="content-img" loading="lazy" />
+
+        <h3>第一部分：转换原理图到PCB</h3>
+        <p>效果图:</p>
+        <img src="images/lesson3_slide3_1.jpg" alt="第一部分：转换原理图到PCB" class="content-img" loading="lazy" />
+
+        <h3>第二部分：板框放置</h3>
+        <img src="images/lesson3_slide4_1.jpg" alt="第二部分：板框放置" class="content-img" loading="lazy" />
+
+        <h3>第二部分：板框放置</h3>
+        <img src="images/lesson3_slide5_1.jpg" alt="第二部分：板框放置" class="content-img" loading="lazy" />
+        <p>77.4</p>
+        <ul>
+          <li>6</li>
+        </ul>
+        <p>77.4</p>
+          <li>7.4</li>
+        </ul>
+        <p>第二部分：板框放置</p>
+        <img src="images/lesson3_slide6_1.jpg" alt="过孔大小：
+外直径：4
+内直径：3
+
+四个过孔的位置参数：
+2.6
+-2.6
+
+
+2.6
+-37.4" class="content-img" loading="lazy" />
+
+        <h3>第二部分：板框放置</h3>
+        <p>效果图:</p>
+        <img src="images/lesson3_slide7_1.jpg" alt="第二部分：板框放置" class="content-img" loading="lazy" />
+
+        <h3>第三部分：PCB预布局</h3>
+        <img src="images/lesson3_slide8_1.jpg" alt="第三部分：PCB预布局" class="content-img" loading="lazy" />
+
+        <h3>第三部分：PCB预布局</h3>
+        <img src="images/lesson3_slide9_1.jpg" alt="第三部分：PCB预布局" class="content-img" loading="lazy" />
+
+        <h3>第三部分：PCB预布局</h3>
+        <p>效果图:</p>
+        <img src="images/lesson3_slide10_1.jpg" alt="第三部分：PCB预布局" class="content-img" loading="lazy" />
+
+        <h2 id="section1">第四部分：元器件放置(电源电路)</h2>
+        <p>放置元器件自由度很高！规则不多</p>
+        <p>规则一:电流经过滤波电容要先大后小</p>
+        <p>c1c2c3c4都是滤波电容，电流要按照先大后小的顺序经过</p>
+        <p>c2&gt;c1</p>
+        <p>c3&gt;c4</p>
+        <p>图中白色的箭头是电流经过的方向，所以电容摆放有一定的顺序</p>
+        <p>规则二:接口要在板子的边缘放置</p>
+        <p>方便接口的使用</p>
+        <img src="images/lesson3_slide11_1.jpg" alt="第四部分：元器件放置(电源电路)" class="content-img" loading="lazy" />
+
+        <h2 id="section2">第四部分：元器件放置(电源电路)</h2>
+        <p>左键框选多个元器件,点击右上角垂直等距分布</p>
+        <p>目的是为了审美好看,节约空间</p>
+        <img src="images/lesson3_slide12_1.jpg" alt="第四部分：元器件放置(电源电路)" class="content-img" loading="lazy" />
+
+        <h2 id="section3">第四部分：元器件放置(电源电路)</h2>
+        <p>效果图:</p>
+        <img src="images/lesson3_slide13_1.jpg" alt="第四部分：元器件放置(电源电路)" class="content-img" loading="lazy" />
+
+        <h2 id="section4">第四部分：元器件放置(芯片和排针)</h2>
+        <p>芯片放在板子正中央,排针放在合适的位置</p>
+        <img src="images/lesson3_slide14_1.jpg" alt="第四部分：元器件放置(芯片和排针)" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide14_2.jpg" alt="第四部分：元器件放置(芯片和排针)" class="content-img" loading="lazy" />
+        <p>第四部分：元器件放置(晶振电路)</p>
+        <img src="images/lesson3_slide15_1.jpg" alt="重点:晶振电路靠近芯片的时钟引脚,并且要对称放置
+
+晶振电路会产生12MHZ的高频信号,如果线路不等长可能导致芯片运行时不够精确,甚至产生干扰" class="content-img" loading="lazy" />
+
+        <h2 id="section5">第四部分：元器件放置(上拉电阻)</h2>
+        <img src="images/lesson3_slide16_1.jpg" alt="第四部分：元器件放置(上拉电阻)" class="content-img" loading="lazy" />
+
+        <h2 id="section6">第四部分：元器件放置(上拉电阻)</h2>
+        <ul>
+          <li>挪动电阻,选择水平等距分布对齐</li>
+          <li>让相应引脚朝上,方便布线</li>
+        </ul>
+        <img src="images/lesson3_slide17_1.jpg" alt="第四部分：元器件放置(上拉电阻)" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide17_2.jpg" alt="第四部分：元器件放置(上拉电阻)" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide17_3.jpg" alt="第四部分：元器件放置(上拉电阻)" class="content-img" loading="lazy" />
+
+        <h3>按键电路,LED电路,复位电路放置
+
+
+就近原则放置
+距离相应的芯片引脚更近,减少布线长度和复杂度</h3>
+        <p>第四部分：元器件放置(其他电路元件)</p>
+        <img src="images/lesson3_slide18_1.jpg" alt="按键电路,LED电路,复位电路放置
+
+
+就近原则放置
+距离相应的芯片引脚更近,减少布线长度和复杂度" class="content-img" loading="lazy" />
+
+        <h2 id="section7">修改丝印
+保证贴片电阻电容丝印清晰,方便焊接的时候辨认</h2>
+        <p>第五部分：丝印调整</p>
+        <img src="images/lesson3_slide19_1.jpg" alt="修改丝印
+保证贴片电阻电容丝印清晰,方便焊接的时候辨认" class="content-img" loading="lazy" />
+
+        <h3>方便辨认的type-c,开关等等元器件的丝印可以删除,以节省空间,让界面更加整洁.</h3>
+        <p>第五部分：丝印调整</p>
+        <img src="images/lesson3_slide20_1.jpg" alt="方便辨认的type-c,开关等等元器件的丝印可以删除,以节省空间,让界面更加整洁." class="content-img" loading="lazy" />
+
+        <h2 id="section8">第五部分：丝印调整</h2>
+        <p>效果图:</p>
+        <img src="images/lesson3_slide21_1.jpg" alt="第五部分：丝印调整" class="content-img" loading="lazy" />
+
+        <h3>1.禁止90度角或者锐角,推荐135°
+如果有高频信号阻抗不连续会导致产生电磁干扰</h3>
+        <ul>
+          <li>先经过滤波电容(绿波电龙)</li>
+        </ul>
+        <p>第六部分：PCB布线</p>
+        </ul>
+        <p>多电容并联的时候,小电容更靠近芯片电源引脚</p>
+        <img src="images/lesson3_slide22_1.jpg" alt="1.禁止90度角或者锐角,推荐135°
+如果有高频信号阻抗不连续会导致产生电磁干扰" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide22_2.jpg" alt="1.禁止90度角或者锐角,推荐135°
+如果有高频信号阻抗不连续会导致产生电磁干扰" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide22_3.jpg" alt="1.禁止90度角或者锐角,推荐135°
+如果有高频信号阻抗不连续会导致产生电磁干扰" class="content-img" loading="lazy" />
+
+        <h3>第六部分：PCB布线</h3>
+        <img src="images/lesson3_slide23_1.jpg" alt="第六部分：PCB布线" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide23_2.jpg" alt="第六部分：PCB布线" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide23_3.jpg" alt="第六部分：PCB布线" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide23_4.jpg" alt="第六部分：PCB布线" class="content-img" loading="lazy" />
+
+        <h3>第六部分：PCB布线</h3>
+        <ul>
+          <li>修改单位为mil</li>
+          <li>选择单路布线,或者按Alt+W</li>
+        </ul>
+        <img src="images/lesson3_slide24_1.jpg" alt="第六部分：PCB布线" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide24_2.jpg" alt="第六部分：PCB布线" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide24_3.jpg" alt="第六部分：PCB布线" class="content-img" loading="lazy" />
+
+        <h2 id="section9">正确:从小头出发</h2>
+        <p>错误:侧面布线会产生两个直角</p>
+        <p>第六部分：PCB布线</p>
+        <img src="images/lesson3_slide25_1.jpg" alt="正确:从小头出发" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide25_2.jpg" alt="正确:从小头出发" class="content-img" loading="lazy" />
+
+        <h2 id="section10">拥堵,布线放不开了</h2>
+        <p>删除这两条线路,重新放置按键,旋转,给布线让路</p>
+        <p>第六部分：PCB布线</p>
+        <p>布线的时候可以调整元器件的摆放</p>
+        <img src="images/lesson3_slide26_1.jpg" alt="拥堵,布线放不开了" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide26_2.jpg" alt="拥堵,布线放不开了" class="content-img" loading="lazy" />
+        <p>第六部分：PCB布线(底层布线)</p>
+        <img src="images/lesson3_slide27_1.jpg" alt="连接复位电路,连接两侧排针.
+
+底层布线
+有阻挡无法布线时,点击鼠标,然后选择底层(或者Alt+B),在底层布线
+
+排针是贯通两侧的,所以可以直接在底层连接" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide27_2.jpg" alt="连接复位电路,连接两侧排针.
+
+底层布线
+有阻挡无法布线时,点击鼠标,然后选择底层(或者Alt+B),在底层布线
+
+排针是贯通两侧的,所以可以直接在底层连接" class="content-img" loading="lazy" />
+
+        <h3>第六部分：PCB布线(晶振电路)</h3>
+        <ul>
+          <li>差分对布线晶振电路(等长)</li>
+          <li>选择XTAL1和XTAL2芯片引脚</li>
+        </ul>
+        <img src="images/lesson3_slide28_1.jpg" alt="第六部分：PCB布线(晶振电路)" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide28_2.jpg" alt="第六部分：PCB布线(晶振电路)" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide28_3.jpg" alt="第六部分：PCB布线(晶振电路)" class="content-img" loading="lazy" />
+
+        <h2 id="section11">3.调整布线长度
+
+差分对误差小于10mil</h2>
+        <p>4.放置过孔</p>
+        <p>5.点击TAB,修改过孔大小</p>
+        <p>网络选择GND</p>
+        <p>第六部分：PCB布线(晶振电路)</p>
+        <img src="images/lesson3_slide29_1.jpg" alt="3.调整布线长度
+
+差分对误差小于10mil" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide29_2.jpg" alt="3.调整布线长度
+
+差分对误差小于10mil" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide29_3.jpg" alt="3.调整布线长度
+
+差分对误差小于10mil" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide29_4.jpg" alt="3.调整布线长度
+
+差分对误差小于10mil" class="content-img" loading="lazy" />
+
+        <h2 id="section12">6.放置一圈过孔(等间距放置, 没有什么要求)</h2>
+        <p>7.用20mil布线将周围地过孔连接起来</p>
+        <p>第六部分：PCB布线(晶振电路)</p>
+        <img src="images/lesson3_slide30_1.jpg" alt="6.放置一圈过孔(等间距放置, 没有什么要求)" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide30_2.jpg" alt="6.放置一圈过孔(等间距放置, 没有什么要求)" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide30_3.jpg" alt="6.放置一圈过孔(等间距放置, 没有什么要求)" class="content-img" loading="lazy" />
+
+        <h2 id="section13">8.晶振区域放置禁止布线层多边形</h2>
+        <p>效果图:</p>
+        <p>完成后回车</p>
+        <p>选择多层和铺铜</p>
+        <p>第六部分：PCB布线(晶振电路)</p>
+        <img src="images/lesson3_slide31_1.jpg" alt="8.晶振区域放置禁止布线层多边形" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide31_2.jpg" alt="8.晶振区域放置禁止布线层多边形" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide31_3.jpg" alt="8.晶振区域放置禁止布线层多边形" class="content-img" loading="lazy" />
+
+        <h3>第六部分：PCB布线(电源)</h3>
+        <ul>
+          <li>电源走线尽量粗,但是不超过焊盘的宽度,这里我们选择27mil</li>
+        </ul>
+        <p>按TAB修改线宽</p>
+          <li>进入芯片引脚的时候先经过滤波电容,修改线宽成15mil</li>
+        </ul>
+        <p>GND网络不用连接</p>
+        <img src="images/lesson3_slide32_1.jpg" alt="第六部分：PCB布线(电源)" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide32_2.jpg" alt="第六部分：PCB布线(电源)" class="content-img" loading="lazy" />
+
+        <h3>第六部分：PCB布线(电源)</h3>
+        <p>P0口5V上拉电阻接入电源</p>
+        <img src="images/lesson3_slide33_1.jpg" alt="第六部分：PCB布线(电源)" class="content-img" loading="lazy" />
+
+        <h3>第六部分：PCB布线</h3>
+        <p>点击网络,飞线.</p>
+        <p>检查其余未连接的飞线,将其全部合理连接到位</p>
+        <p>最后布线的元器件往往比较远,阻隔多</p>
+        <p>往往要使用大量的过孔在顶层底层两面进行布线</p>
+        <p>GND飞线先忽略,等后续铺铜完毕再考虑</p>
+        <img src="images/lesson3_slide34_1.jpg" alt="第六部分：PCB布线" class="content-img" loading="lazy" />
+
+        <h2 id="section14">效果图:</h2>
+        <p>第六部分：PCB布线</p>
+        <img src="images/lesson3_slide35_1.jpg" alt="效果图:" class="content-img" loading="lazy" />
+
+        <h2 id="section15">第七部分：铺铜</h2>
+        <ul>
+          <li>使用小过孔在板子空白的地方打孔(随意数量)</li>
+          <li>选择铺铜,矩形,框选整个板子,选择顶层</li>
+        </ul>
+        <img src="images/lesson3_slide36_1.jpg" alt="第七部分：铺铜" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide36_2.jpg" alt="第七部分：铺铜" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide36_3.jpg" alt="第七部分：铺铜" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide36_4.jpg" alt="第七部分：铺铜" class="content-img" loading="lazy" />
+
+        <h2 id="section16">3.相同操作再次铺铜,选择底层</h2>
+        <p>GND焊盘会自动和铺铜区域连接,再次检查飞线</p>
+        <p>第七部分：铺铜</p>
+        <p>如果后续对元器件位置或者线路有改变，就要重新铺铜</p>
+        <img src="images/lesson3_slide37_1.jpg" alt="3.相同操作再次铺铜,选择底层" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide37_2.jpg" alt="3.相同操作再次铺铜,选择底层" class="content-img" loading="lazy" />
+
+        <h2 id="section17">效果图:</h2>
+        <p>第七部分：铺铜</p>
+        <img src="images/lesson3_slide38_1.jpg" alt="效果图:" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide38_2.jpg" alt="效果图:" class="content-img" loading="lazy" />
+
+        <h2 id="section18">第七部分：丝印</h2>
+        <ul>
+          <li>选择文本框，高度40</li>
+          <li>添加丝印</li>
+        </ul>
+        <img src="images/lesson3_slide39_1.jpg" alt="第七部分：丝印" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide39_2.jpg" alt="第七部分：丝印" class="content-img" loading="lazy" />
+
+        <h2 id="section19">排针引出引脚里面，P3.0和P3.1改成RXD和TXD</h2>
+        <p>第七部分：丝印</p>
+        <p>效果图：</p>
+        <img src="images/lesson3_slide40_1.jpg" alt="排针引出引脚里面，P3.0和P3.1改成RXD和TXD" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide40_2.jpg" alt="排针引出引脚里面，P3.0和P3.1改成RXD和TXD" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide40_3.jpg" alt="排针引出引脚里面，P3.0和P3.1改成RXD和TXD" class="content-img" loading="lazy" />
+
+        <h2 id="section20">第八部分：检查DRC，导出生产文件</h2>
+        <ul>
+          <li>检查DRC</li>
+          <li>导出生产文件</li>
+        </ul>
+        <img src="images/lesson3_slide41_1.jpg" alt="第八部分：检查DRC，导出生产文件" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide41_2.jpg" alt="第八部分：检查DRC，导出生产文件" class="content-img" loading="lazy" />
+
+        <h2 id="section21">成品图</h2>
+        <img src="images/lesson3_slide42_1.jpg" alt="成品图" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide42_2.jpg" alt="成品图" class="content-img" loading="lazy" />
+        <img src="images/lesson3_slide42_3.jpg" alt="成品图" class="content-img" loading="lazy" />
+
+        <footer class="page-footer">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
+            <a href="lesson2.html">← 上一课</a>
+            <a href="index.html">返回首页 →</a>
+          </div>
+          <p>教程来源：B 站 expert 电子实验室 · 河北科技师范学院嵌入式系统学习社</p>
+          <p><a href="../index.html">返回资源导航</a></p>
+        </footer>
+      </article>
+    </main>
+  </div>
+  <script src="jlc.js"></script>
+</body>
+</html>

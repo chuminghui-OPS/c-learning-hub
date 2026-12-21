@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>学习首页 · 电机与拖动题库</title>
+  <meta name="description" content="《电机与拖动》（唐介）超星学习通作业题整理：按知识点分类，含出处、标准答案与解析。" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="book.css" />
+</head>
+<body class="page-title">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="index.html">电机与拖动题库</a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索题目、知识点、公式…" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/37 知识点完成</div><p class="storage-indicator" id="storage-status" role="status">正在检查本地存储…</p><a class="storage-link" href="index.html#learning-data">进度备份与恢复</a><nav class="side-nav"><div class="side-label">全书</div><a class="side-link active" href="index.html">学习首页</a><a class="side-link" href="review.html">错题复习</a><div class="side-label">第1章 · 电机基础知识</div><a class="side-link ch-link" data-lesson="K1-1" href="chapters/01-k1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">K1-1 磁场与磁路基本概念</span></a><a class="side-link ch-link" data-lesson="K1-2" href="chapters/02-k1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">K1-2 铁磁材料的磁化与磁滞</span></a><a class="side-link ch-link" data-lesson="K1-3" href="chapters/03-k1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">K1-3 电磁感应与电磁力定律</span></a><a class="side-link ch-link" data-lesson="K1-4" href="chapters/04-k1-4.html"><span class="dot"></span><span class="num">04</span><span class="t">K1-4 铁心损耗与涡流</span></a><a class="side-link ch-link" data-lesson="K1-5" href="chapters/05-k1-5.html"><span class="dot"></span><span class="num">05</span><span class="t">K1-5 直流磁路与交流磁路</span></a><a class="side-link ch-link" data-lesson="K1-6" href="chapters/06-k1-6.html"><span class="dot"></span><span class="num">06</span><span class="t">K1-6 电机的分类与用途</span></a><div class="side-label">第2章 · 变压器</div><a class="side-link ch-link" data-lesson="K2-1" href="chapters/07-k2-1.html"><span class="dot"></span><span class="num">07</span><span class="t">K2-1 变压器的用途、结构与分类</span></a><a class="side-link ch-link" data-lesson="K2-2" href="chapters/08-k2-2.html"><span class="dot"></span><span class="num">08</span><span class="t">K2-2 变压器的工作原理</span></a><a class="side-link ch-link" data-lesson="K2-3" href="chapters/09-k2-3.html"><span class="dot"></span><span class="num">09</span><span class="t">K2-3 变压器的型号与额定值</span></a><a class="side-link ch-link" data-lesson="K2-4" href="chapters/10-k2-4.html"><span class="dot"></span><span class="num">10</span><span class="t">K2-4 变压器的运行分析（等效电路）</span></a><a class="side-link ch-link" data-lesson="K2-5" href="chapters/11-k2-5.html"><span class="dot"></span><span class="num">11</span><span class="t">K2-5 变压器的参数测定（空载试验与短路试验）</span></a><a class="side-link ch-link" data-lesson="K2-6" href="chapters/12-k2-6.html"><span class="dot"></span><span class="num">12</span><span class="t">K2-6 变压器的运行特性（外特性与效率）</span></a><a class="side-link ch-link" data-lesson="K2-7" href="chapters/13-k2-7.html"><span class="dot"></span><span class="num">13</span><span class="t">K2-7 三相变压器的联结组</span></a><a class="side-link ch-link" data-lesson="K2-8" href="chapters/14-k2-8.html"><span class="dot"></span><span class="num">14</span><span class="t">K2-8 变压器的并联运行</span></a><a class="side-link ch-link" data-lesson="K2-9" href="chapters/15-k2-9.html"><span class="dot"></span><span class="num">15</span><span class="t">K2-9 自耦变压器</span></a><a class="side-link ch-link" data-lesson="K2-10" href="chapters/16-k2-10.html"><span class="dot"></span><span class="num">16</span><span class="t">K2-10 仪用互感器</span></a><div class="side-label">第3章 · 异步电机的基本理论</div><a class="side-link ch-link" data-lesson="K3-1" href="chapters/17-k3-1.html"><span class="dot"></span><span class="num">17</span><span class="t">K3-1 异步电机的用途、种类与结构</span></a><a class="side-link ch-link" data-lesson="K3-2" href="chapters/18-k3-2.html"><span class="dot"></span><span class="num">18</span><span class="t">K3-2 三相异步电动机的工作原理</span></a><a class="side-link ch-link" data-lesson="K3-3" href="chapters/19-k3-3.html"><span class="dot"></span><span class="num">19</span><span class="t">K3-3 交流绕组的电动势与绕组参数</span></a><a class="side-link ch-link" data-lesson="K3-4" href="chapters/20-k3-4.html"><span class="dot"></span><span class="num">20</span><span class="t">K3-4 异步电动机的型号与额定值</span></a><a class="side-link ch-link" data-lesson="K3-5" href="chapters/21-k3-5.html"><span class="dot"></span><span class="num">21</span><span class="t">K3-5 异步电动机的电动势平衡方程式</span></a><a class="side-link ch-link" data-lesson="K3-6" href="chapters/22-k3-6.html"><span class="dot"></span><span class="num">22</span><span class="t">K3-6 异步电动机的磁通势平衡方程式</span></a><a class="side-link ch-link" data-lesson="K3-7" href="chapters/23-k3-7.html"><span class="dot"></span><span class="num">23</span><span class="t">K3-7 异步电动机的运行分析（等效电路）</span></a><a class="side-link ch-link" data-lesson="K3-8" href="chapters/24-k3-8.html"><span class="dot"></span><span class="num">24</span><span class="t">K3-8 异步电动机的功率和转矩</span></a><div class="side-label">第4章 · 异步电机的电力拖动</div><a class="side-link ch-link" data-lesson="K4-1" href="chapters/25-k4-1.html"><span class="dot"></span><span class="num">25</span><span class="t">K4-1 电力拖动系统的稳定运行</span></a><a class="side-link ch-link" data-lesson="K4-2" href="chapters/26-k4-2.html"><span class="dot"></span><span class="num">26</span><span class="t">K4-2 三相异步电动机的机械特性</span></a><a class="side-link ch-link" data-lesson="K4-3" href="chapters/27-k4-3.html"><span class="dot"></span><span class="num">27</span><span class="t">K4-3 三相异步电动机的起动</span></a><a class="side-link ch-link" data-lesson="K4-4" href="chapters/28-k4-4.html"><span class="dot"></span><span class="num">28</span><span class="t">K4-4 三相异步电动机的调速</span></a><a class="side-link ch-link" data-lesson="K4-5" href="chapters/29-k4-5.html"><span class="dot"></span><span class="num">29</span><span class="t">K4-5 三相异步电动机的制动</span></a><div class="side-label">第5章 · 同步电机</div><a class="side-link ch-link" data-lesson="K5-1" href="chapters/30-k5-1.html"><span class="dot"></span><span class="num">30</span><span class="t">K5-1 同步电机的基础知识</span></a><a class="side-link ch-link" data-lesson="K5-2" href="chapters/31-k5-2.html"><span class="dot"></span><span class="num">31</span><span class="t">K5-2 同步电动机的拖动</span></a><div class="side-label">第6章 · 直流电机与电力拖动</div><a class="side-link ch-link" data-lesson="K6-1" href="chapters/32-k6-1.html"><span class="dot"></span><span class="num">32</span><span class="t">K6-1 直流电机的基础知识</span></a><a class="side-link ch-link" data-lesson="K6-2" href="chapters/33-k6-2.html"><span class="dot"></span><span class="num">33</span><span class="t">K6-2 直流电动机的机械特性</span></a><a class="side-link ch-link" data-lesson="K6-3" href="chapters/34-k6-3.html"><span class="dot"></span><span class="num">34</span><span class="t">K6-3 直流电动机的起动</span></a><a class="side-link ch-link" data-lesson="K6-4" href="chapters/35-k6-4.html"><span class="dot"></span><span class="num">35</span><span class="t">K6-4 直流电动机的调速</span></a><a class="side-link ch-link" data-lesson="K6-5" href="chapters/36-k6-5.html"><span class="dot"></span><span class="num">36</span><span class="t">K6-5 直流电动机的制动</span></a><a class="side-link ch-link" data-lesson="K6-6" href="chapters/37-k6-6.html"><span class="dot"></span><span class="num">37</span><span class="t">K6-6 直流电机拖动综合计算</span></a><div class="side-label">附录</div><a class="side-link" href="appendix-sources.html">作业出处索引</a><a class="side-link" href="appendix-duplicates.html">重复题一览（23 组）</a><a class="side-link" href="appendix-cheatsheet.html">公式速查</a></nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+      <article class="chapter">
+      <p class="eyebrow">电机与拖动（唐介）· 超星学习通作业题整理</p>
+      <h1>电机与拖动 · 作业题库</h1>
+      <p class="lead">学习通「作业」栏目 28 份可查看作业、434 条题目记录，按 6 章 37 个知识点重新排好。每页先给核心公式与要点，再给题：标明出处、标准答案与逐题解析，重复题红字标出出现次数和每次位置。</p>
+      <div class="study-summary" aria-label="学习概况">
+        <div><strong id="home-completed">0 / 37</strong><span>知识点完成</span></div>
+        <div><strong id="home-review">0</strong><span>待复习题目</span></div>
+        <div><strong>411</strong><span>题卡（434 条记录，23 组合并）</span></div>
+      </div>
+      <div class="title-actions">
+        <a class="btn primary" id="resume-link" href="chapters/01-k1-1.html">开始学习 · 01</a>
+        <a class="btn" href="review.html">错题复习</a>
+        <a class="btn" href="appendix-cheatsheet.html">公式速查</a>
+        <a class="text-link" href="appendix-sources.html">作业出处索引 <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="resume-caption" id="resume-caption">从 K1-1 · 磁场与磁路基本概念 开始。</p>
+      <div class="course-progress"><label for="home-progress">全书进度 <span id="home-percent">0%</span></label><progress id="home-progress" max="37" value="0">0%</progress></div>
+      <details class="learning-data" id="learning-data">
+        <summary>学习数据 · 本地自动保存 / 备份与恢复</summary>
+        <div class="data-body">
+          <p>知识点完成标记、最近学习位置、每题的对错记录会自动保存在<strong>当前浏览器本地</strong>，不上传。关闭后用同一浏览器、同一路径再次打开即可继续。</p>
+          <p class="data-warning" id="storage-hint">换电脑、换浏览器、移动文件夹或清理浏览器数据前，请先导出备份。不要使用无痕窗口长期学习。</p>
+          <div class="data-actions"><button class="btn" type="button" id="export-progress">导出进度备份</button><button class="btn" type="button" id="choose-backup">选择备份文件</button><input type="file" id="import-progress" accept=".json,application/json" hidden /></div>
+          <p class="data-message" id="backup-status" role="status"></p>
+          <div id="import-preview" class="import-preview" hidden>
+            <p id="import-summary"></p>
+            <label for="import-mode">恢复方式</label>
+            <select id="import-mode"><option value="merge">合并：保留两边已完成的知识点，做题记录取较新一条</option><option value="replace">覆盖：用此备份替换当前所有学习记录</option></select>
+            <p class="data-warning" id="replace-warning" hidden>覆盖不能撤销，建议先导出当前进度。主题设置不受影响。</p>
+            <div class="data-actions"><button class="btn primary" type="button" id="confirm-import">确认恢复</button><button class="btn" type="button" id="cancel-import">取消</button></div>
+          </div>
+        </div>
+      </details>
+      <div class="section-heading"><h2>知识点目录</h2><label class="filter-label"><input type="checkbox" id="hide-completed" /> 只看未完成</label></div>
+      <p id="all-done" hidden>37 个知识点都已完成。可以进入错题复习，或取消筛选回顾前面的内容。</p>
+      <h2>第1章 · 电机基础知识</h2>
+      <p class="mod-desc">本章为全课程的共同基础：磁场与磁路、铁磁材料、电磁感应、铁心损耗，以及电机的分类与用途。题目来自“第1章 电机基础知识【2024】”。（共 48 题）</p>
+      <ol class="book-toc">
+        <li data-course-row="K1-1"><a href="chapters/01-k1-1.html">01 · K1-1 磁场与磁路基本概念</a><span class="lesson-duration">9 题 <span data-course-status="K1-1"></span></span></li>
+        <li data-course-row="K1-2"><a href="chapters/02-k1-2.html">02 · K1-2 铁磁材料的磁化与磁滞</a><span class="lesson-duration">16 题 <span data-course-status="K1-2"></span></span></li>
+        <li data-course-row="K1-3"><a href="chapters/03-k1-3.html">03 · K1-3 电磁感应与电磁力定律</a><span class="lesson-duration">3 题 <span data-course-status="K1-3"></span></span></li>
+        <li data-course-row="K1-4"><a href="chapters/04-k1-4.html">04 · K1-4 铁心损耗与涡流</a><span class="lesson-duration">7 题 <span data-course-status="K1-4"></span></span></li>
+        <li data-course-row="K1-5"><a href="chapters/05-k1-5.html">05 · K1-5 直流磁路与交流磁路</a><span class="lesson-duration">9 题 <span data-course-status="K1-5"></span></span></li>
+        <li data-course-row="K1-6"><a href="chapters/06-k1-6.html">06 · K1-6 电机的分类与用途</a><span class="lesson-duration">4 题 <span data-course-status="K1-6"></span></span></li>
+      </ol>
+      <h2>第2章 · 变压器</h2>
+      <p class="mod-desc">变压器是静止电机。本章按教材顺序覆盖用途结构、工作原理、额定值、运行分析、参数测定、运行特性、联结组、并联运行、自耦变压器与仪用互感器。（共 106 题）</p>
+      <ol class="book-toc">
+        <li data-course-row="K2-1"><a href="chapters/07-k2-1.html">07 · K2-1 变压器的用途、结构与分类</a><span class="lesson-duration">13 题 <span data-course-status="K2-1"></span></span></li>
+        <li data-course-row="K2-2"><a href="chapters/08-k2-2.html">08 · K2-2 变压器的工作原理</a><span class="lesson-duration">19 题 <span data-course-status="K2-2"></span></span></li>
+        <li data-course-row="K2-3"><a href="chapters/09-k2-3.html">09 · K2-3 变压器的型号与额定值</a><span class="lesson-duration">12 题 <span data-course-status="K2-3"></span></span></li>
+        <li data-course-row="K2-4"><a href="chapters/10-k2-4.html">10 · K2-4 变压器的运行分析（等效电路）</a><span class="lesson-duration">5 题 <span data-course-status="K2-4"></span></span></li>
+        <li data-course-row="K2-5"><a href="chapters/11-k2-5.html">11 · K2-5 变压器的参数测定（空载试验与短路试验）</a><span class="lesson-duration">14 题 <span data-course-status="K2-5"></span></span></li>
+        <li data-course-row="K2-6"><a href="chapters/12-k2-6.html">12 · K2-6 变压器的运行特性（外特性与效率）</a><span class="lesson-duration">12 题 <span data-course-status="K2-6"></span></span></li>
+        <li data-course-row="K2-7"><a href="chapters/13-k2-7.html">13 · K2-7 三相变压器的联结组</a><span class="lesson-duration">8 题 <span data-course-status="K2-7"></span></span></li>
+        <li data-course-row="K2-8"><a href="chapters/14-k2-8.html">14 · K2-8 变压器的并联运行</a><span class="lesson-duration">5 题 <span data-course-status="K2-8"></span></span></li>
+        <li data-course-row="K2-9"><a href="chapters/15-k2-9.html">15 · K2-9 自耦变压器</a><span class="lesson-duration">5 题 <span data-course-status="K2-9"></span></span></li>
+        <li data-course-row="K2-10"><a href="chapters/16-k2-10.html">16 · K2-10 仪用互感器</a><span class="lesson-duration">13 题 <span data-course-status="K2-10"></span></span></li>
+      </ol>
+      <h2>第3章 · 异步电机的基本理论</h2>
+      <p class="mod-desc">本章讨论三相异步电动机的结构、工作原理、绕组电动势、额定值、电动势与磁通势平衡、等效电路及功率转矩关系，是第4章电力拖动分析的理论基础。（共 71 题）</p>
+      <ol class="book-toc">
+        <li data-course-row="K3-1"><a href="chapters/17-k3-1.html">17 · K3-1 异步电机的用途、种类与结构</a><span class="lesson-duration">12 题 <span data-course-status="K3-1"></span></span></li>
+        <li data-course-row="K3-2"><a href="chapters/18-k3-2.html">18 · K3-2 三相异步电动机的工作原理</a><span class="lesson-duration">21 题 <span data-course-status="K3-2"></span></span></li>
+        <li data-course-row="K3-3"><a href="chapters/19-k3-3.html">19 · K3-3 交流绕组的电动势与绕组参数</a><span class="lesson-duration">10 题 <span data-course-status="K3-3"></span></span></li>
+        <li data-course-row="K3-4"><a href="chapters/20-k3-4.html">20 · K3-4 异步电动机的型号与额定值</a><span class="lesson-duration">5 题 <span data-course-status="K3-4"></span></span></li>
+        <li data-course-row="K3-5"><a href="chapters/21-k3-5.html">21 · K3-5 异步电动机的电动势平衡方程式</a><span class="lesson-duration">4 题 <span data-course-status="K3-5"></span></span></li>
+        <li data-course-row="K3-6"><a href="chapters/22-k3-6.html">22 · K3-6 异步电动机的磁通势平衡方程式</a><span class="lesson-duration">6 题 <span data-course-status="K3-6"></span></span></li>
+        <li data-course-row="K3-7"><a href="chapters/23-k3-7.html">23 · K3-7 异步电动机的运行分析（等效电路）</a><span class="lesson-duration">5 题 <span data-course-status="K3-7"></span></span></li>
+        <li data-course-row="K3-8"><a href="chapters/24-k3-8.html">24 · K3-8 异步电动机的功率和转矩</a><span class="lesson-duration">8 题 <span data-course-status="K3-8"></span></span></li>
+      </ol>
+      <h2>第4章 · 异步电机的电力拖动</h2>
+      <p class="mod-desc">本章是考题最集中的部分：稳定运行条件、机械特性、起动、调速与制动。教材 4.1～4.5 节的作业题及两份补充习题均归入本章。（共 99 题）</p>
+      <ol class="book-toc">
+        <li data-course-row="K4-1"><a href="chapters/25-k4-1.html">25 · K4-1 电力拖动系统的稳定运行</a><span class="lesson-duration">10 题 <span data-course-status="K4-1"></span></span></li>
+        <li data-course-row="K4-2"><a href="chapters/26-k4-2.html">26 · K4-2 三相异步电动机的机械特性</a><span class="lesson-duration">18 题 <span data-course-status="K4-2"></span></span></li>
+        <li data-course-row="K4-3"><a href="chapters/27-k4-3.html">27 · K4-3 三相异步电动机的起动</a><span class="lesson-duration">17 题 <span data-course-status="K4-3"></span></span></li>
+        <li data-course-row="K4-4"><a href="chapters/28-k4-4.html">28 · K4-4 三相异步电动机的调速</a><span class="lesson-duration">36 题 <span data-course-status="K4-4"></span></span></li>
+        <li data-course-row="K4-5"><a href="chapters/29-k4-5.html">29 · K4-5 三相异步电动机的制动</a><span class="lesson-duration">18 题 <span data-course-status="K4-5"></span></span></li>
+      </ol>
+      <h2>第5章 · 同步电机</h2>
+      <p class="mod-desc">本章涵盖同步电机的基础知识（结构、电抗、电枢反应、功角特性、阻尼绕组）以及同步电动机的起动与拖动。（共 28 题）</p>
+      <ol class="book-toc">
+        <li data-course-row="K5-1"><a href="chapters/30-k5-1.html">30 · K5-1 同步电机的基础知识</a><span class="lesson-duration">24 题 <span data-course-status="K5-1"></span></span></li>
+        <li data-course-row="K5-2"><a href="chapters/31-k5-2.html">31 · K5-2 同步电动机的拖动</a><span class="lesson-duration">4 题 <span data-course-status="K5-2"></span></span></li>
+      </ol>
+      <h2>第6章 · 直流电机与电力拖动</h2>
+      <p class="mod-desc">本章涵盖直流电机的基本原理与额定值、机械特性、起动、调速、制动及综合计算，题目主要来自“直流电机拖动习题-2024”。（共 59 题）</p>
+      <ol class="book-toc">
+        <li data-course-row="K6-1"><a href="chapters/32-k6-1.html">32 · K6-1 直流电机的基础知识</a><span class="lesson-duration">7 题 <span data-course-status="K6-1"></span></span></li>
+        <li data-course-row="K6-2"><a href="chapters/33-k6-2.html">33 · K6-2 直流电动机的机械特性</a><span class="lesson-duration">15 题 <span data-course-status="K6-2"></span></span></li>
+        <li data-course-row="K6-3"><a href="chapters/34-k6-3.html">34 · K6-3 直流电动机的起动</a><span class="lesson-duration">11 题 <span data-course-status="K6-3"></span></span></li>
+        <li data-course-row="K6-4"><a href="chapters/35-k6-4.html">35 · K6-4 直流电动机的调速</a><span class="lesson-duration">12 题 <span data-course-status="K6-4"></span></span></li>
+        <li data-course-row="K6-5"><a href="chapters/36-k6-5.html">36 · K6-5 直流电动机的制动</a><span class="lesson-duration">9 题 <span data-course-status="K6-5"></span></span></li>
+        <li data-course-row="K6-6"><a href="chapters/37-k6-6.html">37 · K6-6 直流电机拖动综合计算</a><span class="lesson-duration">5 题 <span data-course-status="K6-6"></span></span></li>
+      </ol>
+      <h2>整理说明</h2>
+      <div class="note-box"><div class="box-title">范围与口径</div><ul>
+        <li><strong>只收录「作业」栏目</strong>：章节目录里内嵌的习题、考试栏目均未收录。作业列表共 36 份，其中 28 份可查看并全部收录（434 条题目记录）；其余 8 份显示“未交”且平台不开放查看，清单见<a href="appendix-sources.html#blocked">作业出处索引</a>。</li>
+        <li><strong>编排</strong>：全部题目按知识点归入 6 章 37 个知识点，同一知识点内按原题号先后排列；每题的题卡右上角标明“作业名称 · 第 N 题”。</li>
+        <li><strong>答案与解析</strong>：【标准答案】为平台原文；平台“答案解析”栏为空，<strong>全部【解析】为整理者按教材补写</strong>，仅供复习参考。</li>
+        <li><strong>重复题</strong>：题型相同且题干相同（忽略年份标注、空格、中英文标点差异；q141 与 q145 选项乱序但内容与答案一致）判定为同一题，共 23 组、每组出现 2 次。合并为一条放在首次出现处，红字标明出现次数与每次位置，汇总见<a href="appendix-duplicates.html">重复题一览</a>；另有 5 对近似题未合并，也在该页列出。</li>
+        <li><strong>答案存疑两处</strong>：q087（判断题，平台答“对”，其中“串电阻调速前后电枢电流不等”并不严谨）；q397（填空题，平台给的一次侧额定电流 99.2 A 与 I<sub>1N</sub>=S<sub>N</sub>/(√3U<sub>1N</sub>)≈105.0 A 不符）。两题解析中均已注明。</li>
+        <li><strong>q099</strong>：原题干公式图只有 12×25 像素，放大后辨认为 θ，题干直接以文字“θ”给出。</li>
+      </ul></div>
+      <h2>附录</h2>
+      <ul>
+        <li><a href="appendix-sources.html">作业出处索引</a>：28 份作业的题数、题号范围、平台状态，以及 8 份未交作业清单</li>
+        <li><a href="appendix-duplicates.html">重复题一览</a>：23 组重复题与 5 对近似重复题</li>
+        <li><a href="appendix-cheatsheet.html">公式速查</a>：37 个知识点的核心公式与要点</li>
+      </ul>
+      </article>
+    </main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/search-index.js"></script>
+  <script src="js/study-state.js"></script>
+  <script src="book.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/learning.js"></script>
+  <script src="js/backup.js"></script>
+</body>
+</html>

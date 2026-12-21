@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0Y1JV7MKYT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0Y1JV7MKYT');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>嘉立创教程二：如何绘制原理图 · 嘉立创 EDA 教程</title>
+  <meta name="description" content="嘉立创教程二：如何绘制原理图" />
+  <link rel="stylesheet" href="jlc.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录">☰</button>
+    <a class="book-brand" href="index.html">嘉立创 EDA 教程</a>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar">
+      <nav class="side-nav">
+        <div class="side-label">教程目录</div>
+        <a class="side-link" href="index.html">学习首页</a>
+        <a class="side-link " href="lesson1.html">
+          <span class="num">01</span> 电子元件基础与指南
+        </a>
+        <a class="side-link active" href="lesson2.html">
+          <span class="num">02</span> 如何绘制原理图
+        </a>
+        <a class="side-link " href="lesson3.html">
+          <span class="num">03</span> PCB 布线与布局
+        </a>
+      </nav>
+    </aside>
+    <main class="book-main" id="main">
+      <article class="prose">
+        <h1>嘉立创教程二：如何绘制原理图</h1>
+        <p>‌单片机（Single Chip Microcomputer）‌，也称为单片微控制器，是一种将中央处理器（CPU）、随机存取存储器（RAM）、只读存储器（ROM）、输入/输出端口（I/O）等主要计算机功能部件集成在一块集成电路芯片上的微型计算机。这种芯片通常具有数据处理能力，并且可以集成多种外围设备如定时器、中断系统等，形成一个完整的微型计算机系统。‌</p>
+
+        <h2 id="section1">放置元器件</h2>
+        <p>三种路径都可以打开并放置元器件</p>
+        <img src="images/lesson2_slide2_1.jpg" alt="放置元器件" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide2_2.jpg" alt="放置元器件" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide2_3.jpg" alt="放置元器件" class="content-img" loading="lazy" />
+
+        <h2 id="section2">1.输入stc89c52
+2. 搜索</h2>
+        <ul>
+          <li>选择对应元器件</li>
+        </ul>
+        <p>4.然后选择放置</p>
+        </ul>
+        <p>左键单击放置然后按esc退出</p>
+        </ul>
+        <p>第零部分：芯片部分</p>
+        <img src="images/lesson2_slide3_1.jpg" alt="1.输入stc89c52
+2. 搜索" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide3_2.jpg" alt="1.输入stc89c52
+2. 搜索" class="content-img" loading="lazy" />
+
+        <h2 id="section3">右键单击</h2>
+        <p>扇出网络标签</p>
+        <p>最终模样</p>
+        <p>按住Shift</p>
+        <p>第零部分：芯片部分</p>
+        <img src="images/lesson2_slide4_1.jpg" alt="右键单击" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide4_2.jpg" alt="右键单击" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide4_3.jpg" alt="右键单击" class="content-img" loading="lazy" />
+
+        <h2 id="section4">常用元器件放置（统一型号是0805）
+开关
+电容
+电阻</h2>
+        <p>数值修改</p>
+        <p>双击</p>
+        <img src="images/lesson2_slide5_1.jpg" alt="常用元器件放置（统一型号是0805）
+开关
+电容
+电阻" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide5_2.jpg" alt="常用元器件放置（统一型号是0805）
+开关
+电容
+电阻" class="content-img" loading="lazy" />
+
+        <h2 id="section5">第零部分：芯片部分</h2>
+        <img src="images/lesson2_slide6_1.jpg" alt="第零部分：芯片部分" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide6_2.jpg" alt="第零部分：芯片部分" class="content-img" loading="lazy" />
+
+        <h2 id="section6">选择导线连接</h2>
+        <p>第零部分：芯片部分</p>
+        <img src="images/lesson2_slide7_1.jpg" alt="选择导线连接" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide7_2.jpg" alt="选择导线连接" class="content-img" loading="lazy" />
+
+        <h2 id="section7">按下tab更改标签名称</h2>
+        <p>芯片                                电阻</p>
+        <p>第一部分：电源模块</p>
+        <img src="images/lesson2_slide8_1.jpg" alt="按下tab更改标签名称" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide8_2.jpg" alt="按下tab更改标签名称" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide8_3.jpg" alt="按下tab更改标签名称" class="content-img" loading="lazy" />
+
+        <h2 id="section8">滑动开关</h2>
+        <p>第一部分：电源模块</p>
+        <img src="images/lesson2_slide9_1.jpg" alt="滑动开关" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide9_2.jpg" alt="滑动开关" class="content-img" loading="lazy" />
+
+        <h2 id="section9">芯片</h2>
+        <p>第一部分：电源模块</p>
+        <img src="images/lesson2_slide10_1.jpg" alt="芯片" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide10_2.jpg" alt="芯片" class="content-img" loading="lazy" />
+
+        <h2 id="section10">晶振</h2>
+        <p>第二部分：晶振电路</p>
+        <img src="images/lesson2_slide11_1.jpg" alt="晶振" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide11_2.jpg" alt="晶振" class="content-img" loading="lazy" />
+
+        <h2 id="section11">排针</h2>
+        <p>第三部分：引脚引出</p>
+        <img src="images/lesson2_slide12_1.jpg" alt="排针" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide12_2.jpg" alt="排针" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide12_3.jpg" alt="排针" class="content-img" loading="lazy" />
+
+        <h2 id="section12">大排针</h2>
+        <p>小排针</p>
+        <p>第三部分：引脚引出</p>
+        <img src="images/lesson2_slide13_1.jpg" alt="大排针" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide13_2.jpg" alt="大排针" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide13_3.jpg" alt="大排针" class="content-img" loading="lazy" />
+
+        <h2 id="section13">短排针</h2>
+        <p>第三部分：引脚引出</p>
+        <img src="images/lesson2_slide14_1.jpg" alt="短排针" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide14_2.jpg" alt="短排针" class="content-img" loading="lazy" />
+
+        <h2 id="section14">第四部分：按键检测电路</h2>
+        <img src="images/lesson2_slide15_1.jpg" alt="第四部分：按键检测电路" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide15_2.jpg" alt="第四部分：按键检测电路" class="content-img" loading="lazy" />
+
+        <h2 id="section15">第五部分：复位电路</h2>
+        <img src="images/lesson2_slide16_1.jpg" alt="第五部分：复位电路" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide16_2.jpg" alt="第五部分：复位电路" class="content-img" loading="lazy" />
+
+        <h2 id="section16">第六部分：P0口上拉电阻&amp;led灯电路</h2>
+        <img src="images/lesson2_slide17_1.jpg" alt="第六部分：P0口上拉电阻&amp;led灯电路" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide17_2.jpg" alt="第六部分：P0口上拉电阻&amp;led灯电路" class="content-img" loading="lazy" />
+        <img src="images/lesson2_slide17_3.jpg" alt="第六部分：P0口上拉电阻&amp;led灯电路" class="content-img" loading="lazy" />
+
+        <h2 id="section17">最终版本：成品</h2>
+        <img src="images/lesson2_slide18_1.jpg" alt="最终版本：成品" class="content-img" loading="lazy" />
+
+        <footer class="page-footer">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
+            <a href="lesson1.html">← 上一课</a>
+            <a href="lesson3.html">下一课 →</a>
+          </div>
+          <p>教程来源：B 站 expert 电子实验室 · 河北科技师范学院嵌入式系统学习社</p>
+          <p><a href="../index.html">返回资源导航</a></p>
+        </footer>
+      </article>
+    </main>
+  </div>
+  <script src="jlc.js"></script>
+</body>
+</html>

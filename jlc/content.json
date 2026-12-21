@@ -1,0 +1,961 @@
+{
+  "lesson1": {
+    "title": "嘉立创使用一：电子元件基础与指南",
+    "slides": [
+      {
+        "index": 0,
+        "title": "嘉立创使用一   电子原件基础与PCB设计",
+        "content": [
+          "河北科技师范学院嵌入式系统学习社"
+        ],
+        "images": []
+      },
+      {
+        "index": 1,
+        "title": "国产",
+        "content": [
+          "易用",
+          "资源多",
+          "免费",
+          "轻量",
+          "用户广"
+        ],
+        "images": [
+          "lesson1_slide2_1.jpg"
+        ]
+      },
+      {
+        "index": 2,
+        "title": "目\n录",
+        "content": [
+          "电子元件基础",
+          "如何读懂原理图",
+          "复现"
+        ],
+        "images": []
+      },
+      {
+        "index": 3,
+        "title": "电子元件基础",
+        "content": [],
+        "images": []
+      },
+      {
+        "index": 4,
+        "title": "1.电阻",
+        "content": [
+          "电阻器（Resistor）在日常生活中一般直接称为电阻。是一个限流元件，将电阻接在电路中后，电阻器的阻值是固定的一般是两个引脚，它可限制通过它所连支路的电流大小。阻值不能改变的称为固定电阻器。阻值可变的称为电位器或可变电阻器。\n端电压与电流有确定函数关系，体现电能转化为其他形式能力的二端器件，用字母R来表示，单位为欧姆Ω。实际器件如灯泡，电热丝，电阻器等均可表示为电阻器元件。",
+          "u  R i"
+        ],
+        "images": [
+          "lesson1_slide5_1.jpg",
+          "lesson1_slide5_2.jpg"
+        ]
+      },
+      {
+        "index": 5,
+        "title": "1.电阻（以下都是电阻，见到认识就好）",
+        "content": [],
+        "images": [
+          "lesson1_slide6_1.jpg",
+          "lesson1_slide6_2.jpg",
+          "lesson1_slide6_3.jpg"
+        ]
+      },
+      {
+        "index": 6,
+        "title": "1.读取电阻值",
+        "content": [
+          "1）3位读数：前2位为有效数字，第3位表示10的n次幂(也可以理解为0的个数)。\n精度为±5%\n2）4位读数：前3位为有效数字，第4位表示10的n次幂(也可以理解为0的个数)。读法和3位的原理一样，精度为±1%\n3）阻值小于10的读数：通常在两个数之间插入一个字母R，用字母R来代替小数点。",
+          "读色环电阻阻值的方法知道就好，不需要背过，不是考点",
+          "贴片电阻的阻值如何读一定要牢记，以后用到的机会会非常多，一般我们都是使用这种贴片电阻",
+          "贴片电阻",
+          "色环电阻"
+        ],
+        "images": [
+          "lesson1_slide7_1.jpg",
+          "lesson1_slide7_2.jpg"
+        ]
+      },
+      {
+        "index": 7,
+        "title": "1.电阻",
+        "content": [
+          "电阻的作用",
+          "1.限流",
+          "电阻如果串联在电路中可以起到限流作用，比如单片机IO口连接一个LED灯，通常需要串联一个电阻来起到限流作用，避免电流过大烧坏LED。一般LED通过的电流5到10mA，电压为1.7V到3.4V之间，限流电阻的计算公式为电源电压减去LED电压后除以流过LED的电流。"
+        ],
+        "images": [
+          "lesson1_slide8_1.jpg"
+        ]
+      },
+      {
+        "index": 8,
+        "title": "1.电阻",
+        "content": [
+          "电阻的作用",
+          "2.分压",
+          "电阻在串联电路中是要分得一部分电压的，所以可以起到分压作用。",
+          "用高中知识去看，稳态下，限流和分压是完全等效的！因为U=IR\n\n但是限流和分压电阻在电路中，我们设计的时候的目的是不同的"
+        ],
+        "images": [
+          "lesson1_slide9_1.jpg"
+        ]
+      },
+      {
+        "index": 9,
+        "title": "1.电阻",
+        "content": [
+          "电阻的作用（重点）",
+          "3.上拉/下拉  电阻",
+          "在MCU外围电路中有时需要将引脚固定在高电平或者低电平，避免将引脚处于浮空状态，需要通过一个电阻作为上拉电阻将引脚默认设置成高电平或者作为下拉电阻将引脚默认设置为低电平。如下图所示，电阻作为上拉电阻。\n（这里默认的意思是指没有别的电源的状态，如果这里给一个别的电源，这个上拉电阻或者下拉电阻起到的作用将会被忽略）"
+        ],
+        "images": [
+          "lesson1_slide10_1.jpg"
+        ]
+      },
+      {
+        "index": 10,
+        "title": "2.电容",
+        "content": [
+          "电容：又叫电容器，是指容纳电荷本领的物理量。\n电容一般用通常用“C”表示（Capacitance）\n电容的单位是法拉，简称法，符号是F，常用的电容单位有毫法（mF）、微法（μF）、纳法（nF）和皮法（pF）等，单位为千进行换算，如1uF=1000nF；1nF=1000pF。\n实际的电子产品应用中，根据电容“通交流，隔直流”的特性，在电路中所起的作用主要是储能与滤波。"
+        ],
+        "images": [
+          "lesson1_slide11_1.jpg",
+          "lesson1_slide11_2.jpg"
+        ]
+      },
+      {
+        "index": 11,
+        "title": "2.电容（以下全是电容，不同电容的区别这里不细讲）",
+        "content": [],
+        "images": [
+          "lesson1_slide12_1.jpg"
+        ]
+      },
+      {
+        "index": 12,
+        "title": "2.电容",
+        "content": [
+          "（最常用的贴片电容是无法通过看去读取阻值的，从包装袋里面取出来就很难分辨了，所以这里学一下这些电容的耐压值就好了）\n（贴片电容的大小都是看包装袋上写的什么。。。）"
+        ],
+        "images": [
+          "lesson1_slide13_1.jpg",
+          "lesson1_slide13_2.jpg",
+          "lesson1_slide13_3.jpg",
+          "lesson1_slide13_4.jpg"
+        ]
+      },
+      {
+        "index": 13,
+        "title": "2.电容",
+        "content": [
+          "1.作为源",
+          "这里指的是电源关闭以后，电容可以当作电源（这种用法较少）"
+        ],
+        "images": [
+          "lesson1_slide14_1.jpg",
+          "lesson1_slide14_2.jpg",
+          "lesson1_slide14_3.jpg",
+          "lesson1_slide14_4.jpg"
+        ]
+      },
+      {
+        "index": 14,
+        "title": "2.电容",
+        "content": [
+          "1.作为源",
+          "2.滤波",
+          "将整流以后的脉状波变为接近直流的平滑波，或将纹波及干扰波虑除。",
+          "噪声",
+          "滤波电容是电路里面最神奇的东西，遇事不决滤波电容。使用的频率非常高。\n这里硬件的知识不细讲，其实认真学能学个两个月，给一个课下链接，这个老师讲的很好很详细，有兴趣可以看一下：https://www.bilibili.com/video/BV1Zigg69EHx?vd_source=f6b6a10e26623ec31731eab8af027a15"
+        ],
+        "images": [
+          "lesson1_slide15_1.jpg",
+          "lesson1_slide15_2.jpg",
+          "lesson1_slide15_3.jpg"
+        ]
+      },
+      {
+        "index": 15,
+        "title": "3.二极管",
+        "content": [
+          "二极管是用半导体材料(硅、硒、锗等)制成的一种电子器件 。二极管有两个电极，正极，又叫阳极；负极，又叫阴极，给二极管两极间加上正向电压时，二极管导通， 加上反向电压时，二极管截止。 二极管的导通和截止，则相当于开关的接通与断开 。\n二极管具有单向导电性能，导通时电流方向是由阳极通过管子流向阴极。\n二极管是最早诞生的半导体器件之一，其应用非常广泛。特别是在各种电子电路中，利用二极管和电阻、电容、电感等元器件进行合理的连接，构成不同功能的电路，可以实现对交流电整流、对调制信号检波、限幅和钳位以及对电源电压的稳压等多种功能 。"
+        ],
+        "images": [
+          "lesson1_slide16_1.jpg",
+          "lesson1_slide16_2.jpg"
+        ]
+      },
+      {
+        "index": 16,
+        "title": "2.电容",
+        "content": [
+          "单位换算（重点）"
+        ],
+        "images": [
+          "lesson1_slide17_1.jpg"
+        ]
+      },
+      {
+        "index": 17,
+        "title": "3.二极管特性曲线",
+        "content": [],
+        "images": [
+          "lesson1_slide18_1.jpg"
+        ]
+      },
+      {
+        "index": 18,
+        "title": "3.二极管",
+        "content": [],
+        "images": [
+          "lesson1_slide19_1.jpg",
+          "lesson1_slide19_2.jpg",
+          "lesson1_slide19_3.jpg",
+          "lesson1_slide19_4.jpg",
+          "lesson1_slide19_5.jpg",
+          "lesson1_slide19_6.jpg"
+        ]
+      },
+      {
+        "index": 19,
+        "title": "3.二极管",
+        "content": [],
+        "images": [
+          "lesson1_slide20_1.jpg",
+          "lesson1_slide20_2.jpg",
+          "lesson1_slide20_3.jpg"
+        ]
+      },
+      {
+        "index": 20,
+        "title": "3.二极管",
+        "content": [],
+        "images": [
+          "lesson1_slide21_1.jpg"
+        ]
+      },
+      {
+        "index": 21,
+        "title": "如何读懂原理图",
+        "content": [],
+        "images": []
+      },
+      {
+        "index": 22,
+        "title": "原理图",
+        "content": [
+          "首先需要学习各个元器件的工作原理，能够挑选合适的元器件进行pcb设计。",
+          "元件符号",
+          "连接线",
+          "结点",
+          "注释"
+        ],
+        "images": [
+          "lesson1_slide23_1.jpg",
+          "lesson1_slide23_2.jpg"
+        ]
+      },
+      {
+        "index": 23,
+        "title": "一一对应",
+        "content": [],
+        "images": [
+          "lesson1_slide24_1.jpg",
+          "lesson1_slide24_2.jpg",
+          "lesson1_slide24_3.jpg"
+        ]
+      },
+      {
+        "index": 24,
+        "title": "指南",
+        "content": [
+          "PCB设计——复现作品\n\n模板视频链接：https://www.bilibili.com/video/BV1At421h7Ui?p=19&vd_source=f6b6a10e26623ec31731eab8af027a15\n\n\nps：推荐可以直接看强化篇18-23集，二倍速。看完之后在自己对照着嘉立创使用二、嘉立创使用三的PPT去完成一个自己的电路板。\n下面的PPT建议已经把强化篇18-23集二倍速看完再看PPT，不然可能会很迷茫。有什么问题可以在群里问学长，或者加管理员私聊\n\n因为这个视频教程前面的课程讲的太过基础了，你可能要看半个月一个月，还感觉没有什么收获。不如直接速看视频然后进入实操环节。实操过程中PPT看不明白再去看视频或者问ai或者问qq群里面的学长学姐。尽量在两周之内学完嘉立创这一部分，后续自己想做什么东西收益会很高。"
+        ],
+        "images": []
+      },
+      {
+        "index": 25,
+        "title": "放置元器件",
+        "content": [
+          "三种路径都可以打开并放置元器件"
+        ],
+        "images": [
+          "lesson1_slide26_1.jpg",
+          "lesson1_slide26_2.jpg",
+          "lesson1_slide26_3.jpg"
+        ]
+      }
+    ]
+  },
+  "lesson2": {
+    "title": "嘉立创教程二：如何绘制原理图",
+    "slides": [
+      {
+        "index": 0,
+        "title": "",
+        "content": [
+          "‌单片机（Single Chip Microcomputer）‌，也称为单片微控制器，是一种将中央处理器（CPU）、随机存取存储器（RAM）、只读存储器（ROM）、输入/输出端口（I/O）等主要计算机功能部件集成在一块集成电路芯片上的微型计算机。这种芯片通常具有数据处理能力，并且可以集成多种外围设备如定时器、中断系统等，形成一个完整的微型计算机系统。‌"
+        ],
+        "images": []
+      },
+      {
+        "index": 1,
+        "title": "放置元器件",
+        "content": [
+          "三种路径都可以打开并放置元器件"
+        ],
+        "images": [
+          "lesson2_slide2_1.jpg",
+          "lesson2_slide2_2.jpg",
+          "lesson2_slide2_3.jpg"
+        ]
+      },
+      {
+        "index": 2,
+        "title": "1.输入stc89c52\n2. 搜索",
+        "content": [
+          "3.选择对应元器件\n\n4.然后选择放置",
+          "左键单击放置然后按esc退出",
+          "第零部分：芯片部分"
+        ],
+        "images": [
+          "lesson2_slide3_1.jpg",
+          "lesson2_slide3_2.jpg"
+        ]
+      },
+      {
+        "index": 3,
+        "title": "右键单击",
+        "content": [
+          "扇出网络标签",
+          "最终模样",
+          "按住Shift",
+          "第零部分：芯片部分"
+        ],
+        "images": [
+          "lesson2_slide4_1.jpg",
+          "lesson2_slide4_2.jpg",
+          "lesson2_slide4_3.jpg"
+        ]
+      },
+      {
+        "index": 4,
+        "title": "常用元器件放置（统一型号是0805）\n开关\n电容\n电阻",
+        "content": [
+          "数值修改",
+          "双击"
+        ],
+        "images": [
+          "lesson2_slide5_1.jpg",
+          "lesson2_slide5_2.jpg"
+        ]
+      },
+      {
+        "index": 5,
+        "title": "第零部分：芯片部分",
+        "content": [],
+        "images": [
+          "lesson2_slide6_1.jpg",
+          "lesson2_slide6_2.jpg"
+        ]
+      },
+      {
+        "index": 6,
+        "title": "选择导线连接",
+        "content": [
+          "第零部分：芯片部分"
+        ],
+        "images": [
+          "lesson2_slide7_1.jpg",
+          "lesson2_slide7_2.jpg"
+        ]
+      },
+      {
+        "index": 7,
+        "title": "按下tab更改标签名称",
+        "content": [
+          "芯片\u000b                                \u000b电阻",
+          "第一部分：电源模块"
+        ],
+        "images": [
+          "lesson2_slide8_1.jpg",
+          "lesson2_slide8_2.jpg",
+          "lesson2_slide8_3.jpg"
+        ]
+      },
+      {
+        "index": 8,
+        "title": "滑动开关",
+        "content": [
+          "第一部分：电源模块"
+        ],
+        "images": [
+          "lesson2_slide9_1.jpg",
+          "lesson2_slide9_2.jpg"
+        ]
+      },
+      {
+        "index": 9,
+        "title": "芯片",
+        "content": [
+          "第一部分：电源模块"
+        ],
+        "images": [
+          "lesson2_slide10_1.jpg",
+          "lesson2_slide10_2.jpg"
+        ]
+      },
+      {
+        "index": 10,
+        "title": "晶振",
+        "content": [
+          "第二部分：晶振电路"
+        ],
+        "images": [
+          "lesson2_slide11_1.jpg",
+          "lesson2_slide11_2.jpg"
+        ]
+      },
+      {
+        "index": 11,
+        "title": "排针",
+        "content": [
+          "第三部分：引脚引出"
+        ],
+        "images": [
+          "lesson2_slide12_1.jpg",
+          "lesson2_slide12_2.jpg",
+          "lesson2_slide12_3.jpg"
+        ]
+      },
+      {
+        "index": 12,
+        "title": "大排针",
+        "content": [
+          "小排针",
+          "第三部分：引脚引出"
+        ],
+        "images": [
+          "lesson2_slide13_1.jpg",
+          "lesson2_slide13_2.jpg",
+          "lesson2_slide13_3.jpg"
+        ]
+      },
+      {
+        "index": 13,
+        "title": "短排针",
+        "content": [
+          "第三部分：引脚引出"
+        ],
+        "images": [
+          "lesson2_slide14_1.jpg",
+          "lesson2_slide14_2.jpg"
+        ]
+      },
+      {
+        "index": 14,
+        "title": "第四部分：按键检测电路",
+        "content": [],
+        "images": [
+          "lesson2_slide15_1.jpg",
+          "lesson2_slide15_2.jpg"
+        ]
+      },
+      {
+        "index": 15,
+        "title": "第五部分：复位电路",
+        "content": [],
+        "images": [
+          "lesson2_slide16_1.jpg",
+          "lesson2_slide16_2.jpg"
+        ]
+      },
+      {
+        "index": 16,
+        "title": "第六部分：P0口上拉电阻&led灯电路",
+        "content": [],
+        "images": [
+          "lesson2_slide17_1.jpg",
+          "lesson2_slide17_2.jpg",
+          "lesson2_slide17_3.jpg"
+        ]
+      },
+      {
+        "index": 17,
+        "title": "最终版本：成品",
+        "content": [],
+        "images": [
+          "lesson2_slide18_1.jpg"
+        ]
+      }
+    ]
+  },
+  "lesson3": {
+    "title": "嘉立创使用三：PCB布线与布局教程",
+    "slides": [
+      {
+        "index": 0,
+        "title": "",
+        "content": [
+          "‌单片机（Single Chip Microcomputer）‌，也称为单片微控制器，是一种将中央处理器（CPU）、随机存取存储器（RAM）、只读存储器（ROM）、输入/输出端口（I/O）等主要计算机功能部件集成在一块集成电路芯片上的微型计算机。这种芯片通常具有数据处理能力，并且可以集成多种外围设备如定时器、中断系统等，形成一个完整的微型计算机系统。‌"
+        ],
+        "images": []
+      },
+      {
+        "index": 1,
+        "title": "第一部分：转换原理图到PCB",
+        "content": [],
+        "images": [
+          "lesson3_slide2_1.jpg",
+          "lesson3_slide2_2.jpg",
+          "lesson3_slide2_3.jpg"
+        ]
+      },
+      {
+        "index": 2,
+        "title": "第一部分：转换原理图到PCB",
+        "content": [
+          "效果图:"
+        ],
+        "images": [
+          "lesson3_slide3_1.jpg"
+        ]
+      },
+      {
+        "index": 3,
+        "title": "第二部分：板框放置",
+        "content": [],
+        "images": [
+          "lesson3_slide4_1.jpg"
+        ]
+      },
+      {
+        "index": 4,
+        "title": "第二部分：板框放置",
+        "content": [],
+        "images": [
+          "lesson3_slide5_1.jpg"
+        ]
+      },
+      {
+        "index": 5,
+        "title": "过孔大小：\n外直径：4\n内直径：3\n\n四个过孔的位置参数：\n2.6\n-2.6\n\n\n2.6\n-37.4",
+        "content": [
+          "77.4\n-2.6\n\n\n77.4\n-37.4",
+          "第二部分：板框放置"
+        ],
+        "images": [
+          "lesson3_slide6_1.jpg"
+        ]
+      },
+      {
+        "index": 6,
+        "title": "第二部分：板框放置",
+        "content": [
+          "效果图:"
+        ],
+        "images": [
+          "lesson3_slide7_1.jpg"
+        ]
+      },
+      {
+        "index": 7,
+        "title": "第三部分：PCB预布局",
+        "content": [],
+        "images": [
+          "lesson3_slide8_1.jpg"
+        ]
+      },
+      {
+        "index": 8,
+        "title": "第三部分：PCB预布局",
+        "content": [],
+        "images": [
+          "lesson3_slide9_1.jpg"
+        ]
+      },
+      {
+        "index": 9,
+        "title": "第三部分：PCB预布局",
+        "content": [
+          "效果图:"
+        ],
+        "images": [
+          "lesson3_slide10_1.jpg"
+        ]
+      },
+      {
+        "index": 10,
+        "title": "第四部分：元器件放置(电源电路)",
+        "content": [
+          "放置元器件自由度很高！规则不多\n\n规则一:电流经过滤波电容要先大后小\nc1c2c3c4都是滤波电容，电流要按照先大后小的顺序经过\nc2>c1\nc3>c4\n\n\n图中白色的箭头是电流经过的方向，所以电容摆放有一定的顺序\n\n\n规则二:接口要在板子的边缘放置\n方便接口的使用"
+        ],
+        "images": [
+          "lesson3_slide11_1.jpg"
+        ]
+      },
+      {
+        "index": 11,
+        "title": "第四部分：元器件放置(电源电路)",
+        "content": [
+          "左键框选多个元器件,点击右上角垂直等距分布\n目的是为了审美好看,节约空间"
+        ],
+        "images": [
+          "lesson3_slide12_1.jpg"
+        ]
+      },
+      {
+        "index": 12,
+        "title": "第四部分：元器件放置(电源电路)",
+        "content": [
+          "效果图:"
+        ],
+        "images": [
+          "lesson3_slide13_1.jpg"
+        ]
+      },
+      {
+        "index": 13,
+        "title": "第四部分：元器件放置(芯片和排针)",
+        "content": [
+          "芯片放在板子正中央,排针放在合适的位置"
+        ],
+        "images": [
+          "lesson3_slide14_1.jpg",
+          "lesson3_slide14_2.jpg"
+        ]
+      },
+      {
+        "index": 14,
+        "title": "重点:晶振电路靠近芯片的时钟引脚,并且要对称放置\n\n晶振电路会产生12MHZ的高频信号,如果线路不等长可能导致芯片运行时不够精确,甚至产生干扰",
+        "content": [
+          "第四部分：元器件放置(晶振电路)"
+        ],
+        "images": [
+          "lesson3_slide15_1.jpg"
+        ]
+      },
+      {
+        "index": 15,
+        "title": "第四部分：元器件放置(上拉电阻)",
+        "content": [],
+        "images": [
+          "lesson3_slide16_1.jpg"
+        ]
+      },
+      {
+        "index": 16,
+        "title": "第四部分：元器件放置(上拉电阻)",
+        "content": [
+          "1.挪动电阻,选择水平等距分布对齐",
+          "2.让相应引脚朝上,方便布线"
+        ],
+        "images": [
+          "lesson3_slide17_1.jpg",
+          "lesson3_slide17_2.jpg",
+          "lesson3_slide17_3.jpg"
+        ]
+      },
+      {
+        "index": 17,
+        "title": "按键电路,LED电路,复位电路放置\n\n\n就近原则放置\n距离相应的芯片引脚更近,减少布线长度和复杂度",
+        "content": [
+          "第四部分：元器件放置(其他电路元件)"
+        ],
+        "images": [
+          "lesson3_slide18_1.jpg"
+        ]
+      },
+      {
+        "index": 18,
+        "title": "修改丝印\n保证贴片电阻电容丝印清晰,方便焊接的时候辨认",
+        "content": [
+          "第五部分：丝印调整"
+        ],
+        "images": [
+          "lesson3_slide19_1.jpg"
+        ]
+      },
+      {
+        "index": 19,
+        "title": "方便辨认的type-c,开关等等元器件的丝印可以删除,以节省空间,让界面更加整洁.",
+        "content": [
+          "第五部分：丝印调整"
+        ],
+        "images": [
+          "lesson3_slide20_1.jpg"
+        ]
+      },
+      {
+        "index": 20,
+        "title": "第五部分：丝印调整",
+        "content": [
+          "效果图:"
+        ],
+        "images": [
+          "lesson3_slide21_1.jpg"
+        ]
+      },
+      {
+        "index": 21,
+        "title": "1.禁止90度角或者锐角,推荐135°\n如果有高频信号阻抗不连续会导致产生电磁干扰",
+        "content": [
+          "3.先经过滤波电容(绿波电龙)",
+          "第六部分：PCB布线",
+          "多电容并联的时候,小电容更靠近芯片电源引脚"
+        ],
+        "images": [
+          "lesson3_slide22_1.jpg",
+          "lesson3_slide22_2.jpg",
+          "lesson3_slide22_3.jpg"
+        ]
+      },
+      {
+        "index": 22,
+        "title": "第六部分：PCB布线",
+        "content": [],
+        "images": [
+          "lesson3_slide23_1.jpg",
+          "lesson3_slide23_2.jpg",
+          "lesson3_slide23_3.jpg",
+          "lesson3_slide23_4.jpg"
+        ]
+      },
+      {
+        "index": 23,
+        "title": "第六部分：PCB布线",
+        "content": [
+          "1.修改单位为mil",
+          "2.选择单路布线,或者按Alt+W"
+        ],
+        "images": [
+          "lesson3_slide24_1.jpg",
+          "lesson3_slide24_2.jpg",
+          "lesson3_slide24_3.jpg"
+        ]
+      },
+      {
+        "index": 24,
+        "title": "正确:从小头出发",
+        "content": [
+          "错误:侧面布线会产生两个直角",
+          "第六部分：PCB布线"
+        ],
+        "images": [
+          "lesson3_slide25_1.jpg",
+          "lesson3_slide25_2.jpg"
+        ]
+      },
+      {
+        "index": 25,
+        "title": "拥堵,布线放不开了",
+        "content": [
+          "删除这两条线路,重新放置按键,旋转,给布线让路",
+          "第六部分：PCB布线",
+          "布线的时候可以调整元器件的摆放"
+        ],
+        "images": [
+          "lesson3_slide26_1.jpg",
+          "lesson3_slide26_2.jpg"
+        ]
+      },
+      {
+        "index": 26,
+        "title": "连接复位电路,连接两侧排针.\n\n底层布线\n有阻挡无法布线时,点击鼠标,然后选择底层(或者Alt+B),在底层布线\n\n排针是贯通两侧的,所以可以直接在底层连接",
+        "content": [
+          "第六部分：PCB布线(底层布线)"
+        ],
+        "images": [
+          "lesson3_slide27_1.jpg",
+          "lesson3_slide27_2.jpg"
+        ]
+      },
+      {
+        "index": 27,
+        "title": "第六部分：PCB布线(晶振电路)",
+        "content": [
+          "1.差分对布线晶振电路(等长)",
+          "2.选择XTAL1和XTAL2芯片引脚"
+        ],
+        "images": [
+          "lesson3_slide28_1.jpg",
+          "lesson3_slide28_2.jpg",
+          "lesson3_slide28_3.jpg"
+        ]
+      },
+      {
+        "index": 28,
+        "title": "3.调整布线长度\n\n差分对误差小于10mil",
+        "content": [
+          "4.放置过孔",
+          "5.点击TAB,修改过孔大小\n\n网络选择GND",
+          "第六部分：PCB布线(晶振电路)"
+        ],
+        "images": [
+          "lesson3_slide29_1.jpg",
+          "lesson3_slide29_2.jpg",
+          "lesson3_slide29_3.jpg",
+          "lesson3_slide29_4.jpg"
+        ]
+      },
+      {
+        "index": 29,
+        "title": "6.放置一圈过孔(等间距放置, 没有什么要求)",
+        "content": [
+          "7.用20mil布线将周围地过孔连接起来",
+          "第六部分：PCB布线(晶振电路)"
+        ],
+        "images": [
+          "lesson3_slide30_1.jpg",
+          "lesson3_slide30_2.jpg",
+          "lesson3_slide30_3.jpg"
+        ]
+      },
+      {
+        "index": 30,
+        "title": "8.晶振区域放置禁止布线层多边形",
+        "content": [
+          "效果图:",
+          "完成后回车\n\n选择多层和铺铜",
+          "第六部分：PCB布线(晶振电路)"
+        ],
+        "images": [
+          "lesson3_slide31_1.jpg",
+          "lesson3_slide31_2.jpg",
+          "lesson3_slide31_3.jpg"
+        ]
+      },
+      {
+        "index": 31,
+        "title": "第六部分：PCB布线(电源)",
+        "content": [
+          "1.电源走线尽量粗,但是不超过焊盘的宽度,这里我们选择27mil\n\n按TAB修改线宽",
+          "2.进入芯片引脚的时候先经过滤波电容,修改线宽成15mil",
+          "GND网络不用连接"
+        ],
+        "images": [
+          "lesson3_slide32_1.jpg",
+          "lesson3_slide32_2.jpg"
+        ]
+      },
+      {
+        "index": 32,
+        "title": "第六部分：PCB布线(电源)",
+        "content": [
+          "P0口5V上拉电阻接入电源"
+        ],
+        "images": [
+          "lesson3_slide33_1.jpg"
+        ]
+      },
+      {
+        "index": 33,
+        "title": "第六部分：PCB布线",
+        "content": [
+          "点击网络,飞线.\n检查其余未连接的飞线,将其全部合理连接到位",
+          "最后布线的元器件往往比较远,阻隔多\n往往要使用大量的过孔在顶层底层两面进行布线",
+          "GND飞线先忽略,等后续铺铜完毕再考虑"
+        ],
+        "images": [
+          "lesson3_slide34_1.jpg"
+        ]
+      },
+      {
+        "index": 34,
+        "title": "效果图:",
+        "content": [
+          "第六部分：PCB布线"
+        ],
+        "images": [
+          "lesson3_slide35_1.jpg"
+        ]
+      },
+      {
+        "index": 35,
+        "title": "第七部分：铺铜",
+        "content": [
+          "1.使用小过孔在板子空白的地方打孔(随意数量)\n\n\n\n\n\n\n\n\n2.选择铺铜,矩形,框选整个板子,选择顶层"
+        ],
+        "images": [
+          "lesson3_slide36_1.jpg",
+          "lesson3_slide36_2.jpg",
+          "lesson3_slide36_3.jpg",
+          "lesson3_slide36_4.jpg"
+        ]
+      },
+      {
+        "index": 36,
+        "title": "3.相同操作再次铺铜,选择底层",
+        "content": [
+          "GND焊盘会自动和铺铜区域连接,再次检查飞线",
+          "第七部分：铺铜",
+          "如果后续对元器件位置或者线路有改变，就要重新铺铜"
+        ],
+        "images": [
+          "lesson3_slide37_1.jpg",
+          "lesson3_slide37_2.jpg"
+        ]
+      },
+      {
+        "index": 37,
+        "title": "效果图:",
+        "content": [
+          "第七部分：铺铜"
+        ],
+        "images": [
+          "lesson3_slide38_1.jpg",
+          "lesson3_slide38_2.jpg"
+        ]
+      },
+      {
+        "index": 38,
+        "title": "第七部分：丝印",
+        "content": [
+          "1.选择文本框，高度40",
+          "2.添加丝印"
+        ],
+        "images": [
+          "lesson3_slide39_1.jpg",
+          "lesson3_slide39_2.jpg"
+        ]
+      },
+      {
+        "index": 39,
+        "title": "排针引出引脚里面，P3.0和P3.1改成RXD和TXD",
+        "content": [
+          "第七部分：丝印",
+          "效果图："
+        ],
+        "images": [
+          "lesson3_slide40_1.jpg",
+          "lesson3_slide40_2.jpg",
+          "lesson3_slide40_3.jpg"
+        ]
+      },
+      {
+        "index": 40,
+        "title": "第八部分：检查DRC，导出生产文件",
+        "content": [
+          "1.检查DRC",
+          "2.导出生产文件"
+        ],
+        "images": [
+          "lesson3_slide41_1.jpg",
+          "lesson3_slide41_2.jpg"
+        ]
+      },
+      {
+        "index": 41,
+        "title": "成品图",
+        "content": [],
+        "images": [
+          "lesson3_slide42_1.jpg",
+          "lesson3_slide42_2.jpg",
+          "lesson3_slide42_3.jpg"
+        ]
+      }
+    ]
+  }
+}

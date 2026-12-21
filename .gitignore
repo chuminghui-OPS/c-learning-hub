@@ -14,3 +14,6 @@ desktop.ini
 # 构建产物
 node_modules/
 npm-debug.log*
+
+# 体积较大的 PPT 源文件（约 90MB，不入库）
+j/

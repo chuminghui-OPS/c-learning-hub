@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0Y1JV7MKYT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0Y1JV7MKYT');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>嘉立创使用一：电子元件基础与指南 · 嘉立创 EDA 教程</title>
+  <meta name="description" content="嘉立创使用一：电子元件基础与指南" />
+  <link rel="stylesheet" href="jlc.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录">☰</button>
+    <a class="book-brand" href="index.html">嘉立创 EDA 教程</a>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar">
+      <nav class="side-nav">
+        <div class="side-label">教程目录</div>
+        <a class="side-link" href="index.html">学习首页</a>
+        <a class="side-link active" href="lesson1.html">
+          <span class="num">01</span> 电子元件基础与指南
+        </a>
+        <a class="side-link " href="lesson2.html">
+          <span class="num">02</span> 如何绘制原理图
+        </a>
+        <a class="side-link " href="lesson3.html">
+          <span class="num">03</span> PCB 布线与布局
+        </a>
+      </nav>
+    </aside>
+    <main class="book-main" id="main">
+      <article class="prose">
+        <h1>嘉立创使用一：电子元件基础与指南</h1>
+
+        <h3>嘉立创使用一   电子原件基础与PCB设计</h3>
+        <p>河北科技师范学院嵌入式系统学习社</p>
+
+        <h2 id="section1">国产</h2>
+        <p>易用</p>
+        <p>资源多</p>
+        <p>免费</p>
+        <p>轻量</p>
+        <p>用户广</p>
+        <img src="images/lesson1_slide2_1.jpg" alt="国产" class="content-img" loading="lazy" />
+
+        <h2 id="section2">电子元件基础</h2>
+
+        <h2 id="section3">1.电阻</h2>
+        <p>电阻器（Resistor）在日常生活中一般直接称为电阻。是一个限流元件，将电阻接在电路中后，电阻器的阻值是固定的一般是两个引脚，它可限制通过它所连支路的电流大小。阻值不能改变的称为固定电阻器。阻值可变的称为电位器或可变电阻器。</p>
+        <p>端电压与电流有确定函数关系，体现电能转化为其他形式能力的二端器件，用字母R来表示，单位为欧姆Ω。实际器件如灯泡，电热丝，电阻器等均可表示为电阻器元件。</p>
+        <p>u  R i</p>
+        <img src="images/lesson1_slide5_1.jpg" alt="1.电阻" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide5_2.jpg" alt="1.电阻" class="content-img" loading="lazy" />
+
+        <h2 id="section4">1.电阻（以下都是电阻，见到认识就好）</h2>
+        <img src="images/lesson1_slide6_1.jpg" alt="1.电阻（以下都是电阻，见到认识就好）" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide6_2.jpg" alt="1.电阻（以下都是电阻，见到认识就好）" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide6_3.jpg" alt="1.电阻（以下都是电阻，见到认识就好）" class="content-img" loading="lazy" />
+
+        <h2 id="section5">1.读取电阻值</h2>
+        <p>1）3位读数：前2位为有效数字，第3位表示10的n次幂(也可以理解为0的个数)。</p>
+        <p>精度为±5%</p>
+        <p>2）4位读数：前3位为有效数字，第4位表示10的n次幂(也可以理解为0的个数)。读法和3位的原理一样，精度为±1%</p>
+        <p>3）阻值小于10的读数：通常在两个数之间插入一个字母R，用字母R来代替小数点。</p>
+        <p>读色环电阻阻值的方法知道就好，不需要背过，不是考点</p>
+        <p>贴片电阻的阻值如何读一定要牢记，以后用到的机会会非常多，一般我们都是使用这种贴片电阻</p>
+        <p>贴片电阻</p>
+        <p>色环电阻</p>
+        <img src="images/lesson1_slide7_1.jpg" alt="1.读取电阻值" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide7_2.jpg" alt="1.读取电阻值" class="content-img" loading="lazy" />
+
+        <h2 id="section6">1.电阻</h2>
+        <p>电阻的作用</p>
+        <ul>
+          <li>限流</li>
+        </ul>
+        <p>电阻如果串联在电路中可以起到限流作用，比如单片机IO口连接一个LED灯，通常需要串联一个电阻来起到限流作用，避免电流过大烧坏LED。一般LED通过的电流5到10mA，电压为1.7V到3.4V之间，限流电阻的计算公式为电源电压减去LED电压后除以流过LED的电流。</p>
+        </ul>
+        <img src="images/lesson1_slide8_1.jpg" alt="1.电阻" class="content-img" loading="lazy" />
+
+        <h2 id="section7">1.电阻</h2>
+        <p>电阻的作用</p>
+        <ul>
+          <li>分压</li>
+        </ul>
+        <p>电阻在串联电路中是要分得一部分电压的，所以可以起到分压作用。</p>
+        </ul>
+        <p>用高中知识去看，稳态下，限流和分压是完全等效的！因为U=IR</p>
+        </ul>
+        <p>但是限流和分压电阻在电路中，我们设计的时候的目的是不同的</p>
+        <img src="images/lesson1_slide9_1.jpg" alt="1.电阻" class="content-img" loading="lazy" />
+
+        <h2 id="section8">1.电阻</h2>
+        <p>电阻的作用（重点）</p>
+        <ul>
+          <li>上拉/下拉  电阻</li>
+        </ul>
+        <p>在MCU外围电路中有时需要将引脚固定在高电平或者低电平，避免将引脚处于浮空状态，需要通过一个电阻作为上拉电阻将引脚默认设置成高电平或者作为下拉电阻将引脚默认设置为低电平。如下图所示，电阻作为上拉电阻。</p>
+        </ul>
+        <p>（这里默认的意思是指没有别的电源的状态，如果这里给一个别的电源，这个上拉电阻或者下拉电阻起到的作用将会被忽略）</p>
+        <img src="images/lesson1_slide10_1.jpg" alt="1.电阻" class="content-img" loading="lazy" />
+
+        <h2 id="section9">2.电容</h2>
+        <p>电容：又叫电容器，是指容纳电荷本领的物理量。</p>
+        <p>电容一般用通常用“C”表示（Capacitance）</p>
+        <p>电容的单位是法拉，简称法，符号是F，常用的电容单位有毫法（mF）、微法（μF）、纳法（nF）和皮法（pF）等，单位为千进行换算，如1uF=1000nF；1nF=1000pF。</p>
+        <p>实际的电子产品应用中，根据电容“通交流，隔直流”的特性，在电路中所起的作用主要是储能与滤波。</p>
+        <img src="images/lesson1_slide11_1.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide11_2.jpg" alt="2.电容" class="content-img" loading="lazy" />
+
+        <h2 id="section10">2.电容（以下全是电容，不同电容的区别这里不细讲）</h2>
+        <img src="images/lesson1_slide12_1.jpg" alt="2.电容（以下全是电容，不同电容的区别这里不细讲）" class="content-img" loading="lazy" />
+
+        <h2 id="section11">2.电容</h2>
+        <p>（最常用的贴片电容是无法通过看去读取阻值的，从包装袋里面取出来就很难分辨了，所以这里学一下这些电容的耐压值就好了）</p>
+        <p>（贴片电容的大小都是看包装袋上写的什么。。。）</p>
+        <img src="images/lesson1_slide13_1.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide13_2.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide13_3.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide13_4.jpg" alt="2.电容" class="content-img" loading="lazy" />
+
+        <h2 id="section12">2.电容</h2>
+        <ul>
+          <li>作为源</li>
+        </ul>
+        <p>这里指的是电源关闭以后，电容可以当作电源（这种用法较少）</p>
+        <img src="images/lesson1_slide14_1.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide14_2.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide14_3.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide14_4.jpg" alt="2.电容" class="content-img" loading="lazy" />
+
+        <h2 id="section13">2.电容</h2>
+        <ul>
+          <li>作为源</li>
+          <li>滤波</li>
+        </ul>
+        <p>将整流以后的脉状波变为接近直流的平滑波，或将纹波及干扰波虑除。</p>
+        </ul>
+        <p>噪声</p>
+        </ul>
+        <p>滤波电容是电路里面最神奇的东西，遇事不决滤波电容。使用的频率非常高。</p>
+        <p>这里硬件的知识不细讲，其实认真学能学个两个月，给一个课下链接，这个老师讲的很好很详细，有兴趣可以看一下：https://www.bilibili.com/video/BV1Zigg69EHx?vd_source=f6b6a10e26623ec31731eab8af027a15</p>
+        <img src="images/lesson1_slide15_1.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide15_2.jpg" alt="2.电容" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide15_3.jpg" alt="2.电容" class="content-img" loading="lazy" />
+
+        <h2 id="section14">3.二极管</h2>
+        <p>二极管是用半导体材料(硅、硒、锗等)制成的一种电子器件 。二极管有两个电极，正极，又叫阳极；负极，又叫阴极，给二极管两极间加上正向电压时，二极管导通， 加上反向电压时，二极管截止。 二极管的导通和截止，则相当于开关的接通与断开 。</p>
+        <p>二极管具有单向导电性能，导通时电流方向是由阳极通过管子流向阴极。</p>
+        <p>二极管是最早诞生的半导体器件之一，其应用非常广泛。特别是在各种电子电路中，利用二极管和电阻、电容、电感等元器件进行合理的连接，构成不同功能的电路，可以实现对交流电整流、对调制信号检波、限幅和钳位以及对电源电压的稳压等多种功能 。</p>
+        <img src="images/lesson1_slide16_1.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide16_2.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+
+        <h2 id="section15">2.电容</h2>
+        <p>单位换算（重点）</p>
+        <img src="images/lesson1_slide17_1.jpg" alt="2.电容" class="content-img" loading="lazy" />
+
+        <h2 id="section16">3.二极管特性曲线</h2>
+        <img src="images/lesson1_slide18_1.jpg" alt="3.二极管特性曲线" class="content-img" loading="lazy" />
+
+        <h2 id="section17">3.二极管</h2>
+        <img src="images/lesson1_slide19_1.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide19_2.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide19_3.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide19_4.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide19_5.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide19_6.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+
+        <h2 id="section18">3.二极管</h2>
+        <img src="images/lesson1_slide20_1.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide20_2.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide20_3.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+
+        <h2 id="section19">3.二极管</h2>
+        <img src="images/lesson1_slide21_1.jpg" alt="3.二极管" class="content-img" loading="lazy" />
+
+        <h3>如何读懂原理图</h3>
+
+        <h3>原理图</h3>
+        <p>首先需要学习各个元器件的工作原理，能够挑选合适的元器件进行pcb设计。</p>
+        <p>元件符号</p>
+        <p>连接线</p>
+        <p>结点</p>
+        <p>注释</p>
+        <img src="images/lesson1_slide23_1.jpg" alt="原理图" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide23_2.jpg" alt="原理图" class="content-img" loading="lazy" />
+
+        <h2 id="section20">一一对应</h2>
+        <img src="images/lesson1_slide24_1.jpg" alt="一一对应" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide24_2.jpg" alt="一一对应" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide24_3.jpg" alt="一一对应" class="content-img" loading="lazy" />
+
+        <h2 id="section21">指南</h2>
+        <p>PCB设计——复现作品</p>
+        <p>模板视频链接：https://www.bilibili.com/video/BV1At421h7Ui?p=19&amp;vd_source=f6b6a10e26623ec31731eab8af027a15</p>
+        <p>ps：推荐可以直接看强化篇18-23集，二倍速。看完之后在自己对照着嘉立创使用二、嘉立创使用三的PPT去完成一个自己的电路板。</p>
+        <p>下面的PPT建议已经把强化篇18-23集二倍速看完再看PPT，不然可能会很迷茫。有什么问题可以在群里问学长，或者加管理员私聊</p>
+        <p>因为这个视频教程前面的课程讲的太过基础了，你可能要看半个月一个月，还感觉没有什么收获。不如直接速看视频然后进入实操环节。实操过程中PPT看不明白再去看视频或者问ai或者问qq群里面的学长学姐。尽量在两周之内学完嘉立创这一部分，后续自己想做什么东西收益会很高。</p>
+
+        <h2 id="section22">放置元器件</h2>
+        <p>三种路径都可以打开并放置元器件</p>
+        <img src="images/lesson1_slide26_1.jpg" alt="放置元器件" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide26_2.jpg" alt="放置元器件" class="content-img" loading="lazy" />
+        <img src="images/lesson1_slide26_3.jpg" alt="放置元器件" class="content-img" loading="lazy" />
+
+        <footer class="page-footer">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
+            <a href="index.html">← 返回首页</a>
+            <a href="lesson2.html">下一课 →</a>
+          </div>
+          <p>教程来源：B 站 expert 电子实验室 · 河北科技师范学院嵌入式系统学习社</p>
+          <p><a href="../index.html">返回资源导航</a></p>
+        </footer>
+      </article>
+    </main>
+  </div>
+  <script src="jlc.js"></script>
+</body>
+</html>

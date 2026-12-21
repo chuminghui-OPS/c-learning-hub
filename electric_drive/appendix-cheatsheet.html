@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>公式速查 · 电机与拖动题库</title>
+  <meta name="description" content="《电机与拖动》（唐介）超星学习通作业题整理：按知识点分类，含出处、标准答案与解析。" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="book.css" />
+</head>
+<body class="">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="index.html">电机与拖动题库</a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索题目、知识点、公式…" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/37 知识点完成</div><p class="storage-indicator" id="storage-status" role="status">正在检查本地存储…</p><a class="storage-link" href="index.html#learning-data">进度备份与恢复</a><nav class="side-nav"><div class="side-label">全书</div><a class="side-link" href="index.html">学习首页</a><a class="side-link" href="review.html">错题复习</a><div class="side-label">第1章 · 电机基础知识</div><a class="side-link ch-link" data-lesson="K1-1" href="chapters/01-k1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">K1-1 磁场与磁路基本概念</span></a><a class="side-link ch-link" data-lesson="K1-2" href="chapters/02-k1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">K1-2 铁磁材料的磁化与磁滞</span></a><a class="side-link ch-link" data-lesson="K1-3" href="chapters/03-k1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">K1-3 电磁感应与电磁力定律</span></a><a class="side-link ch-link" data-lesson="K1-4" href="chapters/04-k1-4.html"><span class="dot"></span><span class="num">04</span><span class="t">K1-4 铁心损耗与涡流</span></a><a class="side-link ch-link" data-lesson="K1-5" href="chapters/05-k1-5.html"><span class="dot"></span><span class="num">05</span><span class="t">K1-5 直流磁路与交流磁路</span></a><a class="side-link ch-link" data-lesson="K1-6" href="chapters/06-k1-6.html"><span class="dot"></span><span class="num">06</span><span class="t">K1-6 电机的分类与用途</span></a><div class="side-label">第2章 · 变压器</div><a class="side-link ch-link" data-lesson="K2-1" href="chapters/07-k2-1.html"><span class="dot"></span><span class="num">07</span><span class="t">K2-1 变压器的用途、结构与分类</span></a><a class="side-link ch-link" data-lesson="K2-2" href="chapters/08-k2-2.html"><span class="dot"></span><span class="num">08</span><span class="t">K2-2 变压器的工作原理</span></a><a class="side-link ch-link" data-lesson="K2-3" href="chapters/09-k2-3.html"><span class="dot"></span><span class="num">09</span><span class="t">K2-3 变压器的型号与额定值</span></a><a class="side-link ch-link" data-lesson="K2-4" href="chapters/10-k2-4.html"><span class="dot"></span><span class="num">10</span><span class="t">K2-4 变压器的运行分析（等效电路）</span></a><a class="side-link ch-link" data-lesson="K2-5" href="chapters/11-k2-5.html"><span class="dot"></span><span class="num">11</span><span class="t">K2-5 变压器的参数测定（空载试验与短路试验）</span></a><a class="side-link ch-link" data-lesson="K2-6" href="chapters/12-k2-6.html"><span class="dot"></span><span class="num">12</span><span class="t">K2-6 变压器的运行特性（外特性与效率）</span></a><a class="side-link ch-link" data-lesson="K2-7" href="chapters/13-k2-7.html"><span class="dot"></span><span class="num">13</span><span class="t">K2-7 三相变压器的联结组</span></a><a class="side-link ch-link" data-lesson="K2-8" href="chapters/14-k2-8.html"><span class="dot"></span><span class="num">14</span><span class="t">K2-8 变压器的并联运行</span></a><a class="side-link ch-link" data-lesson="K2-9" href="chapters/15-k2-9.html"><span class="dot"></span><span class="num">15</span><span class="t">K2-9 自耦变压器</span></a><a class="side-link ch-link" data-lesson="K2-10" href="chapters/16-k2-10.html"><span class="dot"></span><span class="num">16</span><span class="t">K2-10 仪用互感器</span></a><div class="side-label">第3章 · 异步电机的基本理论</div><a class="side-link ch-link" data-lesson="K3-1" href="chapters/17-k3-1.html"><span class="dot"></span><span class="num">17</span><span class="t">K3-1 异步电机的用途、种类与结构</span></a><a class="side-link ch-link" data-lesson="K3-2" href="chapters/18-k3-2.html"><span class="dot"></span><span class="num">18</span><span class="t">K3-2 三相异步电动机的工作原理</span></a><a class="side-link ch-link" data-lesson="K3-3" href="chapters/19-k3-3.html"><span class="dot"></span><span class="num">19</span><span class="t">K3-3 交流绕组的电动势与绕组参数</span></a><a class="side-link ch-link" data-lesson="K3-4" href="chapters/20-k3-4.html"><span class="dot"></span><span class="num">20</span><span class="t">K3-4 异步电动机的型号与额定值</span></a><a class="side-link ch-link" data-lesson="K3-5" href="chapters/21-k3-5.html"><span class="dot"></span><span class="num">21</span><span class="t">K3-5 异步电动机的电动势平衡方程式</span></a><a class="side-link ch-link" data-lesson="K3-6" href="chapters/22-k3-6.html"><span class="dot"></span><span class="num">22</span><span class="t">K3-6 异步电动机的磁通势平衡方程式</span></a><a class="side-link ch-link" data-lesson="K3-7" href="chapters/23-k3-7.html"><span class="dot"></span><span class="num">23</span><span class="t">K3-7 异步电动机的运行分析（等效电路）</span></a><a class="side-link ch-link" data-lesson="K3-8" href="chapters/24-k3-8.html"><span class="dot"></span><span class="num">24</span><span class="t">K3-8 异步电动机的功率和转矩</span></a><div class="side-label">第4章 · 异步电机的电力拖动</div><a class="side-link ch-link" data-lesson="K4-1" href="chapters/25-k4-1.html"><span class="dot"></span><span class="num">25</span><span class="t">K4-1 电力拖动系统的稳定运行</span></a><a class="side-link ch-link" data-lesson="K4-2" href="chapters/26-k4-2.html"><span class="dot"></span><span class="num">26</span><span class="t">K4-2 三相异步电动机的机械特性</span></a><a class="side-link ch-link" data-lesson="K4-3" href="chapters/27-k4-3.html"><span class="dot"></span><span class="num">27</span><span class="t">K4-3 三相异步电动机的起动</span></a><a class="side-link ch-link" data-lesson="K4-4" href="chapters/28-k4-4.html"><span class="dot"></span><span class="num">28</span><span class="t">K4-4 三相异步电动机的调速</span></a><a class="side-link ch-link" data-lesson="K4-5" href="chapters/29-k4-5.html"><span class="dot"></span><span class="num">29</span><span class="t">K4-5 三相异步电动机的制动</span></a><div class="side-label">第5章 · 同步电机</div><a class="side-link ch-link" data-lesson="K5-1" href="chapters/30-k5-1.html"><span class="dot"></span><span class="num">30</span><span class="t">K5-1 同步电机的基础知识</span></a><a class="side-link ch-link" data-lesson="K5-2" href="chapters/31-k5-2.html"><span class="dot"></span><span class="num">31</span><span class="t">K5-2 同步电动机的拖动</span></a><div class="side-label">第6章 · 直流电机与电力拖动</div><a class="side-link ch-link" data-lesson="K6-1" href="chapters/32-k6-1.html"><span class="dot"></span><span class="num">32</span><span class="t">K6-1 直流电机的基础知识</span></a><a class="side-link ch-link" data-lesson="K6-2" href="chapters/33-k6-2.html"><span class="dot"></span><span class="num">33</span><span class="t">K6-2 直流电动机的机械特性</span></a><a class="side-link ch-link" data-lesson="K6-3" href="chapters/34-k6-3.html"><span class="dot"></span><span class="num">34</span><span class="t">K6-3 直流电动机的起动</span></a><a class="side-link ch-link" data-lesson="K6-4" href="chapters/35-k6-4.html"><span class="dot"></span><span class="num">35</span><span class="t">K6-4 直流电动机的调速</span></a><a class="side-link ch-link" data-lesson="K6-5" href="chapters/36-k6-5.html"><span class="dot"></span><span class="num">36</span><span class="t">K6-5 直流电动机的制动</span></a><a class="side-link ch-link" data-lesson="K6-6" href="chapters/37-k6-6.html"><span class="dot"></span><span class="num">37</span><span class="t">K6-6 直流电机拖动综合计算</span></a><div class="side-label">附录</div><a class="side-link" href="appendix-sources.html">作业出处索引</a><a class="side-link" href="appendix-duplicates.html">重复题一览（23 组）</a><a class="side-link active" href="appendix-cheatsheet.html">公式速查</a></nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+      <article class="chapter">
+      <div class="crumb">附录 C / 公式速查</div>
+      <h1>公式速查</h1>
+      <p class="lead">37 个知识点的核心公式与要点，按 6 章排列。点知识点标题进入对应页面做作业题。</p>
+      <div class="on-page-toc"><span>跳到</span><a href="#chapter-1">第1章</a> <a href="#chapter-2">第2章</a> <a href="#chapter-3">第3章</a> <a href="#chapter-4">第4章</a> <a href="#chapter-5">第5章</a> <a href="#chapter-6">第6章</a></div>
+      <h2 id="chapter-1">第1章 · 电机基础知识</h2>
+      <p class="mod-desc">本章为全课程的共同基础：磁场与磁路、铁磁材料、电磁感应、铁心损耗，以及电机的分类与用途。题目来自“第1章 电机基础知识【2024】”。（共 48 题）</p>
+      <section class="cheat-kp" id="K1-1">
+        <h3><a href="chapters/01-k1-1.html"><span class="code">K1-1</span>磁场与磁路基本概念</a> <span class="stat-inline">· 9 题</span></h3>
+        <ul>
+          <li>磁感应强度 B=F/(Il)（单位 T）；磁场强度 H=B/(μ<sub>0</sub>μ<sub>r</sub>)（单位 A/m）。B 由电流和介质共同决定，H 只与励磁电流有关。</li>
+          <li>磁通 Φ=B·S；匀强磁场中 Φ=BScosθ。</li>
+          <li>磁路欧姆定律：Φ=F/R<sub>m</sub>，磁动势 F=NI，磁阻 R<sub>m</sub>=l/(μS)。</li>
+          <li>安培环路定律：∑Hl=∑NI。</li>
+          <li>真空磁导率 μ<sub>0</sub>=4π×10<sup>−7</sup> H/m；相对磁导率 μ<sub>r</sub>=μ/μ<sub>0</sub>，铁磁材料 μ<sub>r</sub>>>1。</li>
+          <li>气隙磁阻远大于铁心磁阻（R<sub>m</sub>∝l/μ），磁路计算中气隙磁压降往往占主导。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K1-2">
+        <h3><a href="chapters/02-k1-2.html"><span class="code">K1-2</span>铁磁材料的磁化与磁滞</a> <span class="stat-inline">· 16 题</span></h3>
+        <ul>
+          <li>起始磁化曲线 B–H：分为线性段、膝点、饱和段；饱和后 μ 下降。</li>
+          <li>磁滞回线：剩磁 B<sub>r</sub>、矫顽力 H<sub>c</sub>、饱和磁感应强度 B<sub>s</sub>；回线所围面积表示一个周期单位体积的磁滞损耗。</li>
+          <li>软磁材料：H<sub>c</sub> 小、回线窄、导磁好、损耗小，用作电机与变压器铁心（硅钢片、铸钢等）。</li>
+          <li>硬磁（永磁）材料：H<sub>c</sub> 大、回线宽、剩磁高，用作永磁体（铝镍钴、铁氧体、钕铁硼）。</li>
+          <li>铁磁材料的 μ 不是常数，随 H（饱和程度）变化；交流磁路中 μ 随工作点变化。</li>
+          <li>磁滞损耗 P<sub>h</sub>∝f·B<sub>m</sub><sup>n</sup>（n≈1.6~2）。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K1-3">
+        <h3><a href="chapters/03-k1-3.html"><span class="code">K1-3</span>电磁感应与电磁力定律</a> <span class="stat-inline">· 3 题</span></h3>
+        <ul>
+          <li>法拉第电磁感应定律：e=−N·dΦ/dt；匀强磁场中运动导体 e=Blv（方向由右手定则判断）。</li>
+          <li>正弦交变磁通下电动势有效值：E=4.44fNΦ<sub>m</sub>（Φ<sub>m</sub> 为每极主磁通幅值）。</li>
+          <li>电磁力：F=BIl（方向由左手定则判断）；载流导体在磁场中受力。</li>
+          <li>楞次定律：感应电流产生的磁通总是阻碍原磁通的变化。</li>
+          <li>电动机与发电机是可逆的：载流导体在磁场中运动时，电功率与机械功率相互转换。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K1-4">
+        <h3><a href="chapters/04-k1-4.html"><span class="code">K1-4</span>铁心损耗与涡流</a> <span class="stat-inline">· 7 题</span></h3>
+        <ul>
+          <li>铁损 P<sub>Fe</sub>=P<sub>h</sub>（磁滞损耗）+P<sub>w</sub>（涡流损耗）。</li>
+          <li>磁滞损耗 P<sub>h</sub>∝f·B<sub>m</sub><sup>n</sup>（n≈1.6~2）。</li>
+          <li>涡流损耗 P<sub>w</sub>∝f<sup>2</sup>B<sub>m</sub><sup>2</sup>d<sup>2</sup>/ρ（d 为硅钢片厚度，ρ 为电阻率）。</li>
+          <li>减小铁损的措施：硅钢片叠压、片间涂绝缘漆、加硅提高电阻率、减薄片厚。</li>
+          <li>铁损与磁通（电压）有关、与负载电流基本无关，变压器中称为不变损耗。</li>
+          <li>交变磁路中励磁电流包含磁化分量（无功）和铁损分量（有功）。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K1-5">
+        <h3><a href="chapters/05-k1-5.html"><span class="code">K1-5</span>直流磁路与交流磁路</a> <span class="stat-inline">· 9 题</span></h3>
+        <ul>
+          <li>直流磁路：磁通恒定，Φ=NI/R<sub>m</sub>，铁心中没有磁滞损耗和涡流损耗；只有电流变化时才产生磁滞效应。</li>
+          <li>交流磁路：磁通交变，铁心存在铁损；励磁电流包含建立磁场的无功分量和供给铁损的有功分量；由于饱和，励磁电流波形畸变（尖顶波）。</li>
+          <li>交流磁路中 Φ<sub>m</sub>≈U/(4.44fN)：主磁通由外加电压、频率和绕组匝数决定。</li>
+          <li>两类磁路都可用磁路欧姆定律计算，但交流时 μ 应取对应工作点的值，且需考虑铁损。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K1-6">
+        <h3><a href="chapters/06-k1-6.html"><span class="code">K1-6</span>电机的分类与用途</a> <span class="stat-inline">· 4 题</span></h3>
+        <ul>
+          <li>按功能分：发电机（机械能→电能）、电动机（电能→机械能）、调相机（无功补偿）、变压器（静止电机，变压变流）。</li>
+          <li>按电流种类分：直流电机、交流电机（同步电机、异步电机）。</li>
+          <li>同步电机转速严格等于同步转速 n<sub>1</sub>=60f/p；异步电机转速略低于同步转速。</li>
+          <li>变压器按相数分单相、三相；按绕组分双绕组、三绕组、自耦、多绕组。</li>
+          <li>电机是电力拖动系统的执行元件，实现电能与机械能之间的转换。</li>
+        </ul>
+      </section>
+      <h2 id="chapter-2">第2章 · 变压器</h2>
+      <p class="mod-desc">变压器是静止电机。本章按教材顺序覆盖用途结构、工作原理、额定值、运行分析、参数测定、运行特性、联结组、并联运行、自耦变压器与仪用互感器。（共 106 题）</p>
+      <section class="cheat-kp" id="K2-1">
+        <h3><a href="chapters/07-k2-1.html"><span class="code">K2-1</span>变压器的用途、结构与分类</a> <span class="stat-inline">· 13 题</span></h3>
+        <ul>
+          <li>用途：电力系统中升压送电、降压配电；工矿企业动力与照明供电；仪用互感器、电焊变压器、整流变压器等特殊变压器。</li>
+          <li>结构：铁心（心式、壳式）、绕组（同心式、交叠式）、绝缘、油箱与冷却装置。</li>
+          <li>分类：单相/三相；双绕组/三绕组/多绕组；油浸/干式；自耦/仪用/调压变压器；按冷却方式分油冷、风冷等。</li>
+          <li>铁心用硅钢片叠压、片间绝缘，以减少涡流损耗；绕组由绝缘铜（铝）线绕制。</li>
+          <li>三相组式变压器各相磁路彼此无关；三相心式变压器各相磁路彼此相关（共用铁心柱）。</li>
+          <li>变压器一、二次绕组匝数不等是变压的关键；绕组有首末端之分。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-2">
+        <h3><a href="chapters/08-k2-2.html"><span class="code">K2-2</span>变压器的工作原理</a> <span class="stat-inline">· 19 题</span></h3>
+        <ul>
+          <li>电磁感应原理：e=−N·dΦ/dt；e<sub>1</sub>、e<sub>2</sub> 同频同相变化，E<sub>1</sub>/E<sub>2</sub>=N<sub>1</sub>/N<sub>2</sub>。</li>
+          <li>主电动势有效值：E<sub>1</sub>=4.44fN<sub>1</sub>Φ<sub>m</sub>，E<sub>2</sub>=4.44fN<sub>2</sub>Φ<sub>m</sub>。</li>
+          <li>变比 k=E<sub>1</sub>/E<sub>2</sub>=N<sub>1</sub>/N<sub>2</sub>；空载时 U<sub>20</sub>≈E<sub>2</sub>=U<sub>1</sub>/k。</li>
+          <li>主磁通 Φ<sub>m</sub>≈U<sub>1</sub>/(4.44fN<sub>1</sub>)：由一次电压、频率和一次匝数决定；二次匝数 N<sub>2</sub> 增减不改变 Φ<sub>m</sub>，只改变 U<sub>20</sub>。</li>
+          <li>满载（电流为额定值）时：I<sub>1</sub>/I<sub>2</sub>≈N<sub>2</sub>/N<sub>1</sub>=1/k（磁通势平衡）。</li>
+          <li>主磁通起传递能量作用；漏磁通只产生漏抗压降，不传递能量。</li>
+          <li>变压器可变压、变流，不能变频；一次绕组接电源，二次绕组接负载；降压变压器 N<sub>1</sub>>N<sub>2</sub>，升压变压器 N<sub>1</sub>＜N<sub>2</sub>。</li>
+          <li>空载电流 I<sub>0</sub> 很小（约为 I<sub>1N</sub> 的 2%~10%），主要用来建立主磁通并供给铁损。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-3">
+        <h3><a href="chapters/09-k2-3.html"><span class="code">K2-3</span>变压器的型号与额定值</a> <span class="stat-inline">· 12 题</span></h3>
+        <ul>
+          <li>额定容量 S<sub>N</sub>：额定状态下副边输出的额定视在功率（kVA）。单相 S<sub>N</sub>=U<sub>2N</sub>I<sub>2N</sub>；三相 S<sub>N</sub>=√3U<sub>2N</sub>I<sub>2N</sub>。</li>
+          <li>额定电压 U<sub>1N</sub>/U<sub>2N</sub>：单相为绕组电压；三相为空载时高、低压绕组的线电压；二次额定电压指空载（一次加额定电压）时二次侧电压。</li>
+          <li>额定电流：三相 I<sub>1N</sub>=S<sub>N</sub>/(√3U<sub>1N</sub>)，I<sub>2N</sub>=S<sub>N</sub>/(√3U<sub>2N</sub>)（线电流）；单相 I<sub>N</sub>=S<sub>N</sub>/U<sub>N</sub>。</li>
+          <li>Y 联结：I<sub>线</sub>=I<sub>相</sub>，U<sub>线</sub>=√3U<sub>相</sub>；D 联结：U<sub>线</sub>=U<sub>相</sub>，I<sub>线</sub>=√3I<sub>相</sub>。</li>
+          <li>额定频率 50Hz；电压、电流、功率、频率均为额定值即为额定状态，也就是满载状态。</li>
+          <li>三相变压器额定电压指线电压，额定电流指线电流；计算相电压、相电流时必须先看接法。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-4">
+        <h3><a href="chapters/10-k2-4.html"><span class="code">K2-4</span>变压器的运行分析（等效电路）</a> <span class="stat-inline">· 5 题</span></h3>
+        <ul>
+          <li>折算原则：折算前后磁通势不变、功率不变、主磁通不变。</li>
+          <li>二次侧折合到一次侧（k=N<sub>1</sub>/N<sub>2</sub>）：E<sub>2</sub>′=kE<sub>2</sub>，U<sub>2</sub>′=kU<sub>2</sub>，I<sub>2</sub>′=I<sub>2</sub>/k，R<sub>2</sub>′=k<sup>2</sup>R<sub>2</sub>，X<sub>2</sub>′=k<sup>2</sup>X<sub>2</sub>。</li>
+          <li>一次侧折合到二次侧：U<sub>1</sub>′=U<sub>1</sub>/k，I<sub>1</sub>′=kI<sub>1</sub>，R<sub>1</sub>′=R<sub>1</sub>/k<sup>2</sup>，X<sub>1</sub>′=X<sub>1</sub>/k<sup>2</sup>。</li>
+          <li>基本方程：U<sub>1</sub>=−E<sub>1</sub>+I<sub>1</sub>(R<sub>1</sub>+jX<sub>1</sub>)，E<sub>1</sub>=E<sub>2</sub>′，I<sub>1</sub>=I<sub>0</sub>+(−I<sub>2</sub>′)，U<sub>2</sub>′=E<sub>2</sub>′−I<sub>2</sub>′(R<sub>2</sub>′+jX<sub>2</sub>′)。</li>
+          <li>励磁参数：Z<sub>0</sub>=U<sub>1</sub>/I<sub>0</sub>，R<sub>0</sub>=P<sub>Fe</sub>/I<sub>0</sub><sup>2</sup>（表示铁耗），X<sub>0</sub>=√(Z<sub>0</sub><sup>2</sup>−R<sub>0</sub><sup>2</sup>)（对应主磁通）。</li>
+          <li>漏抗 X<sub>1</sub>、X<sub>2</sub> 基本为常数；励磁电抗 X<sub>0</sub> 随磁路饱和程度增加而减小。</li>
+          <li>T 形等效电路：励磁支路 Z<sub>0</sub> 并在一次侧，串联支路为 R<sub>1</sub>+jX<sub>1</sub> 与 R<sub>2</sub>′+jX<sub>2</sub>′。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-5">
+        <h3><a href="chapters/11-k2-5.html"><span class="code">K2-5</span>变压器的参数测定（空载试验与短路试验）</a> <span class="stat-inline">· 14 题</span></h3>
+        <ul>
+          <li>空载试验：高压侧开路（二次侧开路），低压侧加额定电压，测 U<sub>0</sub>、I<sub>0</sub>、P<sub>0</sub>，用来计算励磁参数。</li>
+          <li>空载参数：Z<sub>0</sub>=U<sub>0</sub>/I<sub>0</sub>，R<sub>0</sub>=P<sub>0</sub>/I<sub>0</sub><sup>2</sup>，X<sub>0</sub>=√(Z<sub>0</sub><sup>2</sup>−R<sub>0</sub><sup>2</sup>)；低压侧测得的值折合到高压侧要乘 k<sup>2</sup>。</li>
+          <li>空载损耗 P<sub>0</sub> 包括铁损耗和很小的空载铜损耗，可近似认为 P<sub>0</sub>≈P<sub>Fe</sub>（不变损耗）。</li>
+          <li>短路试验：二次侧短路，一次侧加低电压使绕组电流达到额定电流，测 U<sub>k</sub>、I<sub>k</sub>、P<sub>k</sub>，用来计算短路参数。</li>
+          <li>短路参数：Z<sub>k</sub>=U<sub>k</sub>/I<sub>k</sub>，R<sub>k</sub>=P<sub>k</sub>/I<sub>k</sub><sup>2</sup>，X<sub>k</sub>=√(Z<sub>k</sub><sup>2</sup>−R<sub>k</sub><sup>2</sup>)。</li>
+          <li>短路损耗 P<sub>k</sub> 以铜损耗为主、铁损耗很小可忽略，故 P<sub>k</sub>≈额定电流下的铜损耗（可变损耗）。</li>
+          <li>为试验安全与仪表量程方便：空载试验在低压侧做（电压低、电流小）；短路试验在高压侧做（所加电压低、电流较小）。</li>
+          <li>短路电压百分数 u<sub>k</sub>%=U<sub>k</sub>/U<sub>1N</sub>×100%；短路阻抗越大，短路电流越小，电压变化率越大。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-6">
+        <h3><a href="chapters/12-k2-6.html"><span class="code">K2-6</span>变压器的运行特性（外特性与效率）</a> <span class="stat-inline">· 12 题</span></h3>
+        <ul>
+          <li>外特性 U<sub>2</sub>=f(I<sub>2</sub>)：U<sub>1</sub>=U<sub>1N</sub>、cosφ<sub>2</sub> 不变时，二次端电压随负载电流变化的曲线。</li>
+          <li>带电阻或感性负载时，U<sub>2</sub> 随 I<sub>2</sub> 增大而降低；带容性负载时可能升高。</li>
+          <li>电压调整率 ΔU%=(U<sub>2N</sub>−U<sub>2</sub>)/U<sub>2N</sub>×100%≈β(R<sub>k</sub>cosφ<sub>2</sub>+X<sub>k</sub>sinφ<sub>2</sub>)/U<sub>1N</sub>×100%（U<sub>2N</sub> 即空载电压、额定电压）。</li>
+          <li>损耗：铜损 P<sub>Cu</sub>∝I<sup>2</sup>，随负载变化，称可变损耗；铁损 P<sub>Fe</sub> 不随负载变化，称不变损耗。</li>
+          <li>效率 η=P<sub>2</sub>/P<sub>1</sub>=βS<sub>N</sub>cosφ<sub>2</sub>/(βS<sub>N</sub>cosφ<sub>2</sub>+P<sub>0</sub>+β<sup>2</sup>P<sub>kN</sub>)。</li>
+          <li>最大效率条件：不变损耗=可变损耗，即 P<sub>0</sub>=β<sup>2</sup>P<sub>kN</sub>，β<sub>m</sub>=√(P<sub>0</sub>/P<sub>kN</sub>)≈0.5~0.7。</li>
+          <li>额定电压下负载运行：负载电流增大→铜损增大、铁损基本不变。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-7">
+        <h3><a href="chapters/13-k2-7.html"><span class="code">K2-7</span>三相变压器的联结组</a> <span class="stat-inline">· 8 题</span></h3>
+        <ul>
+          <li>绕组的首末端标记与同名端决定绕组电动势的相位关系。</li>
+          <li>时钟表示法：高压侧线电动势相量作长针指 12 点，低压侧对应线电动势相量作短针，短针所指钟点数即为联结组号。</li>
+          <li>组号=（高、低压侧线电动势相位差）/30°；Y,y 只能得到偶数（0、2、4、6、8、10）；Y,d 只能得到奇数（1、3、5、7、9、11）。</li>
+          <li>标准联结组：Y,yn0、Y,y0、YN,d11、Y,d11、YN,y0 等。</li>
+          <li>判断步骤：①画高压侧线电动势相量；②按接法画低压侧绕组电动势相量；③确定 E<sub>ab</sub> 相对 E<sub>AB</sub> 的相位差并除以 30°。</li>
+          <li>变比 k=N<sub>1</sub>/N<sub>2</sub>（相电动势比、相电压比），与联结组无关。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-8">
+        <h3><a href="chapters/14-k2-8.html"><span class="code">K2-8</span>变压器的并联运行</a> <span class="stat-inline">· 5 题</span></h3>
+        <ul>
+          <li>理想并联条件：①变比相同（允许偏差 ±0.5%）；②联结组标号相同；③短路阻抗百分数 u<sub>k</sub>% 相等且阻抗角相近；④容量比不超过 3∶1。</li>
+          <li>联结组不同→二次侧电压有相位差→产生巨大的环流，绝对不允许并联。</li>
+          <li>变比不等→空载时二次侧已有电位差，产生环流，使变压器容量不能充分利用。</li>
+          <li>短路阻抗不等→负载分配不均：各台负载系数 β<sub>i</sub> 与 u<sub>ki</sub>% 成反比，u<sub>k</sub>% 小的变压器先达到满载。</li>
+          <li>负载分配：β<sub>i</sub>·u<sub>ki</sub>%=常数；S<sub>i</sub>=S<sub>总</sub>·(S<sub>iN</sub>/u<sub>ki</sub>%)/∑(S<sub>jN</sub>/u<sub>kj</sub>%)。</li>
+          <li>并联运行优点：提高供电可靠性和灵活性、便于检修与扩建、按负载投切提高运行效率。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-9">
+        <h3><a href="chapters/15-k2-9.html"><span class="code">K2-9</span>自耦变压器</a> <span class="stat-inline">· 5 题</span></h3>
+        <ul>
+          <li>自耦变压器一、二次绕组共用一部分绕组，既有磁的耦合，又有电的直接联系。</li>
+          <li>降压自耦变压器：一次侧为串联绕组+公共绕组，二次侧只是公共绕组，k=U<sub>1</sub>/U<sub>2</sub>=N<sub>1</sub>/N<sub>2</sub>。</li>
+          <li>优点：节省铜铁材料、体积小、重量轻、损耗小、效率高、电压变化率小。</li>
+          <li>缺点：短路阻抗小→短路电流大；一、二次电直接相连，无电气隔离作用，低压侧可能出现高压（中性点必须可靠接地）。</li>
+          <li>不能用于要求电气隔离的场合，也不宜作安全照明电源。</li>
+          <li>自耦调压器：变比可调，可平滑调压；自耦减压起动器用于笼型异步电动机降压起动。</li>
+          <li>自耦变压器的额定（通过）容量与电磁（感应传递）容量不同：电磁功率=(1−1/k)S<sub>N</sub>（降压时 k>1）。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K2-10">
+        <h3><a href="chapters/16-k2-10.html"><span class="code">K2-10</span>仪用互感器</a> <span class="stat-inline">· 13 题</span></h3>
+        <ul>
+          <li>电压互感器（PT）：相当于空载运行的降压变压器；一次绕组并联在被测电路上，二次侧接电压表等仪表。</li>
+          <li>电压互感器二次额定电压统一为 100V（或 100/√3V）；二次侧严禁短路（短路会烧毁互感器），允许开路。</li>
+          <li>电流互感器（CT）：相当于短路运行的升压变压器（二次侧处于短路状态）；一次绕组串联在被测电路中，匝数很少。</li>
+          <li>电流互感器二次额定电流统一为 5A（或 1A）；二次侧严禁开路（开路会产生高压危及安全并烧损铁心）。</li>
+          <li>使用注意：铁心与二次绕组的一端必须可靠接地；注意极性（同名端）；仪表读数按变比换算。</li>
+          <li>变比：电压互感器 K<sub>U</sub>=U<sub>1</sub>/U<sub>2</sub>≈N<sub>1</sub>/N<sub>2</sub>；电流互感器 K<sub>I</sub>=I<sub>1</sub>/I<sub>2</sub>≈N<sub>2</sub>/N<sub>1</sub>。</li>
+          <li>准确度等级：0.1、0.2、0.5、1、3 级，级数越小越准确。</li>
+        </ul>
+      </section>
+      <h2 id="chapter-3">第3章 · 异步电机的基本理论</h2>
+      <p class="mod-desc">本章讨论三相异步电动机的结构、工作原理、绕组电动势、额定值、电动势与磁通势平衡、等效电路及功率转矩关系，是第4章电力拖动分析的理论基础。（共 71 题）</p>
+      <section class="cheat-kp" id="K3-1">
+        <h3><a href="chapters/17-k3-1.html"><span class="code">K3-1</span>异步电机的用途、种类与结构</a> <span class="stat-inline">· 12 题</span></h3>
+        <ul>
+          <li>用途：作为电动机广泛用于工农业、交通运输、家用电器等；结构简单、运行可靠、维护方便、价格便宜。</li>
+          <li>种类：按转子结构分鼠笼式（单鼠笼、双鼠笼、深槽式）和绕线式；按相数分单相、三相；按防护方式分开启式、防护式、封闭式、防爆式。</li>
+          <li>定子组成：定子铁心（硅钢片叠压）、定子绕组（三相对称绕组）、机座、端盖。</li>
+          <li>转子组成：转子铁心、转子绕组（鼠笼绕组或绕线绕组）、转轴。</li>
+          <li>鼠笼式转子：导条（铜或铝）嵌入槽内，两端由端环短接；结构简单、坚固耐用、成本低，但不能在转子回路串电阻。</li>
+          <li>绕线式转子：三相对称绕组接成星形，经滑环和电刷引出，可外接起动或调速电阻。</li>
+          <li>气隙一般为 0.2~2mm，气隙越小励磁电流越小、功率因数越高。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K3-2">
+        <h3><a href="chapters/18-k3-2.html"><span class="code">K3-2</span>三相异步电动机的工作原理</a> <span class="stat-inline">· 21 题</span></h3>
+        <ul>
+          <li>三相对称电流通入三相对称绕组→合成磁动势为圆形旋转磁动势→气隙中形成旋转磁场。</li>
+          <li>同步转速 n<sub>1</sub>=60f<sub>1</sub>/p（p 为极对数）；转向由三相电流相序决定，调换任意两相电源线即可改变转向。</li>
+          <li>转差率 s=(n<sub>1</sub>−n)/n<sub>1</sub>，转速 n=(1−s)n<sub>1</sub>；转子频率 f<sub>2</sub>=sf<sub>1</sub>；转子电动势 E<sub>2s</sub>=sE<sub>2</sub>；转子漏抗 X<sub>2s</sub>=sX<sub>2</sub>。</li>
+          <li>运行状态：0＜s＜1 电动机状态（T 为驱动转矩）；s＜0（n>n<sub>1</sub>）回馈/发电状态（T 为制动转矩）；s>1（n 与 n<sub>1</sub> 反向）电磁制动状态；s=1 为起动瞬间。</li>
+          <li>转子导体切割旋转磁场产生感应电流，转子电流有功分量与气隙磁通作用产生电磁转矩，使转子跟随旋转磁场同向旋转。</li>
+          <li>异步电机必须有转差才能产生电磁转矩，故 s≠0、n≠n<sub>1</sub>。</li>
+          <li>电磁转矩 T=C<sub>T</sub>Φ<sub>m</sub>I<sub>2</sub>′cosφ<sub>2</sub>′，由转子电流有功分量与气隙磁通共同作用产生。</li>
+          <li>转差功率 P<sub>Cu2</sub>=sP<sub>e</sub>，转速越低转差损耗越大。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K3-3">
+        <h3><a href="chapters/19-k3-3.html"><span class="code">K3-3</span>交流绕组的电动势与绕组参数</a> <span class="stat-inline">· 10 题</span></h3>
+        <ul>
+          <li>极距 τ=Z/(2p)；每极每相槽数 q=Z/(2pm)；槽距角 α=p×360°/Z；m 为相数。</li>
+          <li>线圈节距 y=τ 为整距；y＜τ 为短距（一般 y≈(0.8~0.9)τ）。</li>
+          <li>短距系数 k<sub>y</sub>=sin(y/τ×90°)；分布系数 k<sub>q</sub>=sin(qα/2)/[q·sin(α/2)]；绕组系数 k<sub>w</sub>=k<sub>y</sub>·k<sub>q</sub>。</li>
+          <li>每相基波电动势有效值 E<sub>1</sub>=4.44f<sub>1</sub>N<sub>1</sub>k<sub>w1</sub>Φ<sub>m</sub>（N<sub>1</sub> 为每相串联匝数）。</li>
+          <li>短距、分布绕组可削弱谐波、改善电动势波形，但基波电动势略有减小。</li>
+          <li>单层/双层绕组；集中绕组 q=1，分布绕组 q>1；每相串联匝数等于每相各线圈组串联匝数之和除以并联支路数 a。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K3-4">
+        <h3><a href="chapters/20-k3-4.html"><span class="code">K3-4</span>异步电动机的型号与额定值</a> <span class="stat-inline">· 5 题</span></h3>
+        <ul>
+          <li>额定功率 P<sub>N</sub>：额定运行时转轴上输出的机械功率（kW）。</li>
+          <li>额定电压 U<sub>N</sub>：额定运行时定子绕组所接的线电压；额定电流 I<sub>N</sub>：额定运行时定子绕组的线电流。</li>
+          <li>额定转速 n<sub>N</sub>；额定频率 f<sub>N</sub>=50Hz；额定功率因数 cosφ<sub>N</sub>；额定效率 η<sub>N</sub>。</li>
+          <li>功率关系：P<sub>N</sub>=√3U<sub>N</sub>I<sub>N</sub>cosφ<sub>N</sub>η<sub>N</sub>。</li>
+          <li>额定转差率 s<sub>N</sub>=(n<sub>1</sub>−n<sub>N</sub>)/n<sub>1</sub>，一般为 0.01~0.06；额定状态即满载状态。</li>
+          <li>型号示例 Y132M-4：Y 表示三相异步电动机，132 为机座中心高（mm），M 为机座长度代号，4 为磁极数（p=2）。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K3-5">
+        <h3><a href="chapters/21-k3-5.html"><span class="code">K3-5</span>异步电动机的电动势平衡方程式</a> <span class="stat-inline">· 4 题</span></h3>
+        <ul>
+          <li>定子电动势平衡：U<sub>1</sub>=−E<sub>1</sub>+I<sub>1</sub>(R<sub>1</sub>+jX<sub>1</sub>)，E<sub>1</sub>=4.44f<sub>1</sub>N<sub>1</sub>k<sub>w1</sub>Φ<sub>m</sub>。</li>
+          <li>转子旋转时：E<sub>2s</sub>=sE<sub>2</sub>，X<sub>2s</sub>=sX<sub>2</sub>，f<sub>2</sub>=sf<sub>1</sub>；E<sub>2</sub>、X<sub>2</sub> 为转子静止（s=1）时的值。</li>
+          <li>转子电流 I<sub>2</sub>=sE<sub>2</sub>/√(R<sub>2</sub><sup>2</sup>+(sX<sub>2</sub>)<sup>2</sup>)，转子回路功率因数 cosφ<sub>2</sub>=R<sub>2</sub>/√(R<sub>2</sub><sup>2</sup>+(sX<sub>2</sub>)<sup>2</sup>)。</li>
+          <li>起动瞬间 s=1：E<sub>2s</sub>=E<sub>2</sub> 最大、f<sub>2</sub>=f<sub>1</sub>、I<sub>2</sub> 最大。</li>
+          <li>转子磁动势与定子磁动势同转速、同转向，二者相对静止。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K3-6">
+        <h3><a href="chapters/22-k3-6.html"><span class="code">K3-6</span>异步电动机的磁通势平衡方程式</a> <span class="stat-inline">· 6 题</span></h3>
+        <ul>
+          <li>磁通势平衡：F<sub>1</sub>+F<sub>2</sub>=F<sub>0</sub>，即 I<sub>1</sub>=I<sub>0</sub>+(−I<sub>2</sub>′)。</li>
+          <li>负载时主磁通 Φ<sub>m</sub> 基本不变（由 U<sub>1</sub>≈E<sub>1</sub>=4.44f<sub>1</sub>N<sub>1</sub>k<sub>w1</sub>Φ<sub>m</sub> 决定），定子电流随负载增大而增大以抵消转子磁动势。</li>
+          <li>励磁电流 I<sub>0</sub> 较大（约为额定电流的 20%~50%），因为异步电机气隙小、磁阻大。</li>
+          <li>三相对称绕组通入三相对称电流产生圆形旋转磁动势，每极幅值 F<sub>1</sub>=1.35(N<sub>1</sub>k<sub>w1</sub>/p)I<sub>1</sub>。</li>
+          <li>单相绕组通入单相交流电产生脉振磁动势，可分解为两个幅值减半、转向相反的旋转磁动势。</li>
+          <li>转子磁动势折算到定子侧：I<sub>2</sub>′=I<sub>2</sub>/k<sub>i</sub>，k<sub>i</sub>=(m<sub>1</sub>N<sub>1</sub>k<sub>w1</sub>)/(m<sub>2</sub>N<sub>2</sub>k<sub>w2</sub>)。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K3-7">
+        <h3><a href="chapters/23-k3-7.html"><span class="code">K3-7</span>异步电动机的运行分析（等效电路）</a> <span class="stat-inline">· 5 题</span></h3>
+        <ul>
+          <li>折算：E<sub>2</sub>′=E<sub>1</sub>=k<sub>e</sub>E<sub>2</sub>，I<sub>2</sub>′=I<sub>2</sub>/k<sub>i</sub>，R<sub>2</sub>′=k<sub>e</sub>k<sub>i</sub>R<sub>2</sub>，X<sub>2</sub>′=k<sub>e</sub>k<sub>i</sub>X<sub>2</sub>；k<sub>e</sub>=N<sub>1</sub>k<sub>w1</sub>/(N<sub>2</sub>k<sub>w2</sub>)。</li>
+          <li>频率折算：把旋转的转子等效为静止转子，在转子回路中串入附加电阻 R<sub>2</sub>′(1−s)/s。</li>
+          <li>T 形等效电路：R<sub>2</sub>′/s=R<sub>2</sub>′+R<sub>2</sub>′(1−s)/s；附加电阻 R<sub>2</sub>′(1−s)/s 上的功率代表总机械功率 P<sub>m</sub>。</li>
+          <li>三个电阻的功率：R<sub>2</sub>′(1−s)/s 上为总机械功率；R<sub>2</sub>′ 上为转子铜损；R<sub>2</sub>′/s 上为电磁功率 P<sub>e</sub>。</li>
+          <li>功率流程：P<sub>1</sub>=P<sub>Cu1</sub>+P<sub>Fe</sub>+P<sub>e</sub>；P<sub>e</sub>:P<sub>Cu2</sub>:P<sub>m</sub>=1:s:(1−s)；P<sub>Cu2</sub>=sP<sub>e</sub>，P<sub>m</sub>=(1−s)P<sub>e</sub>。</li>
+          <li>电磁功率 P<sub>e</sub>=m<sub>1</sub>I<sub>2</sub>′<sup>2</sup>R<sub>2</sub>′/s；转子铜损 P<sub>Cu2</sub>=m<sub>1</sub>I<sub>2</sub>′<sup>2</sup>R<sub>2</sub>′。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K3-8">
+        <h3><a href="chapters/24-k3-8.html"><span class="code">K3-8</span>异步电动机的功率和转矩</a> <span class="stat-inline">· 8 题</span></h3>
+        <ul>
+          <li>机械角速度 Ω=2πn/60；额定转矩 T<sub>N</sub>=9550P<sub>N</sub>(kW)/n<sub>N</sub>（N·m）。</li>
+          <li>电磁转矩 T=P<sub>e</sub>/Ω<sub>1</sub>，其中同步机械角速度 Ω<sub>1</sub>=2πn<sub>1</sub>/60。</li>
+          <li>输出转矩 T<sub>2</sub>=P<sub>2</sub>/Ω=60P<sub>2</sub>/(2πn)；空载转矩 T<sub>0</sub>=T<sub>mec</sub>+T<sub>ad</sub>；T=T<sub>2</sub>+T<sub>0</sub>。</li>
+          <li>电磁转矩物理表达式 T=C<sub>T</sub>Φ<sub>m</sub>I<sub>2</sub>′cosφ<sub>2</sub>′。</li>
+          <li>总机械功率 P<sub>m</sub>=P<sub>2</sub>+p<sub>mec</sub>+p<sub>ad</sub>=(1−s)P<sub>e</sub>；输入功率 P<sub>1</sub>=√3U<sub>N</sub>I<sub>N</sub>cosφ<sub>N</sub>。</li>
+          <li>功率平衡：P<sub>1</sub>=P<sub>Cu1</sub>+P<sub>Fe</sub>+P<sub>e</sub>；P<sub>e</sub>=P<sub>m</sub>+P<sub>Cu2</sub>；P<sub>m</sub>=P<sub>2</sub>+p<sub>mec</sub>+p<sub>ad</sub>。</li>
+        </ul>
+      </section>
+      <h2 id="chapter-4">第4章 · 异步电机的电力拖动</h2>
+      <p class="mod-desc">本章是考题最集中的部分：稳定运行条件、机械特性、起动、调速与制动。教材 4.1～4.5 节的作业题及两份补充习题均归入本章。（共 99 题）</p>
+      <section class="cheat-kp" id="K4-1">
+        <h3><a href="chapters/25-k4-1.html"><span class="code">K4-1</span>电力拖动系统的稳定运行</a> <span class="stat-inline">· 10 题</span></h3>
+        <ul>
+          <li>运动方程式：T−T<sub>z</sub>=J·dΩ/dt=(GD<sup>2</sup>/375)·dn/dt（T 与 T<sub>z</sub> 方向相同时取正）。</li>
+          <li>匀速（稳定）运行：T=T<sub>z</sub>；T>T<sub>z</sub> 加速；T＜T<sub>z</sub> 减速。</li>
+          <li>稳定运行条件：T=T<sub>z</sub> 且 dT/dn＜dT<sub>z</sub>/dn，即转速略增后 T＜T<sub>z</sub>，系统能自动回到平衡点。</li>
+          <li>负载类型：恒转矩负载（T<sub>z</sub>=常数，分反抗性、位能性）；恒功率负载（T<sub>z</sub>∝1/n）；通风机负载（T<sub>z</sub>∝n<sup>2</sup>）。</li>
+          <li>电力拖动系统组成：电源、控制设备、电动机、传动机构、工作机构。</li>
+          <li>判断稳定：在机械特性 T=f(n) 与负载特性 T<sub>z</sub>=f(n) 的交点处，条件 dT/dn＜dT<sub>z</sub>/dn 成立则为稳定平衡点。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K4-2">
+        <h3><a href="chapters/26-k4-2.html"><span class="code">K4-2</span>三相异步电动机的机械特性</a> <span class="stat-inline">· 18 题</span></h3>
+        <ul>
+          <li>理想空载转速 n<sub>0</sub>=n<sub>1</sub>=60f<sub>1</sub>/p；转差率 s=(n<sub>1</sub>−n)/n<sub>1</sub>。</li>
+          <li>电磁转矩参数式：T=m<sub>1</sub>pU<sub>1</sub><sup>2</sup>(R<sub>2</sub>′/s)/{2πf<sub>1</sub>[(R<sub>1</sub>+R<sub>2</sub>′/s)<sup>2</sup>+(X<sub>1σ</sub>+X<sub>2σ</sub>′)<sup>2</sup>]}。</li>
+          <li>实用表达式：T=2T<sub>m</sub>/(s/s<sub>m</sub>+s<sub>m</sub>/s)；额定点附近 T≈2T<sub>m</sub>s/s<sub>m</sub>。</li>
+          <li>临界转差率 s<sub>m</sub>≈R<sub>2</sub>′/X<sub>σ</sub>（∝R<sub>2</sub>′，与 U<sub>1</sub> 无关）；最大转矩 T<sub>m</sub>=U<sub>1</sub><sup>2</sup>/(2Ω<sub>1</sub>X<sub>σ</sub>)（∝U<sub>1</sub><sup>2</sup>，与 R<sub>2</sub>′ 无关）。</li>
+          <li>启动转矩 T<sub>st</sub> 为 s=1 时的转矩，T<sub>st</sub>∝U<sub>1</sub><sup>2</sup>；绕线转子适当串电阻可增大启动转矩。</li>
+          <li>过载能力 λ=T<sub>m</sub>/T<sub>N</sub>（一般 1.6~2.2）；启动倍数 T<sub>st</sub>/T<sub>N</sub>（约 0.9~2.0）。</li>
+          <li>固有特性：U<sub>1</sub>=U<sub>N</sub>、f<sub>1</sub>=f<sub>N</sub>、转子不串电阻；人为特性：降低电压、转子串电阻、定子串阻抗、改变频率等。</li>
+          <li>稳定工作区 0＜s＜s<sub>m</sub>（近似直线），不稳定区 s<sub>m</sub>＜s＜1；n=0 时 s=1，n=n<sub>1</sub> 时 s=0。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K4-3">
+        <h3><a href="chapters/27-k4-3.html"><span class="code">K4-3</span>三相异步电动机的起动</a> <span class="stat-inline">· 17 题</span></h3>
+        <ul>
+          <li>直接起动的问题：启动电流大（I<sub>st</sub>≈4~7I<sub>N</sub>），使电网电压下降并影响其他设备；启动转矩不大（T<sub>st</sub>≈0.9~2T<sub>N</sub>）。</li>
+          <li>起动要求：启动电流小、启动转矩足够大、启动时间短、设备简单经济。</li>
+          <li>直接起动条件：电动机容量相对电源变压器容量较小（一般不超过电源容量的 20%~30%）或按经验公式校验。</li>
+          <li>降压起动：①定子串电阻或电抗——I<sub>st</sub>、T<sub>st</sub> 随电压平方成比例降低，能耗大；②Y-△ 起动——I<sub>st</sub>、T<sub>st</sub> 均降为 △ 接直接起动的 1/3，仅适用于正常运行为 △ 接的电机；③自耦变压器降压起动——降为 k<sup>2</sup> 倍（k＜1）。</li>
+          <li>绕线式转子串电阻起动：增大转子电阻，减小 I<sub>st</sub>、增大 T<sub>st</sub>，可分级切除电阻保持较大启动转矩。</li>
+          <li>绕线式转子串频敏变阻器起动：等效电阻随转速升高、频率下降而自动减小，实现平滑无级起动。</li>
+          <li>软起动器：晶闸管调压，平滑启动、限制启动电流。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K4-4">
+        <h3><a href="chapters/28-k4-4.html"><span class="code">K4-4</span>三相异步电动机的调速</a> <span class="stat-inline">· 36 题</span></h3>
+        <ul>
+          <li>调速依据：n=(1−s)n<sub>1</sub>=(1−s)60f<sub>1</sub>/p，三条途径：改变极对数 p、改变频率 f<sub>1</sub>、改变转差率 s。</li>
+          <li>调速指标：调速范围 D=n<sub>max</sub>/n<sub>min</sub>；静差率 δ=Δn<sub>N</sub>/n<sub>0</sub>×100%；平滑性；经济性。D 与 δ 相互制约。</li>
+          <li>变极调速：改变定子绕组接法（Y→YY、△→YY 等）使 p 成倍变化、n<sub>1</sub> 成倍变化，有级调速；仅适用于笼型转子。Y→YY 近似恒转矩调速；△→YY 近似恒功率调速。</li>
+          <li>变频调速：基频以下保持 U<sub>1</sub>/f<sub>1</sub>=常数（恒压频比）使 Φ<sub>m</sub> 不变，为恒转矩调速；基频以上 U<sub>1</sub>≈U<sub>N</sub> 不变，Φ<sub>m</sub>∝1/f<sub>1</sub> 下降，为弱磁恒功率调速。调速范围宽、平滑、效率高。</li>
+          <li>变转差率调速：①定子调压（U<sub>1</sub> 降低，T<sub>m</sub>∝U<sub>1</sub><sup>2</sup>，范围小、损耗大，用于风机水泵）；②转子串电阻（绕线式，有级、特性变软、损耗大，恒转矩负载）；③串级调速（绕线式，转子串附加电动势，转差功率回馈或利用，效率高、平滑）；④电磁滑差离合器调速。</li>
+          <li>调速方式与负载匹配：恒转矩负载（起重机、卷扬机）选恒转矩调速（Y→YY、基频以下变频、转子串电阻）；恒功率负载（机床主传动）选恒功率调速（△→YY、弱磁变频）。</li>
+          <li>串级调速、转子串电阻只适用于绕线型；变极、变频适用于鼠笼型（绕线型也可变频）。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K4-5">
+        <h3><a href="chapters/29-k4-5.html"><span class="code">K4-5</span>三相异步电动机的制动</a> <span class="stat-inline">· 18 题</span></h3>
+        <ul>
+          <li>制动状态特征：电磁转矩 T 与转速 n 方向相反，电机吸收机械能（或电源与机械能同时输入）并转化为电能损耗。</li>
+          <li>能耗制动：切断三相交流电源，向定子绕组通入直流电产生恒定磁场，转子惯性旋转切割磁力线产生制动转矩；n=0 时制动转矩为零，可准确停车；制动平稳、电流小，需直流电源。</li>
+          <li>反接制动（电压反接）：交换任意两相电源，旋转磁场反向，s=(n<sub>1</sub>+n)/n<sub>1</sub>>1；制动转矩大、停车快，但电流大（须串制动电阻）、损耗大；n=0 前必须切断电源，否则电机反向起动。</li>
+          <li>倒拉反转制动（正接反转）：绕线式转子串入大电阻，位能负载（起重机下放重物）拉动转子反转，s>1，T 为制动转矩，稳定下放重物。</li>
+          <li>回馈（再生）制动：n>n<sub>1</sub>（s＜0），电机成为发电机，把系统减小的机械能变为电能回馈电网；发生在起重机下放重物、电车下坡、变极或变频降速过程；制动力矩较小但经济。</li>
+          <li>反接制动分为电压反接（正转反接）和倒拉反转（正接反转）两类。</li>
+        </ul>
+      </section>
+      <h2 id="chapter-5">第5章 · 同步电机</h2>
+      <p class="mod-desc">本章涵盖同步电机的基础知识（结构、电抗、电枢反应、功角特性、阻尼绕组）以及同步电动机的起动与拖动。（共 28 题）</p>
+      <section class="cheat-kp" id="K5-1">
+        <h3><a href="chapters/30-k5-1.html"><span class="code">K5-1</span>同步电机的基础知识</a> <span class="stat-inline">· 24 题</span></h3>
+        <ul>
+          <li>同步转速 n<sub>1</sub>=60f/p，f=pn/60；转速与频率严格保持同步，p=60f/n。</li>
+          <li>结构：定子（电枢铁心、三相对称绕组）与转子（磁极铁心、励磁绕组、滑环）；按转子分凸极式（水轮发电机，转速低、极数多）与隐极式（汽轮发电机，转速高、极数少）。</li>
+          <li>按用途分：同步发电机、同步电动机、同步调相机（补偿机）。</li>
+          <li>励磁方式：直流励磁机励磁、静止半导体整流励磁、旋转半导体（无刷）励磁。</li>
+          <li>同步电抗：直轴同步电抗 X<sub>d</sub>、交轴同步电抗 X<sub>q</sub>；隐极机 X<sub>d</sub>≈X<sub>q</sub>，凸极机 X<sub>d</sub>>X<sub>q</sub>。</li>
+          <li>电枢反应：定子磁动势对转子主磁场的作用，分直轴去磁、直轴增磁、交轴电枢反应。</li>
+          <li>功角特性：P<sub>e</sub>=mUE<sub>0</sub>sinθ/X<sub>s</sub>（隐极）；θ 为功率角。转子磁极滞后合成旋转磁场 θ 角时为电动机状态（产生驱动转矩），超前时为发电机状态。</li>
+          <li>阻尼绕组（起动绕组）：抑制转速振荡（阻尼作用）；同步电动机中用作异步起动。</li>
+          <li>调相机：不带机械负载的同步电动机，调节励磁可改变无功功率（过励呈容性，补偿电网）。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K5-2">
+        <h3><a href="chapters/31-k5-2.html"><span class="code">K5-2</span>同步电动机的拖动</a> <span class="stat-inline">· 4 题</span></h3>
+        <ul>
+          <li>同步电动机特点：转速恒等于同步转速、不随负载变化；过载能力较大；功率因数可通过励磁调节（正常励磁 cosφ=1，过励呈容性可改善电网功率因数，欠励呈感性）。</li>
+          <li>同步电动机不能自起动（转子惯量大，定子旋转磁场对静止转子的平均转矩为零）；起动方法：异步起动、辅助电动机起动、变频起动。</li>
+          <li>异步起动步骤：励磁绕组经电阻短接（不能开路）→定子加三相电压→起动绕组产生异步转矩→接近 n<sub>1</sub> 时切除电阻、投入直流励磁→牵入同步。</li>
+          <li>同步电动机的机械特性：绝对硬特性（n=n<sub>1</sub>=常数），不能调速。</li>
+          <li>同步电动机的转矩 T∝UE<sub>0</sub>sinθ/X<sub>s</sub>，最大转矩与电压、励磁电流有关。</li>
+        </ul>
+      </section>
+      <h2 id="chapter-6">第6章 · 直流电机与电力拖动</h2>
+      <p class="mod-desc">本章涵盖直流电机的基本原理与额定值、机械特性、起动、调速、制动及综合计算，题目主要来自“直流电机拖动习题-2024”。（共 59 题）</p>
+      <section class="cheat-kp" id="K6-1">
+        <h3><a href="chapters/32-k6-1.html"><span class="code">K6-1</span>直流电机的基础知识</a> <span class="stat-inline">· 7 题</span></h3>
+        <ul>
+          <li>结构：定子（主磁极、换向极、机座、电刷装置）、转子（电枢铁心、电枢绕组、换向器、转轴）。</li>
+          <li>工作原理：电枢导体切割主磁场产生交变感应电动势，经换向器和电刷变为直流；电动机则是载流导体在磁场中受电磁力产生电磁转矩。</li>
+          <li>感应电动势 E=C<sub>e</sub>Φn（C<sub>e</sub>=pN/(60a)）；电磁转矩 T=C<sub>T</sub>ΦI<sub>a</sub>（C<sub>T</sub>=pN/(2πa)）；T=9.55C<sub>e</sub>ΦI<sub>a</sub>。</li>
+          <li>电枢回路电压方程：电动机 U=E+I<sub>a</sub>R<sub>a</sub>，I<sub>a</sub>=(U−E)/R<sub>a</sub>；发电机 E=U+I<sub>a</sub>R<sub>a</sub>。</li>
+          <li>E 方向由右手定则、T 方向由左手定则判断；E＜U 时为电动状态，E>U（转速超过理想空载转速）时为回馈发电状态。</li>
+          <li>励磁方式：他励、并励、串励、复励；并励直流电动机改变电源极性时励磁电流与电枢电流同时反向，转矩方向不变，转向不变。</li>
+          <li>额定值：P<sub>N</sub>（输出机械功率）、U<sub>N</sub>、I<sub>N</sub>、n<sub>N</sub>；输入 P<sub>1</sub>=U<sub>N</sub>I<sub>N</sub>，P<sub>N</sub>=P<sub>1</sub>−∑p=ηP<sub>1</sub>。</li>
+          <li>电枢反应使主磁场削弱并畸变；换向极改善换向，补偿绕组抵消电枢反应。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K6-2">
+        <h3><a href="chapters/33-k6-2.html"><span class="code">K6-2</span>直流电动机的机械特性</a> <span class="stat-inline">· 15 题</span></h3>
+        <ul>
+          <li>转速公式：n=(U−I<sub>a</sub>R<sub>a</sub>)/(C<sub>e</sub>Φ)=U/(C<sub>e</sub>Φ)−R<sub>a</sub>T/(C<sub>e</sub>C<sub>T</sub>Φ<sup>2</sup>)。</li>
+          <li>理想空载转速 n<sub>0</sub>=U/(C<sub>e</sub>Φ)；转速降 Δn=R<sub>a</sub>I<sub>a</sub>/(C<sub>e</sub>Φ)；斜率 β=R<sub>a</sub>/(C<sub>e</sub>C<sub>T</sub>Φ<sup>2</sup>)。</li>
+          <li>固有特性：U=U<sub>N</sub>、Φ=Φ<sub>N</sub>、电枢不串电阻，是一条稍向下倾斜（硬度较高）的直线。</li>
+          <li>人为特性：①电枢串电阻——n<sub>0</sub> 不变、斜率变大，特性变软，是一组以理想空载转速为共同点的直线；②降低电压——n<sub>0</sub> 降低、斜率不变，平行下移；③弱磁——Φ 减小，n<sub>0</sub> 升高、斜率变大，特性变软（升速）。</li>
+          <li>注意：降压时斜率不变只是平移，并非所有人为特性都比固有特性软，故“人为特性都比固有特性软”错。</li>
+          <li>串励电动机：I<sub>f</sub>=I<sub>a</sub>，Φ∝I<sub>a</sub>，T∝I<sub>a</sub><sup>2</sup>，转速随负载增大迅速下降，特性很软；不能空载运行（会飞车）。</li>
+          <li>机械特性是电动机转速 n 与电磁转矩 T 之间的关系 n=f(T)。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K6-3">
+        <h3><a href="chapters/34-k6-3.html"><span class="code">K6-3</span>直流电动机的起动</a> <span class="stat-inline">· 11 题</span></h3>
+        <ul>
+          <li>直接起动问题：起动瞬间 n=0、E=0，I<sub>st</sub>=U/R<sub>a</sub>≈(10~20)I<sub>N</sub>，电流过大会损坏换向器与绕组、冲击电网。</li>
+          <li>起动要求：启动电流限制在一定范围内（约 1.5~2I<sub>N</sub>），启动转矩足够大，启动设备简单、经济、可靠。</li>
+          <li>起动方法：①电枢串电阻分级起动（起动电阻逐级切除）；②降低电枢电压起动（需可调压直流电源）；③弱磁不能用于起动。</li>
+          <li>串电阻起动：I<sub>st</sub>=U/(R<sub>a</sub>+R<sub>st</sub>)，T<sub>st</sub>=C<sub>T</sub>ΦI<sub>st</sub>；电阻分级使电流在 I<sub>1</sub>、I<sub>2</sub> 之间波动。</li>
+          <li>起动时励磁绕组必须全部接入，励磁回路不能串电阻，更不能断路（防止飞车）。</li>
+          <li>反转：改变电枢电压极性或改变励磁电流方向；二者同时改变则转向不变。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K6-4">
+        <h3><a href="chapters/35-k6-4.html"><span class="code">K6-4</span>直流电动机的调速</a> <span class="stat-inline">· 12 题</span></h3>
+        <ul>
+          <li>调速公式：n=U/(C<sub>e</sub>Φ)−R<sub>a</sub>T/(C<sub>e</sub>C<sub>T</sub>Φ<sup>2</sup>)，对应三种方法：电枢串电阻、改变电枢电压、改变磁通（弱磁）。</li>
+          <li>调速指标：调速范围 D=n<sub>max</sub>/n<sub>min</sub>；静差率 δ=Δn<sub>N</sub>/n<sub>0</sub>×100%；要求 δ 小则机械特性要硬。</li>
+          <li>电枢串电阻调速：n<sub>0</sub> 不变，只能向下调速，有级、特性变软、损耗大，属恒转矩调速。</li>
+          <li>降低电枢电压调速：n<sub>0</sub> 随 U 降低而下移，斜率不变，平滑、范围宽，属恒转矩调速，需可调压电源。</li>
+          <li>弱磁调速：Φ 减小，n<sub>0</sub> 升高，只能向上调速，范围较小，属恒功率调速；弱磁过高会使换向恶化、受机械强度限制。</li>
+          <li>调速方式选择：恒转矩负载（起重机、卷扬机）用降压或串电阻；恒功率负载（机床主传动）用弱磁。</li>
+          <li>理想空载转速 n<sub>0</sub>=U/(C<sub>e</sub>Φ)；斜率 β=R<sub>a</sub>/(C<sub>e</sub>C<sub>T</sub>Φ<sup>2</sup>)。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K6-5">
+        <h3><a href="chapters/36-k6-5.html"><span class="code">K6-5</span>直流电动机的制动</a> <span class="stat-inline">· 9 题</span></h3>
+        <ul>
+          <li>能耗制动：电枢切断电源后串入制动电阻（或直接短接），电机作发电机运行，动能消耗在电阻上；T 与 n 反向，n=0 时 T=0，可准确停车。</li>
+          <li>电压反接制动：电枢电压反接并串入较大制动电阻，I<sub>a</sub>=(−U−E)/R<sub>a</sub>，制动转矩大，n=0 时须切断电源否则反向起动。</li>
+          <li>倒拉反转制动：位能负载（起重机下放重物）拉动电枢反转，电枢串大电阻，T 为制动转矩。</li>
+          <li>回馈（再生）制动：当 n>n<sub>0</sub>（E>U）时 I<sub>a</sub> 反向，电磁转矩变为制动转矩，电能回馈电网；只能在 E>U 时出现（升高转速、弱磁或降压）。</li>
+          <li>制动状态判断：T 与 n 方向相反→制动；T 与 n 同向→电动。</li>
+          <li>制动电阻越小，制动电流和制动转矩越大，制动越快，但受换向与发热限制。</li>
+        </ul>
+      </section>
+      <section class="cheat-kp" id="K6-6">
+        <h3><a href="chapters/37-k6-6.html"><span class="code">K6-6</span>直流电机拖动综合计算</a> <span class="stat-inline">· 5 题</span></h3>
+        <ul>
+          <li>功率平衡：P<sub>1</sub>=U<sub>N</sub>I<sub>N</sub>；P<sub>1</sub>=P<sub>N</sub>+p<sub>Cua</sub>+p<sub>Cuf</sub>+p<sub>Fe</sub>+p<sub>mec</sub>+p<sub>ad</sub>；P<sub>N</sub>=T<sub>2</sub>Ω。</li>
+          <li>电枢铜损 p<sub>Cua</sub>=I<sub>a</sub><sup>2</sup>R<sub>a</sub>；励磁铜损 p<sub>Cuf</sub>=I<sub>f</sub><sup>2</sup>R<sub>f</sub>；电刷接触损耗约 2ΔU<sub>b</sub>I<sub>a</sub>。</li>
+          <li>基本关系：E=C<sub>e</sub>Φn；T=C<sub>T</sub>ΦI<sub>a</sub>；I<sub>a</sub>=(U−E)/R<sub>a</sub>；n=(U−I<sub>a</sub>R<sub>a</sub>)/(C<sub>e</sub>Φ)；Ω=2πn/60；T=9550P<sub>2</sub>(kW)/n。</li>
+          <li>并励发电机：I<sub>a</sub>=I+I<sub>f</sub>，E=U+I<sub>a</sub>R<sub>a</sub>，P<sub>2</sub>=UI；他励电动机：I<sub>a</sub>=I<sub>N</sub>，输入 P<sub>1</sub>=U<sub>N</sub>I<sub>N</sub>。</li>
+          <li>制动电阻：能耗制动 R<sub>b</sub>=E/I<sub>b</sub>−R<sub>a</sub>；电压反接制动 R<sub>b</sub>=(U+E)/I<sub>b</sub>−R<sub>a</sub>（I<sub>b</sub> 为允许的制动电流）。</li>
+          <li>额定效率 η<sub>N</sub>=P<sub>N</sub>/P<sub>1</sub>×100%；输入功率 P<sub>1</sub>=P<sub>N</sub>/η<sub>N</sub>。</li>
+        </ul>
+      </section>
+      </article>
+    </main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/search-index.js"></script>
+  <script src="js/study-state.js"></script>
+  <script src="book.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/learning.js"></script>
+  <script src="js/backup.js"></script>
+</body>
+</html>
