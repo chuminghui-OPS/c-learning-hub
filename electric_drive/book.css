@@ -731,38 +731,44 @@ table.data td, table.data th { overflow-wrap: anywhere; }
 .import-preview label { display: block; margin-bottom: 6px; }
 .import-preview select { width: 100%; min-width: 0; max-width: 100%; padding: 10px 4px; font: inherit; color: var(--ink); background: var(--content-bg); border: 1px solid var(--line); border-radius: 4px; }
 
-/* ===== 电机与拖动题库：在 c-learning-hub 书页样式基础上的题目组件 ===== */
+/* ===== 题库页面：在 c-learning-hub 书页样式基础上的题目组件（方案 C · 浅底卡片）===== */
 :root {
   --red: #c5221f;
   --red-bg: #fce8e6;
   --fig-bg: #ffffff;
+  --q-surface: #f5f7fa;
+  --q-surface-2: #f8fafc;
+  --q-card-border: #e9ecf1;
 }
 [data-theme="dark"] {
   --red: #ff8a80;
   --red-bg: #3b1614;
+  --q-surface: #27272e;
+  --q-surface-2: #232329;
+  --q-card-border: #2d2d35;
 }
 
-/* 题目卡片 */
+/* 工具栏 */
 .q-toolbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 12px;
-  margin: 2px 0 6px;
+  margin: 2px 0 12px;
   padding: 10px 0;
   border-bottom: 1px solid var(--line);
   font-size: 13px;
   color: var(--muted);
 }
 .q-toolbar .btn {
-  min-height: 34px;
-  height: 34px;
+  min-height: 32px;
+  height: 32px;
   padding: 0 12px;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 600;
 }
 .q-toolbar select {
-  height: 34px;
+  height: 32px;
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 0 8px;
@@ -776,21 +782,24 @@ table.data td, table.data th { overflow-wrap: anywhere; }
   font-variant-numeric: tabular-nums;
 }
 
+/* 题目卡片：一题一卡，题干为主、控件退后 */
 .q-card {
   position: relative;
-  padding: 20px 0 18px;
-  border-bottom: 1px solid var(--line);
+  margin: 0 0 10px;
+  padding: 14px 18px 12px;
+  border: 1px solid var(--q-card-border);
+  border-radius: 10px;
+  background: var(--content-bg);
   scroll-margin-top: calc(var(--header-h) + 12px);
 }
 .q-card:target {
   animation: q-flash 1.6s ease-out 1;
 }
 @keyframes q-flash {
-  0% { background: var(--accent-soft); box-shadow: 0 0 0 10px var(--accent-soft); }
-  100% { background: transparent; box-shadow: 0 0 0 10px transparent; }
+  0% { background: var(--accent-soft); background: var(--accent-soft); }
+  100% { background: var(--content-bg); }
 }
 .q-card.is-wrong {
-  padding-left: 14px;
   box-shadow: inset 3px 0 0 var(--red);
 }
 .q-card[hidden] { display: none !important; }
@@ -806,38 +815,45 @@ table.data td, table.data th { overflow-wrap: anywhere; }
 }
 .q-no {
   font-family: var(--mono);
-  font-weight: 700;
-  font-size: 13px;
-  color: var(--accent);
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--muted);
 }
 .q-qid {
   font-family: var(--mono);
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--muted);
+  opacity: .7;
 }
 .q-type {
   display: inline-block;
-  padding: 1px 8px;
+  padding: 4px 8px;
   border-radius: 4px;
   background: var(--accent-soft);
   color: var(--accent);
   font-weight: 600;
-  font-size: 12px;
+  font-size: 11.5px;
+  line-height: 1;
   white-space: nowrap;
 }
 .q-src {
   margin-left: auto;
   text-align: right;
   line-height: 1.5;
+  font-size: 11.5px;
+  color: var(--muted);
 }
 
+/* 题干：整张卡片里字号最大、加粗 */
 .q-stem {
-  font-size: 15.5px;
-  line-height: 1.8;
+  font-size: 17.5px;
+  font-weight: 600;
+  line-height: 1.65;
   color: var(--ink);
 }
 .q-stem.is-figure {
   font-size: 13px;
+  font-weight: 400;
   color: var(--muted);
 }
 .q-figs {
@@ -859,12 +875,12 @@ table.data td, table.data th { overflow-wrap: anywhere; }
   padding: 4px;
 }
 
-/* 选项 */
+/* 选项：小号、无边框、浅灰底块 */
 .q-opts {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  margin: 14px 0 2px;
+  gap: 6px;
+  margin: 10px 0 0;
 }
 .q-opts.imgs {
   flex-direction: row;
@@ -874,25 +890,28 @@ table.data td, table.data th { overflow-wrap: anywhere; }
 .q-opt {
   display: flex;
   align-items: flex-start;
-  gap: 8px;
+  gap: 6px;
   width: 100%;
-  min-height: 44px;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--content-bg);
+  padding: 6px 11px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: var(--q-surface);
   color: var(--ink);
   font: inherit;
-  font-size: 14.5px;
-  line-height: 1.65;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
   text-align: left;
   overflow-wrap: anywhere;
 }
 button.q-opt { cursor: pointer; }
-button.q-opt:hover:not(:disabled) { border-color: var(--accent); }
+button.q-opt:hover:not(:disabled) { background: var(--accent-soft); }
 .q-opt .ol {
   flex-shrink: 0;
+  min-width: 14px;
   font-weight: 700;
+  font-size: 13px;
+  color: var(--muted);
 }
 .q-opt .ot { min-width: 0; }
 .q-opt imgs { display: block; }
@@ -905,96 +924,120 @@ button.q-opt:hover:not(:disabled) { border-color: var(--accent); }
 }
 .q-opts.imgs .q-opt .ol { align-self: flex-start; }
 .q-opt.correct {
-  border-color: var(--ok);
   background: var(--ok-bg);
   color: var(--ok);
+  border-color: transparent;
   font-weight: 700;
 }
+.q-opt.correct .ol { color: var(--ok); }
 .q-opt.wrong {
-  border-color: var(--red);
   background: var(--red-bg);
   color: var(--red);
+  border-color: transparent;
 }
+.q-opt.wrong .ol { color: var(--red); }
 .q-opt.sel {
-  border-color: var(--accent);
   background: var(--accent-soft);
+  border-color: transparent;
   font-weight: 600;
 }
 .q-opt:disabled { cursor: default; opacity: 1; }
 
-/* 自评与反馈 */
+/* 自评与反馈：文字型小控件，反馈靠左、按钮靠右 */
 .q-foot {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  margin-top: 12px;
+  justify-content: flex-end;
+  gap: 2px 8px;
+  margin-top: 8px;
 }
 .q-btn {
-  min-height: 34px;
-  padding: 0 12px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: var(--content-bg);
-  color: var(--ink-2);
+  min-height: 28px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--muted);
   font: inherit;
-  font-size: 13px;
+  font-size: 12.5px;
   cursor: pointer;
 }
-.q-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.q-btn:hover:not(:disabled) { color: var(--accent); }
 .q-btn:disabled { cursor: default; opacity: .55; }
 .q-btn.ok.active {
-  border-color: var(--ok);
-  background: var(--ok-bg);
   color: var(--ok);
   font-weight: 700;
   opacity: 1;
 }
 .q-btn.no.active {
-  border-color: var(--red);
-  background: var(--red-bg);
   color: var(--red);
   font-weight: 700;
   opacity: 1;
 }
+.q-btn.q-submit {
+  border: 1px solid var(--line);
+  background: var(--content-bg);
+  color: var(--ink-2);
+  padding: 0 10px;
+}
 .q-fb {
-  margin-left: auto;
-  font-size: 13.5px;
+  order: -1;
+  margin-right: auto;
+  font-size: 12.5px;
   font-weight: 600;
 }
 .q-fb:empty { display: none; }
 .q-fb.ok { color: var(--ok); }
 .q-fb.no { color: var(--red); }
 
-/* 答案与解析 */
+/* 答案与解析：降为文字链接 + 浅底解析块，不再叠边框盒子 */
 .q-ans {
-  margin-top: 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--bg);
+  margin-top: 4px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
 }
 .q-ans summary {
-  padding: 10px 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  list-style: none;
   font-weight: 600;
-  font-size: 14px;
+  font-size: 12.5px;
   color: var(--accent);
-  border-radius: 8px;
-  list-style-position: inside;
+  border-radius: 0;
+  cursor: pointer;
 }
-.q-ans summary:hover { background: var(--accent-soft); }
-.q-ans[open] summary { border-bottom: 1px solid var(--line); border-radius: 8px 8px 0 0; }
-.q-ans-body { padding: 2px 14px 14px; }
+.q-ans summary::-webkit-details-marker { display: none; }
+.q-ans summary::after { content: "▾"; font-size: 10px; }
+.q-ans[open] summary::after { content: "▴"; }
+.q-ans summary:hover {
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.q-ans[open] summary { border-bottom: 0; border-radius: 0; }
+.q-ans-body {
+  margin-top: 6px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--q-surface-2);
+}
 .q-row {
-  margin: 12px 0;
-  font-size: 14.5px;
-  line-height: 1.8;
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.7;
   color: var(--ink-2);
 }
-.q-row .lbl { font-weight: 700; margin-right: 6px; }
+.q-row + .q-row { margin-top: 3px; }
+.q-row .lbl { font-weight: 600; margin-right: 6px; color: var(--muted); }
 .q-row.ans .lbl,
 .q-row.ans .val { color: var(--ok); }
+.q-row.ans .lbl { font-weight: 700; }
 .q-row.ans .val { font-weight: 700; overflow-wrap: anywhere; }
-.q-row.exp .lbl { color: var(--accent); }
+.q-row.exp .lbl { color: var(--muted); font-weight: 600; }
 .q-ans-imgs {
   display: flex;
   flex-direction: column;
@@ -1005,9 +1048,9 @@ button.q-opt:hover:not(:disabled) { border-color: var(--accent); }
 
 /* 重复题红字标注 */
 .q-dup {
-  margin: 12px 0 0;
-  font-size: 13px;
-  line-height: 1.75;
+  margin: 9px 0 0;
+  font-size: 12px;
+  line-height: 1.7;
   color: var(--red);
   font-weight: 600;
 }
@@ -1016,8 +1059,10 @@ button.q-opt:hover:not(:disabled) { border-color: var(--accent); }
 
 /* 跨知识点合并的指针条目 */
 .q-pointer {
-  padding: 14px 0;
-  border-bottom: 1px dashed var(--line);
+  margin: 0 0 10px;
+  padding: 12px 18px;
+  border: 1px dashed var(--q-card-border);
+  border-radius: 10px;
   font-size: 14px;
   line-height: 1.75;
   color: var(--ink-2);
@@ -1056,9 +1101,36 @@ table.data td.num, table.data th.num { text-align: center; font-variant-numeric:
 .dup-loc { display: block; }
 .dup-loc + .dup-loc { margin-top: 2px; }
 
+/* 电力电子学等补充：题干/选项内嵌公式图片 */
+.q-stem img, .t-stem img { max-width: 100%; height: auto; }
+img.qimg-sm {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 100%;
+  height: auto;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0 1px;
+}
+img.qimg-lg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: var(--fig-bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 4px;
+  margin: 8px 0;
+}
+.q-opt .ot img.qimg-sm, .t-opt .t-ot img.qimg-sm { display: inline-block; background: transparent; border: 0; padding: 0; margin: 0 1px; }
+.q-opt .ot img.qimg-lg, .t-opt .t-ot img.qimg-lg { display: block; background: var(--fig-bg); border: 1px solid var(--line); border-radius: 4px; padding: 4px; margin: 6px 0; background-clip: padding-box; }
+.q-stem p, .t-stem p { margin: 0 0 6px; }
+.q-stem p:last-child, .t-stem p:last-child { margin-bottom: 0; }
+
 @media (max-width: 600px) {
+  .q-card { padding: 13px 14px 11px; }
   .q-src { margin-left: 0; width: 100%; text-align: left; }
-  .q-fb { margin-left: 0; flex-basis: 100%; }
+  .q-fb { margin-right: auto; }
   .q-opts.imgs .q-opt { max-width: none; }
-  .q-card.is-wrong { padding-left: 10px; }
 }

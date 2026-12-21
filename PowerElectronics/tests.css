@@ -1,0 +1,109 @@
+
+body.test-page { --content-max: 880px; }
+.test-banner { margin: 18px 0 6px; }
+.test-toolbar {
+  position: sticky; top: calc(var(--header-h) + 8px); z-index: 30;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  margin: 14px 0 18px; padding: 10px 14px;
+  background: var(--content-bg); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.06);
+}
+.test-toolbar .tt-progress { font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.test-toolbar .tt-timer { font-family: var(--mono); font-weight: 700; font-size: 14px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.test-toolbar progress { flex: 1 1 120px; height: 8px; min-width: 100px; }
+.test-toolbar .tt-spacer { flex: 1 1 auto; }
+.test-result {
+  margin: 0 0 20px; padding: 18px 20px; border: 1px solid var(--line);
+  border-left: 4px solid var(--accent); border-radius: 10px; background: var(--bg);
+}
+.test-result.pass { border-left-color: var(--ok); background: var(--ok-bg); }
+.test-result.fail { border-left-color: var(--red); background: var(--red-bg); }
+.test-result h2 { margin: 0 0 4px; padding: 0; border: 0; font-size: 18px; color: var(--ink); }
+.test-result .tr-score { font-size: 32px; font-weight: 800; color: var(--accent); line-height: 1.25; font-variant-numeric: tabular-nums; }
+.test-result.pass .tr-score { color: var(--ok); }
+.test-result.fail .tr-score { color: var(--red); }
+.test-result .tr-score span { font-size: 14px; font-weight: 500; color: var(--muted); margin-left: 4px; }
+.test-result .tr-sub { font-size: 13.5px; color: var(--ink-2); margin: 4px 0 10px; }
+.test-result .tr-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.t-card {
+  position: relative; padding: 18px 0 16px; border-bottom: 1px solid var(--line);
+  scroll-margin-top: calc(var(--header-h) + 80px);
+}
+.t-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 8px; }
+.t-no { font-family: var(--mono); font-weight: 700; font-size: 13px; color: var(--accent); }
+.t-type { display: inline-block; padding: 1px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 12px; white-space: nowrap; }
+.t-score { font-size: 12px; color: var(--muted); }
+.t-status { margin-left: auto; font-size: 12.5px; font-weight: 700; }
+.t-card.correct .t-status { color: var(--ok); }
+.t-card.wrong .t-status { color: var(--red); }
+.t-stem { font-size: 15.5px; line-height: 1.85; color: var(--ink); margin-bottom: 12px; }
+.t-opts { display: flex; flex-direction: column; gap: 8px; }
+.t-opt {
+  display: flex; align-items: flex-start; gap: 9px; width: 100%;
+  padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--content-bg); color: var(--ink); font-size: 14.5px; line-height: 1.65;
+  cursor: pointer; transition: border-color .15s, background .15s;
+}
+.t-opt:hover { border-color: var(--accent); }
+.t-opt input { margin: 5px 0 0; flex-shrink: 0; accent-color: var(--accent); }
+.t-opt .t-ol { flex-shrink: 0; font-weight: 700; }
+.t-opt .t-ot { min-width: 0; overflow-wrap: anywhere; }
+.t-card.done .t-opt { cursor: default; }
+.t-card.done .t-opt:hover { border-color: var(--line); }
+.t-opt.is-correct { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); font-weight: 700; }
+.t-opt.is-wrong { border-color: var(--red); background: var(--red-bg); color: var(--red); }
+.t-opt.is-picked-wrong { border-color: var(--red); background: var(--red-bg); }
+.t-fill { display: flex; flex-direction: column; gap: 8px; }
+.t-fill label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 13.5px; color: var(--ink-2); }
+.t-fill input {
+  min-width: 180px; flex: 1 1 220px; max-width: 360px; height: 36px; padding: 0 10px;
+  border: 1px solid var(--line); border-radius: 6px; background: var(--content-bg); color: var(--ink); font: inherit; font-size: 14.5px;
+}
+.t-fill input:focus { outline: none; border-color: var(--accent); }
+.t-fill input.is-correct { border-color: var(--ok); background: var(--ok-bg); }
+.t-fill input.is-wrong { border-color: var(--red); background: var(--red-bg); }
+.t-solution {
+  margin-top: 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--bg); font-size: 14px; line-height: 1.8; color: var(--ink-2);
+}
+.t-solution .ts-ans { color: var(--ok); font-weight: 700; overflow-wrap: anywhere; }
+.t-solution .ts-exp { margin-top: 6px; }
+.t-solution .ts-exp .lbl { color: var(--accent); font-weight: 700; margin-right: 6px; }
+.test-footnote { margin-top: 28px; font-size: 13px; color: var(--muted); }
+@media (max-width: 600px) {
+  .test-toolbar { position: static; }
+  .t-status { width: 100%; margin-left: 0; }
+}
+
+/* ===== 方案 C：测试页题卡样式对齐（浅底卡片） ===== */
+body.test-page {
+  --q-surface: #f5f7fa;
+  --q-surface-2: #f8fafc;
+  --q-card-border: #e9ecf1;
+}
+[data-theme="dark"] body.test-page {
+  --q-surface: #27272e;
+  --q-surface-2: #232329;
+  --q-card-border: #2d2d35;
+}
+.t-card { margin: 0 0 10px; padding: 14px 18px 12px; border: 1px solid var(--q-card-border); border-radius: 10px; background: var(--content-bg); }
+.t-head { gap: 6px 8px; margin-bottom: 8px; }
+.t-no { font-weight: 600; font-size: 12px; color: var(--muted); }
+.t-type { padding: 4px 8px; border-radius: 4px; font-size: 11.5px; line-height: 1; }
+.t-score { font-size: 11.5px; }
+.t-status { font-size: 12.5px; font-weight: 700; }
+.t-stem { font-size: 17.5px; font-weight: 600; line-height: 1.65; color: var(--ink); margin-bottom: 10px; }
+.t-opts { gap: 6px; }
+.t-opt { gap: 6px; align-items: center; padding: 6px 11px; border: 1px solid transparent; border-radius: 6px; background: var(--q-surface); color: var(--ink); font-size: 14px; line-height: 1.55; }
+.t-opt:hover { border-color: transparent; }
+.t-card:not(.done) .t-opt:hover { background: var(--accent-soft); }
+.t-opt input { margin: 0; }
+.t-opt .t-ol { font-weight: 700; font-size: 13px; color: var(--muted); }
+.t-opt.is-correct { background: var(--ok-bg); color: var(--ok); border-color: transparent; font-weight: 700; }
+.t-opt.is-correct .t-ol { color: var(--ok); }
+.t-opt.is-wrong { background: var(--red-bg); color: var(--red); border-color: transparent; }
+.t-opt.is-picked-wrong { background: var(--red-bg); border-color: transparent; }
+.t-fill input { height: 32px; font-size: 14px; }
+.t-solution { margin-top: 8px; padding: 8px 12px; border: 0; border-radius: 6px; background: var(--q-surface-2); font-size: 13.5px; line-height: 1.7; color: var(--ink-2); }
+.t-solution .ts-exp .lbl { color: var(--muted); font-weight: 600; }
+@media (max-width: 600px) { .t-card { padding: 13px 14px 11px; } }

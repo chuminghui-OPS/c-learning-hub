@@ -78,6 +78,30 @@
       font-weight: 400;
     }
 
+    .section-head {
+      margin: 0 0 1.25rem;
+      animation: fadeIn 0.9s ease-out 0.15s backwards;
+    }
+    .section-head.course-head { margin-top: 3.5rem; }
+    .section-kicker {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      margin-bottom: 0.35rem;
+    }
+    .section-head h2 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: var(--text);
+    }
+    .section-head p {
+      color: var(--text-dim);
+      font-size: 0.92rem;
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -183,6 +207,12 @@
       <p class="subtitle">学习资源 · 从基础到实践</p>
     </div>
 
+    <div class="section-head">
+      <span class="section-kicker">SKILLS</span>
+      <h2>技能教学</h2>
+      <p>编程、电脑基础与硬件设计等实践技能课程</p>
+    </div>
+
     <div class="grid">
       <a href="c/" class="card">
         <div class="card-icon">C</div>
@@ -191,16 +221,6 @@
         <div class="card-meta">
           <span>17 章节</span>
           <span>互动测验</span>
-        </div>
-      </a>
-
-      <a href="electric_drive/" class="card">
-        <div class="card-icon">⚡</div>
-        <h2>电机与拖动 · 作业题库</h2>
-        <p>《电机与拖动》（唐介）学习通作业题整理：按 6 章 37 个知识点分类，含出处、标准答案与解析，重复题红字标注。</p>
-        <div class="card-meta">
-          <span>37 个知识点</span>
-          <span>411 道题</span>
         </div>
       </a>
 
@@ -220,6 +240,36 @@
         <div class="card-meta">
           <span>3 个教程</span>
           <span>163 张图片</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="section-head course-head">
+      <span class="section-kicker">COURSES</span>
+      <h2>课程教学</h2>
+      <p>电气工程与自动化专业课程：知识点题库、公式速查与在线测试</p>
+    </div>
+
+    <div class="grid">
+      <a href="PowerElectronics/" class="card">
+        <div class="card-icon">⚡</div>
+        <h2>电力电子学 · 题库与测试</h2>
+        <p>《电力电子学》学习通 16 份作业题整理：按 7 章 36 个知识点分类，含出处、标准答案与解析，附综合练习 1/2 两套在线测试。</p>
+        <div class="card-meta">
+          <span>36 个知识点</span>
+          <span>451 道题</span>
+          <span>2 套测试</span>
+        </div>
+      </a>
+
+      <a href="electric_drive/" class="card">
+        <div class="card-icon">🔩</div>
+        <h2>电机与拖动 · 题库与复习</h2>
+        <p>《电机与拖动》（唐介）学习通作业题整理：按 6 章 37 个知识点分类，含出处、标准答案与解析，重复题红字标注。</p>
+        <div class="card-meta">
+          <span>37 个知识点</span>
+          <span>411 道题</span>
+          <span>错题复习</span>
         </div>
       </a>
     </div>
