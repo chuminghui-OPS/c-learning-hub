@@ -4,12 +4,34 @@
 
   var QUIZ_KEY = "pebook-quiz-v1";
   var store = window.StudyState;
+  var QID_ALIAS = {
+    q403: "q012", q337: "q025", q398: "q046",
+    q032: "q014", q450: "q015", q447: "q053",
+    q339: "q333", q426: "q425", q418: "q267",
+    q087: "q203", q212: "q203", q209: "q106", q210: "q106",
+    q200: "q127", q223: "q029", q225: "q219", q231: "q219"
+  };
 
   function $all(sel, root) {
     return Array.prototype.slice.call((root || document).querySelectorAll(sel));
   }
+  function migrateAttempts(attempts) {
+    var changed = false;
+    Object.keys(QID_ALIAS).forEach(function (oldId) {
+      var newId = QID_ALIAS[oldId];
+      if (Object.prototype.hasOwnProperty.call(attempts, oldId)) {
+        if (!Object.prototype.hasOwnProperty.call(attempts, newId)) {
+          attempts[newId] = attempts[oldId];
+        }
+        delete attempts[oldId];
+        changed = true;
+      }
+    });
+    if (changed) store.write(QUIZ_KEY, attempts);
+    return attempts;
+  }
   function readAttempts() {
-    return store.read(QUIZ_KEY, {});
+    return migrateAttempts(store.read(QUIZ_KEY, {}));
   }
   function writeAttempt(qid, rec) {
     var attempts = readAttempts();
