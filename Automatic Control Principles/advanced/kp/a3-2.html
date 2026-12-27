@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a3-2 二阶系统的数学模型与阻尼状态 · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link active" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a3-2 二阶系统的数学模型与阻尼状态">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第3章 · 时域分析与稳态误差 / 知识点 05</div>
+<h1>a3-2 · 二阶系统的数学模型与阻尼状态</h1>
+<div class="meta-row"><span class="tag">第3章 · 时域分析与稳态误差</span><span class="tag">9 题</span><span class="tag">单选 7 · 多选 2</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">怎样从闭环传递函数读出 ζ 和 ωn、写出极点？ζ 取不同值时响应是什么形态？闭环极点位置与响应速度、超调有什么关系？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">二阶系统的一切结论都从标准式 <code>Φ(s)=ω_n²/(s²+2ζω_n s+ω_n²)</code> 出发。拔高题常先把传递函数化成标准式，再考参数、极点、阻尼状态和定性结论。</p>
+<h3>1. 由传递函数读参数</h3>
+<div class="formula-card"><div class="fc-title">对照系数</div><ul>
+<li>分母 <code>s²+as+b</code> → <code>ω_n=√b</code>，<code>ζ=a/(2√b)</code>，<code>ω_d=ω_n√(1−ζ²)=√(b−a²/4)</code>（0&lt;ζ&lt;1）。</li>
+<li>例：<code>Φ(s)=1/(s²+2s+2)</code>：<code>ω_n=√2≈1.414</code>，<code>ζ=2/(2√2)=0.707</code>，<code>ω_d=1</code>，极点为 <code>−1±j</code>。</li>
+<li>例：<code>Φ(s)=25/(s²+6s+25)</code>：<code>ω_n=5</code>，<code>ζ=6/10=0.6</code>，<code>ω_d=4</code>，极点 <code>−3±j4</code>。</li>
+<li>例：<code>Φ(s)=9/(s²+9s+9)</code>：<code>ω_n=3</code>，<code>ζ=9/6=1.5</code>（过阻尼），两不等负实根。</li>
+<li>例：<code>Φ(s)=4/(s²+4)</code>：<code>ω_n=2</code>，<code>ζ=0</code>（无阻尼），极点为 <code>±j2</code>。</li>
+<li>开环传递函数含积分环节时，将其化为 <code>Φ(s)=G/(1+G)</code> 后再对照标准式。例如 <code>G=4/[s(s+1)]</code> → <code>Φ=4/(s²+s+4)</code>：<code>ω_n=2</code>，<code>ζ=1/(2×2)=0.25</code>。</li>
+</ul></div>
+<h3>2. 阻尼状态与响应形态（单位阶跃）</h3>
+<div class="formula-card"><div class="fc-title">ζ 的五种取值</div><ul>
+<li><code>ζ=0</code>：无阻尼，极点 ±jω_n，响应<b>等幅振荡</b>，频率 ω_n，超调量 100%。</li>
+<li><code>0&lt;ζ&lt;1</code>：欠阻尼，共轭复极点 <code>−ζω_n±jω_d</code>，响应衰减振荡，有超调。</li>
+<li><code>ζ=1</code>：临界阻尼，二重实根 <code>−ω_n</code>，响应 <code>c(t)=1−(1+ω_n t)e^(−ω_n t)</code>，单调上升无超调。</li>
+<li><code>ζ&gt;1</code>：过阻尼，两不等负实根，响应为两个指数项之和，单调上升无超调，比临界阻尼慢。</li>
+<li><code>ζ&lt;0</code>：负阻尼，极点实部为正，响应发散（不稳定）。</li>
+</ul></div>
+<h3>3. 极点分布与响应特性</h3>
+<ul>
+<li><b>实部 −ζω_n</b> 决定包络线衰减快慢（<code>e^(−ζω_n t)</code>）；实部离虚轴越远，衰减越快、调节时间越短。</li>
+<li><b>虚部 ±ω_d</b> 决定振荡快慢：<code>ω_d</code> 越大，阻尼振荡频率越高，峰值时间 <code>t_p=π/ω_d</code> 越短。</li>
+<li><b>ζ 固定时 ω_n 增大</b>：极点离原点成比例变远，响应成比例加快，超调量不变。</li>
+<li><b>ω_n 固定时 ζ 增大（欠阻尼范围）</b>：超调量减小、振荡减弱，但响应变慢（<code>t_p</code> 增大、<code>t_s</code> 总体也往往增大）。</li>
+<li><b>闭环极点全在左半平面且具有负实部</b>是稳定的标志；<code>ζ&gt;0</code> 且 <code>ω_n&gt;0</code> 时二阶系统稳定。</li>
+<li><b>高阶系统的主导极点</b>：距虚轴最近（实部绝对值最小）、附近无零点的极点对响应起主导作用，可近似成二阶（一对共轭复极点）或一阶（一个实极点）系统来估算性能。</li>
+<li><b>闭环零点</b>：会使超调增大、上升加快（零点越靠近虚轴影响越明显）；极点越靠近虚轴影响越大。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>读 <code>ζ</code> 时公式是 <code>a/(2√b)</code>，不是 <code>a/2</code> 也不是 <code>a/b</code>。</li>
+<li>临界阻尼 ζ=1 与无阻尼 ζ=0 的响应完全不同：一个单调无超调，一个等幅振荡。</li>
+<li>“ζ 越大系统响应越快”在欠阻尼范围是错的。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（9 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-10" title="二阶系统标准传递函数为 G(s)=ωn2s2+2ζωns+ωn2，当阻尼比ζ=1">01</a> <a href="#q-L1-11" title="欠阻尼二阶系统，阻尼比ζ增大，超调量σ%会（）">02</a> <a href="#q-M1-04" title="二阶系统 Φ(s)=25s2+8s+25，自然振荡角频率 ωn=（）">03</a> <a href="#q-M1-05" title="接上题，阻尼比 ζ=（）">04</a> <a href="#q-M1-30" title="特征方程 s2+7s+12=0，闭环极点为（）">05</a> <a href="#q-M1-39" title="单位负反馈开环 G(s)=20s(s+4)，闭环特征方程 s2+4s+20=0，">06</a> <a href="#q-M2-03" title="二阶系统 Φ(s)=36s2+8s+36，参数与性能指标正确的（）">07</a> <a href="#q-M2-20" title="单位负反馈 G(s)=36s(s+12)，闭环二阶系统，参数正确（）">08</a> <a href="#q-H1-34" title="G(s)=36s(s+12) 单位负反馈，闭环的 ωn 与 ζ 为（ ）">09</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（9）</option><option value="单选题">单选题（7）</option><option value="多选题">多选题（2）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">9 题</span></div>
+<article class="q-card" id="q-L1-10" data-qid="L1-10" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第10题" data-href="advanced/kp/a3-2.html#q-L1-10">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第10题</span></div>
+<div class="q-stem">二阶系统标准传递函数为 <span class="m">G(s)=<span class="frac"><span class="fn">ω<sub>n</sub><sup>2</sup></span><span class="fd">s<sup>2</sup>+2ζω<sub>n</sub>s+ω<sub>n</sub><sup>2</sup></span></span></span>，当阻尼比<span class="m">ζ=1</span>时，系统为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">欠阻尼</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">临界阻尼</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">过阻尼</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">无阻尼</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．临界阻尼</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>二阶系统按阻尼比分类：<code>ζ=0</code> 无阻尼（等幅振荡），<code>0&lt;ζ&lt;1</code> 欠阻尼（衰减振荡），<b><code>ζ=1</code> 临界阻尼</b>（单调无超调最快），<code>ζ&gt;1</code> 过阻尼（单调较慢），所以选 B。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ζ=1</code>：二重根 <code>s=−ωn</code>，<code>c(t)=1−(1+ωn t)e^(−ωn t)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-11" data-qid="L1-11" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第11题" data-href="advanced/kp/a3-2.html#q-L1-11">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第11题</span></div>
+<div class="q-stem">欠阻尼二阶系统，阻尼比<span class="m">ζ</span>增大，超调量<span class="m">σ%</span>会（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">增大</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">减小</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">不变</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">先增后减</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．减小</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>欠阻尼二阶系统超调量 <code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>，只与 ζ 有关；ζ 增大时指数绝对值变小，<b>σ% 减小</b>，振荡减弱、平稳性变好，B 正确。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0.3→37.2%；ζ=0.5→16.3%；ζ=0.707→4.3%。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-04" data-qid="M1-04" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第4题" data-href="advanced/kp/a3-2.html#q-M1-04">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第4题</span></div>
+<div class="q-stem">二阶系统 Φ(s)=<span class="frac"><span class="fn">25</span><span class="fd">s<sup>2</sup>+8s+25</span></span>，自然振荡角频率 ω<sub>n</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">5</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">8</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">25</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">4</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．5</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>与二阶标准式 <code>Φ(s)=ωn²/(s²+2ζωn s+ωn²)</code> 对照：<code>Φ(s)=25/(s²+8s+25)</code>，常数项 <code>ωn²=25</code> → <code>ωn=5 rad/s</code>，A 正确。B 8 是 <code>2ζωn</code>；C 25 是 <code>ωn²</code>；D 4 是 <code>ζωn</code>（由下一题 ζ=0.8 得）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn=√(常数项)=√25=5</code>；<code>ζ=一次项系数/(2ωn)=8/10=0.8</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-05" data-qid="M1-05" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第5题" data-href="advanced/kp/a3-2.html#q-M1-05">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第5题</span></div>
+<div class="q-stem">接上题，阻尼比 ζ=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.4</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.8</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1.6</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">2.0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.8</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>接上题 <code>ωn=5</code>，由一次项系数 <code>2ζωn=8</code> 得 <code>ζ=8/(2×5)=0.8</code>，B 正确。ζ=0.8&lt;1，为欠阻尼（有较小超调）；A 0.4 是把 8 除以 20 时算错或套错公式；C、D 超出欠阻尼范围和公式。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ζ=a/(2√b)</code>，<code>a=8</code>，<code>b=25</code> → <code>ζ=8/10=0.8</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-30" data-qid="M1-30" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第30题" data-href="advanced/kp/a3-2.html#q-M1-30">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第30题</span></div>
+<div class="q-stem">特征方程 s<sup>2</sup>+7s+12=0，闭环极点为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">s<sup>1</sup>=-3,s<sup>2</sup>=-4</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">s<sup>1</sup>=3,s<sup>2</sup>=4</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">s<sup>1</sup>=-2,s<sup>2</sup>=-6</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">s<sup>1</sup>=2,s<sup>2</sup>=6</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．s1=-3,s2=-4</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>解 <code>s²+7s+12=0</code>：判别式 <code>49−48=1</code>，<code>s=(−7±1)/2</code> → <code>s₁=−3，s₂=−4</code>，A 正确。因式分解 <code>(s+3)(s+4)=s²+7s+12</code>。B 符号错；C 对应 <code>(s+2)(s+6)=s²+8s+12</code>；D 符号错。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>s²+7s+12=(s+3)(s+4)</code> → 极点 −3、−4（两不等负实根，过阻尼）。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-39" data-qid="M1-39" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第39题" data-href="advanced/kp/a3-2.html#q-M1-39">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第39题</span></div>
+<div class="q-stem">单位负反馈开环 G(s)=<span class="frac"><span class="fn">20</span><span class="fd">s(s+4)</span></span>，闭环特征方程 s<sup>2</sup>+4s+20=0，阻尼比ζ=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.447</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">2</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0.447</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=20/[s(s+4)]</code> 单位负反馈 → 闭环特征方程 <code>s²+4s+20=0</code>。对照标准式：<code>ωn=√20=4.472</code>，<code>ζ=4/(2×4.472)=4/8.944=0.447</code>，A 正确。B 0.5 对应 <code>2ζωn=4.472</code> 的情形；C 1 为临界阻尼；D 2 为过阻尼，都不符。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn=√20=4.472</code>，<code>ζ=4/(2√20)=0.447</code>；<code>σ%≈21.5%</code>，<code>ts(2%)=4/(0.447×4.472)=2 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-03" data-qid="M2-03" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第3题" data-href="advanced/kp/a3-2.html#q-M2-03">
+<div class="q-head"><span class="q-no">07</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第3题</span></div>
+<div class="q-stem">二阶系统 Φ(s)=<span class="frac"><span class="fn">36</span><span class="fd">s<sup>2</sup>+8s+36</span></span>，参数与性能指标正确的（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">ω<sub>n</sub>=6</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ζ=<span class="frac"><span class="fn">2</span><span class="fd">3</span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">σ%=e<sup>−ζπ/√(1−ζ<sup>2</sup>)</sup>×100%</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">无谐振峰值</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．ωn=6；B．ζ=23；C．σ%=e−ζπ/√(1−ζ2)×100%</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>Φ=36/(s²+8s+36)</code>：<code>ωn=√36=6</code>（A 对）；<code>ζ=8/(2×6)=2/3≈0.667</code>（B 对）；<code>σ%=e^(−ζπ/√(1−ζ²))×100%</code> 公式正确（C 对）；因 <code>ζ=0.667&lt;0.707</code>，<b>存在</b>谐振峰，D“无谐振峰值”错误。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ζ&lt;0.707</code> → 有谐振峰：<code>ωr=ωn√(1−2ζ²)=6×0.333=2</code>，<code>Mr=1/(2ζ√(1−ζ²))≈1.01</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-20" data-qid="M2-20" data-type="多选题" data-answer="ABCD" data-col="advanced" data-src="中等难度 · 多项选择 第20题" data-href="advanced/kp/a3-2.html#q-M2-20">
+<div class="q-head"><span class="q-no">08</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第20题</span></div>
+<div class="q-stem">单位负反馈 G(s)=<span class="frac"><span class="fn">36</span><span class="fd">s(s+12)</span></span>，闭环二阶系统，参数正确（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">特征方程s<sup>2</sup>+12s+36=0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ω<sub>n</sub>=6</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">ζ=1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">临界阻尼系统</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．特征方程s2+12s+36=0；B．ωn=6；C．ζ=1；D．临界阻尼系统</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=36/[s(s+12)]</code> 单位负反馈 → <code>Φ=36/[s(s+12)+36]=36/(s²+12s+36)</code>，特征方程 <code>s²+12s+36=0</code>（A 对）；<code>ωn=√36=6</code>（B 对）；<code>ζ=12/(2×6)=1</code>（C 对）；<code>ζ=1</code> 为<b>临界阻尼</b>（D 对）。注意特征方程可写 <code>(s+6)²=0</code>，二重根 −6。答案 ABCD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn=6</code>，<code>ζ=1</code>；<code>c(t)=1−(1+6t)e^(−6t)</code>，单调无超调。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-34" data-qid="H1-34" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第34题" data-href="advanced/kp/a3-2.html#q-H1-34">
+<div class="q-head"><span class="q-no">09</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第34题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">36</span><span class="fd">s(s+12)</span></span> 单位负反馈，闭环的 ω<sub>n</sub> 与 ζ 为（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">ω<sub>n</sub>=6,ζ=1</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ω<sub>n</sub>=12,ζ=1</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">ω<sub>n</sub>=6,ζ=0.5</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">ω<sub>n</sub>=36,ζ=2</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．ωn=6,ζ=1</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=36/[s(s+12)]</code> 单位负反馈 → <code>Φ=36/[s(s+12)+36]=36/(s²+12s+36)</code>。对照标准式：<code>ωn²=36 → ωn=6</code>；<code>2ζωn=12 → ζ=12/(2×6)=1</code>。所以 <b>ωn=6，ζ=1</b>，A 正确。B 把 ωn 当成 12；C 的 ζ=0.5 是把分母误当作 s²+6s+36；D 把 ωn 当 36。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Φ=36/(s²+12s+36)=36/(s+6)²</code>：<code>ωn=6</code>，<code>ζ=1</code>（临界阻尼，无超调）。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a3-2" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a3-1.html"><span class="dir">← 上一个知识点</span><span class="title">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="pager-link next" href="a3-3.html"><span class="dir">下一个知识点 →</span><span class="title">a3-3 二阶系统动态性能指标的计算</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

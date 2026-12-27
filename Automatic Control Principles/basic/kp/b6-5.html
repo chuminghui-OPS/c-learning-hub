@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b6-5 反馈校正与复合控制 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link active" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b6-5 反馈校正与复合控制">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第6章 · 线性系统的校正方法 / 知识点 25</div>
+<h1>b6-5 · 反馈校正与复合控制</h1>
+<div class="meta-row"><span class="tag">第6章 · 线性系统的校正方法</span><span class="tag">2 题</span><span class="tag">单选 2</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">反馈校正（并联校正）接在哪里、有什么作用？复合控制是怎样组成的、有什么优点？前馈校正的基本思想是什么？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">除了串联校正，还有反馈校正与复合（前馈+反馈）控制。概念题主要考它们的位置、组成和优点。</p>
+<h3>1. 反馈校正（并联校正）</h3>
+<ul>
+<li><b>结构</b>：从系统某环节的输出引出信号，经校正装置 <code>H_c(s)</code> 反馈到该环节（或某几个环节）的输入端，构成一个<b>局部反馈回路</b>，把被包围的环节改造为等效环节再参与系统。</li>
+<li><b>位置</b>：校正网络接成局部反馈，不是并联在整个闭环系统上，不是串联在主反馈通道，也不是接入前向通道。</li>
+<li><b>作用</b>：① 削弱被包围环节参数波动、非线性和“不确定性”对系统性能的影响（提高鲁棒性、降低灵敏度）；② 抑制被包围回路内的扰动；③ 可改变被包围环节的等效传递函数，展宽频带；④ 削弱惯性时间常数或增益，设计得好可同时改善动态与稳态。</li>
+<li><b>与串联校正比较</b>：反馈校正信号从高能量点流向低能量点（需要校正装置有较大功率）？实际中反馈校正装置常为无源网络，信号由输出引回到输入，补偿作用更“有针对性”；但可能引入噪声与稳定性风险。</li>
+</ul>
+<h3>2. 复合控制（前馈 + 反馈）</h3>
+<ul>
+<li><b>组成</b>：= 开环控制（前馈通道）+ 闭环控制（反馈控制）的组合，也称复合控制系统、前馈-反馈控制系统。</li>
+<li><b>按给定补偿</b>：把给定信号通过前馈通道 <code>F(s)</code> 引入，使输出更快、更准确地跟随给定；<b>按扰动补偿</b>：把可测扰动经前馈通道引入，在扰动影响输出之前加以抵消。</li>
+<li><b>优点</b>：<b>既能提高精度（减小/消除稳态误差、加快跟踪）又能保证稳定性</b>；前馈补偿不改变原闭环特征方程（对扰动前馈的理想设计），因此不影响闭环稳定性（“不变性原理”）。</li>
+<li><b>局限</b>：前馈控制是开环的，补偿效果依赖模型精确性；扰动不可测时无法使用；实际常与反馈结合，由反馈保证鲁棒性。</li>
+<li><b>复合校正的优点</b>：既能提高精度又能保证稳定性；不等于“减少元件数量”“结构简单”——结构反而更复杂。</li>
+</ul>
+<h3>3. 常见对比记忆</h3>
+<div class="formula-card"><div class="fc-title">三种校正方式一句话</div><ul>
+<li><b>串联校正</b>：校正装置串联在前向通道，结构简单、最常用；分超前、滞后、滞后-超前。</li>
+<li><b>反馈校正</b>：校正装置构成局部反馈，能“包住”对象的一部分，抑制其参数波动。</li>
+<li><b>复合（前馈）校正</b>：开环前馈 + 闭环反馈，用前馈的“及时”换反馈的“纠错”，既快又准且稳定。</li>
+</ul></div>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>“并联（反馈）校正是将校正网络并联在整个闭环系统上 / 串联在主反馈通道 / 接入前向通道”全部错误，正确定位是<b>构成局部反馈</b>。</li>
+<li>复合控制系统是开环控制与闭环控制的组合，不是“正反馈与负反馈”的组合。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（2 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S2-21" title="并联（反馈）校正是将校正网络（ ）。">01</a> <a href="#q-S3-02" title="复合校正（前馈+反馈）的优点是（ ）。">02</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（2）</option><option value="单选题">单选题（2）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">2 题</span></div>
+<article class="q-card" id="q-S2-21" data-qid="S2-21" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第2套）· 第21题" data-href="basic/kp/b6-5.html#q-S2-21">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第21题</span></div>
+<div class="q-stem">并联（反馈）校正是将校正网络（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">并联在整个闭环系统上</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">串联在主反馈通道</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">构成局部反馈</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">接入前向通道</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．构成局部反馈</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>并联（反馈）校正是把校正网络与系统前向通道中的一部分环节构成<b>局部反馈回路</b>，C 正确。它不并联在整个闭环系统外（A 错），不串联在主反馈通道（B 错），也不串联接入前向通道（D 错，那是串联校正）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>反馈校正：局部反馈 <code>Hc(s)</code> 包围被校正环节；作用：抑制参数波动与非线性、减小扰动影响。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-02" data-qid="S3-02" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第3套）· 第2题" data-href="basic/kp/b6-5.html#q-S3-02">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第2题</span></div>
+<div class="q-stem">复合校正（前馈+反馈）的优点是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">无稳态误差且响应快</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">减少元件数量</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">既能提高精度又能保证稳定性</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">结构简单</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．既能提高精度又能保证稳定性</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>复合校正 = 前馈（开环）+ 反馈（闭环）：前馈按给定或扰动及时补偿，提高跟踪与抗扰精度；反馈保证系统稳定与鲁棒性，所以它<b>既能提高精度又能保证稳定性</b>，C 正确。A “无稳态误差”太绝对（取决于前馈是否可测与设计）；B、D 说减少元件、结构简单，实际复合控制结构更复杂、元件更多。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>复合控制：前馈通道 + 反馈回路；按扰动前馈的理想设计不改变闭环特征方程。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b6-5" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b6-4.html"><span class="dir">← 上一个知识点</span><span class="title">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="pager-link next" href="b7-1.html"><span class="dir">下一个知识点 →</span><span class="title">b7-1 离散控制系统的基本概念</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

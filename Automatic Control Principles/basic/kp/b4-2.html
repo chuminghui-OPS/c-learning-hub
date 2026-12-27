@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b4-2 根轨迹的绘制法则与参数计算 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link active" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b4-2 根轨迹的绘制法则与参数计算">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第4章 · 根轨迹法 / 知识点 14</div>
+<h1>b4-2 · 根轨迹的绘制法则与参数计算</h1>
+<div class="meta-row"><span class="tag">第4章 · 根轨迹法</span><span class="tag">6 题</span><span class="tag">单选 5 · 判断 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">实轴上的根轨迹怎么定？渐近线有几条、交点和倾角怎么算？分离点、与虚轴交点、临界增益怎么求？增加开环零极点对根轨迹有什么影响？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">这一页是拔高题和模拟卷里“根轨迹计算”的全套工具箱。设开环传递函数有 n 个极点 p_i、m 个零点 z_j，通常 n≥m。</p>
+<h3>1. 绘制根轨迹的八条法则</h3>
+<ol class="step-list">
+<li><b>起点与终点</b>：起于开环极点（K*=0），终于开环零点（K*→∞）；有 n−m 条趋于无穷远。</li>
+<li><b>分支数、对称性、连续性</b>：分支数为 n（max(n,m)），关于实轴对称，连续。</li>
+<li><b>实轴上的根轨迹</b>：实轴上某一段属于根轨迹，当且仅当该段<b>右侧</b>实轴上开环零点与开环极点个数之和为<b>奇数</b>。</li>
+<li><b>渐近线</b>：条数 <code>n−m</code>；与实轴交点 <code>σ_a = (Σp_i − Σz_j)/(n−m)</code>；倾角 <code>φ_k = (2k+1)π/(n−m)</code>，<code>k=0,1,…,n−m−1</code>。常见：n−m=2 → ±90°；n−m=3 → ±60°、180°；n−m=4 → ±45°、±135°。</li>
+<li><b>分离点（会合点）</b>：两条（或以上）根轨迹分支在实轴上相遇又分开的点，满足 <code>dK*/ds=0</code>；实用方程 <code>Σ 1/(d−p_i) = Σ 1/(d−z_j)</code>。求出后要检验是否真的在根轨迹上（复数分离点成对共轭出现）；分离点处闭环特征方程有<b>重根</b>。</li>
+<li><b>与虚轴的交点</b>：把 <code>s=jω</code> 代入特征方程，令实部、虚部分别为 0，解出 ω 与临界 K*；或对含 K* 的劳斯表令临界行为 0，再用辅助方程求 ω。</li>
+<li><b>出射角与入射角</b>：由相角条件求。出射角 <code>θ_p = 180° + Σ∠(p_i−z_j) − Σ∠(p_i−p_k)</code>（其余极点、零点对它的贡献）；入射角同理。</li>
+<li><b>增益与极点分布</b>：已知 s 点由模值条件求 K*；根轨迹与虚轴交点、分离点对应特殊 K*。</li>
+</ol>
+<h3>2. 常考计算套路与示例</h3>
+<div class="formula-card"><div class="fc-title">按类型直接套</div><ul>
+<li><b>渐近线</b>：<code>G=K*/[s(s+1)(s+3)]</code>：n=3,m=0，σ_a=−(0+1+3)/3=−4/3，倾角 ±60°、180°。<br><code>G=K*/[s(s+2)(s+4)(s+6)]</code>：σ_a=−(0+2+4+6)/4=−3，倾角 ±45°、±135°。</li>
+<li><b>分离点</b>：<code>G=K*/[s(s+4)]</code>：<code>1/d+1/(d+4)=0 → 2d+4=0 → d=−2</code>。<br><code>G=K*/[(s+2)(s+4)]</code>：<code>1/(d+2)+1/(d+4)=0 → d=−3</code>。<br><code>G=K*/[s(s+2)(s+4)]</code>：<code>1/d+1/(d+2)+1/(d+4)=0 → 3d²+12d+8=0 → d=(−12±√48)/6≈−0.845 或 −3.155</code>，只有 d≈−0.845 在实轴根轨迹段 [−2,0] 上，取 <code>d≈−0.85</code>。</li>
+<li><b>与虚轴交点 / 临界增益</b>：<code>G=K/[s(s+1)(s+5)]</code>：特征方程 <code>s³+6s²+5s+K=0</code>，由劳斯表临界条件 <code>6×5−K=0 → K=30</code>；辅助方程 <code>6s²+K=0</code>，得 <code>ω=√5≈2.24</code>。<br><code>G=K*/[s(s+2)(s+4)]</code>：特征方程 <code>s³+6s²+8s+K*=0</code>，临界 <code>K*=6×8=48</code>；由 <code>−jω³−6ω²+j8ω+K=0</code> 得 <code>ω²=8，ω=2.83 rad/s</code>。</li>
+<li><b>一阶系统</b>：<code>s+a+K*=0</code>，根从 <code>s=−a</code> 移到 <code>s=−∞</code>（向左）。</li>
+</ul></div>
+<h3>3. 增加开环零点、极点对根轨迹的影响</h3>
+<ul>
+<li><b>增加开环零点</b>：把根轨迹向左半平面“拉”，渐近线条数减少、方向改变，有利于系统稳定、可改善动态性能；但会改变分支数（若零点数超过极点数则分支数增加）。</li>
+<li><b>增加开环极点</b>：把根轨迹向<b>右</b>拉（向右半平面偏移），不利于稳定、使动态变差；使渐近线条数增加（n−m 增大）、渐近线更靠近虚轴。</li>
+<li>零点越靠近虚轴，其“吸引”根轨迹向左的作用越明显；若零点与原极点组成偶极子，影响可相互抵消。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>渐近线条数是 <code>n−m</code>（极点减零点），不是 n，也不是 n+m；渐近线交点公式分子是 <b>极点之和减零点之和</b>，别把符号写反。</li>
+<li>分离点可能有两个解，要检验是否在实轴根轨迹段上，不能全要。</li>
+<li>求临界 K 时，用劳斯表条件与 <code>s=jω</code> 代入两种方法结果一致，可互相验算。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（6 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-24" title="增加开环极点对根轨迹的影响是（ ）。">01</a> <a href="#q-S2-12" title="根轨迹的分离点是指（ ）。">02</a> <a href="#q-S2-17" title="根轨迹的渐近线角度公式中，k取（ ）。">03</a> <a href="#q-S3-09" title="分离点的求法是令（ ）。">04</a> <a href="#q-S3-23" title="根轨迹的渐近线条数等于（ ）。">05</a> <a href="#q-S3-47" title="根轨迹分离点处，多条根轨迹分支从该点分出或汇合。（ ）">06</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（6）</option><option value="单选题">单选题（5）</option><option value="判断题">判断题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">6 题</span></div>
+<article class="q-card" id="q-S1-24" data-qid="S1-24" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第1套）· 第24题" data-href="basic/kp/b4-2.html#q-S1-24">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第24题</span></div>
+<div class="q-stem">增加开环极点对根轨迹的影响是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">使根轨迹向右偏移，系统稳定性变差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">使渐近线减少</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">无影响</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">使根轨迹向左偏移</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．使根轨迹向右偏移，系统稳定性变差</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>增加开环极点会把根轨迹向<b>右</b>拉（渐近线条数 n−m 增加、渐近线更靠近虚轴），使稳定范围缩小、稳定性变差，A 正确。B 说渐近线减少，恰好相反；C 无影响错误；D 向左偏移是增加开环零点的作用。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>增加开环零点 → 根轨迹左移、利于稳定；增加开环极点 → 根轨迹右移、不利稳定。渐近线条数 <code>n−m</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-12" data-qid="S2-12" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第2套）· 第12题" data-href="basic/kp/b4-2.html#q-S2-12">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第12题</span></div>
+<div class="q-stem">根轨迹的分离点是指（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">渐近线原点</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">根轨迹与虚轴的交点</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">多条根轨迹分支的汇合或分离点</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">根轨迹与实轴的交点</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．多条根轨迹分支的汇合或分离点</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>分离点是根轨迹上<b>多条分支汇合后又分开</b>的点（通常位于实轴根轨迹段上），在此处闭环特征方程有<b>重根</b>，C 正确。A 渐近线交于实轴上一点（不是分离点）；B 与虚轴交点是临界稳定点；D “与实轴的交点”范围太宽，根轨迹与实轴可以处处重合，并非都叫分离点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>分离点满足 <code>dK*/ds=0</code> 或 <code>Σ1/(d−p<sub>i</sub>)=Σ1/(d−z<sub>j</sub>)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-17" data-qid="S2-17" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第17题" data-href="basic/kp/b4-2.html#q-S2-17">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第17题</span></div>
+<div class="q-stem">根轨迹的渐近线角度公式中，k取（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0,1,2,...,n-m-1</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0,1,2,...,n+m-1</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0,1,2,...,n-1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1,2,...,n-m</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0,1,2,...,n-m-1</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹渐近线倾角 <code>φk=(2k+1)·180°/(n−m)</code>，为得到 <code>n−m</code> 条不同的渐近线，k 取 <code>0,1,2,…,n−m−1</code>，A 正确。B 取到 n+m−1 范围错；C 取 0～n−1 条数不对；D 从 1 开始且到 n−m 会重复且多取。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φk=(2k+1)π/(n−m)</code>，<code>k=0,1,…,n−m−1</code>；条数 <code>n−m</code>；交点 <code>σa=(Σp−Σz)/(n−m)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-09" data-qid="S3-09" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第3套）· 第9题" data-href="basic/kp/b4-2.html#q-S3-09">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第9题</span></div>
+<div class="q-stem">分离点的求法是令（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">K=0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">d²K/ds²=0</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">dK/ds=0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">特征方程=0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．dK/ds=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>分离点/会合点是 <code>K*</code> 取极值的点，应令 <code>dK*/ds=0</code>（等价于 <code>Σ1/(d−p<sub>i</sub>)=Σ1/(d−z<sub>j</sub>)</code>），C 正确。A K=0 对应根轨迹起点（开环极点）；B 二阶导数为 0 不是条件；D 特征方程=0 对轨迹上所有点都成立，无法确定分离点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>由特征方程 <code>K*=−D(s)/N(s)</code>，令 <code>dK*/ds=0</code>；结果需检验在根轨迹实轴段上。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-23" data-qid="S3-23" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第23题" data-href="basic/kp/b4-2.html#q-S3-23">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第23题</span></div>
+<div class="q-stem">根轨迹的渐近线条数等于（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">开环零点数n</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">开环极点数与零点数之差(n-m)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">开环极点数m</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">开环极点数与零点数之和</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．开环极点数与零点数之差(n-m)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹渐近线的条数等于<b>开环极点数与零点数之差 n−m</b>，B 正确。A、C 只写单个数或把极点数、零点数写反；D n+m 不是渐近线条数。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>渐近线条数 <code>n−m</code>；交点 <code>σa=(Σp−Σz)/(n−m)</code>；倾角 <code>(2k+1)·180°/(n−m)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-47" data-qid="S3-47" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第3套）· 第47题" data-href="basic/kp/b4-2.html#q-S3-47">
+<div class="q-head"><span class="q-no">06</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第47题</span></div>
+<div class="q-stem">根轨迹分离点处，多条根轨迹分支从该点分出或汇合。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。分离点（会合点）是根轨迹上多条分支相遇后分开或汇合的点，此处特征方程出现重根，满足 <code>dK*/ds=0</code>。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>分离点：<code>dK*/ds=0</code> 或 <code>Σ1/(d−p<sub>i</sub>)=Σ1/(d−z<sub>j</sub>)</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b4-2" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b4-1.html"><span class="dir">← 上一个知识点</span><span class="title">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="pager-link next" href="b5-1.html"><span class="dir">下一个知识点 →</span><span class="title">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b3-3 二阶系统动态性能指标 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link active" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b3-3 二阶系统动态性能指标">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第3章 · 线性系统的时域分析法 / 知识点 10</div>
+<h1>b3-3 · 二阶系统动态性能指标</h1>
+<div class="meta-row"><span class="tag">第3章 · 线性系统的时域分析法</span><span class="tag">8 题</span><span class="tag">单选 5 · 多选 2 · 判断 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">上升时间、峰值时间、超调量、调节时间怎样定义和计算？它们分别反映系统的什么性质？哪些因素会影响超调量？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">动态性能指标是模拟卷计算与判断的高频考点。下面公式适用于<b>欠阻尼（0&lt;ζ&lt;1）</b>二阶系统在单位阶跃输入下的响应。</p>
+<h3>1. 四个动态性能指标的定义（设阶跃响应为 c(t)，稳态值 c(∞)）</h3>
+<ul>
+<li><b>上升时间 <code>t_r</code></b>：响应<b>第一次从零上升到稳态值</b>（100% 稳态值）所需的时间；欠阻尼时 <code>t_r=(π−β)/ω_d</code>，<code>β=arccos ζ</code>。</li>
+<li><b>峰值时间 <code>t_p</code></b>：响应<b>第一次到达峰值</b>所需的时间，<code>t_p=π/ω_d=π/(ω_n√(1−ζ²))</code>。</li>
+<li><b>超调量 <code>σ%</code></b>：最大值超出稳态值的百分比，<code>σ%=［c(t_p)−c(∞)］/c(∞)×100%</code>。</li>
+<li><b>调节时间 <code>t_s</code></b>：响应达到并保持在稳态值 ±5% 或 ±2% 误差带内所需的最短时间，工程上 <code>t_s(5%)≈3/(ζω_n)</code>，<code>t_s(2%)≈4/(ζω_n)</code>。</li>
+</ul>
+<h3>2. 核心公式</h3>
+<div class="formula-card"><div class="fc-title">欠阻尼二阶系统（单位阶跃）</div><ul>
+<li><code>ω_d = ω_n√(1−ζ²)</code>（阻尼振荡频率），<code>t_p = π/ω_d</code>。</li>
+<li><code>σ% = e^(−ζπ/√(1−ζ²)) × 100%</code>（只与 ζ 有关）。</li>
+<li><code>t_r = (π−β)/ω_d</code>，<code>β=arccos ζ</code>。</li>
+<li><code>t_s(2%) ≈ 4/(ζω_n)</code>，<code>t_s(5%) ≈ 3/(ζω_n)</code>。</li>
+<li>常用数值：<code>ζ=0.707</code> 时 <code>σ%≈4.3%</code>；<code>ζ=0.6</code> 时 <code>σ%≈9.5%</code>；<code>ζ=0.5</code> 时 <code>σ%≈16.3%</code>；<code>ζ=0.4</code> 时 <code>σ%≈25.4%</code>；<code>ζ=0.3</code> 时 <code>σ%≈37.2%</code>。</li>
+</ul></div>
+<h3>3. 每个指标反映什么</h3>
+<ul>
+<li><b>超调量 <code>σ%</code></b>：反映系统的<b>相对稳定性</b>（阻尼程度、振荡强弱），<code>σ%</code> 越大，阻尼越小、相对稳定性越差。</li>
+<li><b>调节时间 <code>t_s</code>、上升时间 <code>t_r</code>、峰值时间 <code>t_p</code></b>：反映系统的<b>快速性（响应快慢）</b>。</li>
+<li><b>超调量只取决于阻尼比 ζ</b>，与 <code>ω_n</code> 无关；<code>ω_n</code> 变大时 <code>t_p、t_r、t_s</code> 都成比例缩短（响应变快）但 <code>σ%</code> 不变。</li>
+<li>闭环极点实部 <code>−ζω_n</code> 越负（离虚轴越远），响应收敛越快；虚部 <code>ω_d</code> 越大，振荡频率越高、<code>t_p</code> 越短。</li>
+<li>二阶系统的动态性能指标包括：上升时间、峰值时间、超调量、调节时间；（稳态误差属于稳态性能指标）。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>“阻尼比 ζ 越大，系统响应速度越快”是<b>错误</b>的：欠阻尼段 ζ 增大会使响应变缓。</li>
+<li>计算 <code>σ%</code> 时指数是负的：<code>e^(−ζπ/√(1−ζ²))</code>，别漏掉负号。</li>
+<li><code>t_s</code> 注意误差带：±5% 用 3，±2% 用 4。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（8 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-02" title="主导极点是指（ ）。">01</a> <a href="#q-S1-31" title="二阶系统的性能指标包括（ ）。">02</a> <a href="#q-S1-44" title="阻尼比ζ越大，系统响应速度越快。（ ）">03</a> <a href="#q-S2-07" title="系统超调量主要反映（ ）。">04</a> <a href="#q-S2-19" title="上升时间tr是指（ ）。">05</a> <a href="#q-S2-29" title="峰值时间tp是指（ ）。">06</a> <a href="#q-S2-35" title="二阶系统的性能指标包括（ ）。">07</a> <a href="#q-S3-19" title="系统调节时间ts反映（ ）。">08</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（8）</option><option value="单选题">单选题（5）</option><option value="多选题">多选题（2）</option><option value="判断题">判断题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">8 题</span></div>
+<article class="q-card" id="q-S1-02" data-qid="S1-02" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第1套）· 第2题" data-href="basic/kp/b3-3.html#q-S1-02">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第2题</span></div>
+<div class="q-stem">主导极点是指（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">距虚轴最远的极点</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">实轴上的极点</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">增益最大对应的极点</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">距虚轴最近的极点，对响应影响最大</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．距虚轴最近的极点，对响应影响最大</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>主导极点是指<b>距虚轴最近</b>（实部绝对值最小）的闭环极点，它在动态响应中对应的项衰减最慢、对响应影响最大，可用来把高阶系统近似为二阶或一阶系统，D 正确。A 距虚轴越远的极点影响越小；B 实轴上的极点不一定主导；C “增益最大”不是主导极点判据。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>主导极点：<code>Re(s)</code> 最接近 0 的极点（附近无闭环零点）。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-31" data-qid="S1-31" data-type="多选题" data-answer="ABCD" data-col="basic" data-src="模拟试卷（第1套）· 第31题" data-href="basic/kp/b3-3.html#q-S1-31">
+<div class="q-head"><span class="q-no">02</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第31题</span></div>
+<div class="q-stem">二阶系统的性能指标包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">超调量</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">调节时间</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">上升时间</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">峰值时间</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．超调量；B．调节时间；C．上升时间；D．峰值时间</span></div>
+<div class="q-note">原卷答案 ABC。按定义，二阶系统动态性能指标包括上升时间 tr、峰值时间 tp、超调量 σ%、调节时间 ts，四项都应选，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>二阶系统的性能指标按定义有四个：<b>上升时间、峰值时间、超调量、调节时间</b>（另有振荡次数、延迟时间等），A、B、C、D 全部属于性能指标。其中超调量反映平稳性（相对稳定性），上升时间、峰值时间、调节时间反映快速性；稳态误差则是稳态性能指标，不在这四项中。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>；<code>tp=π/ωd</code>；<code>ts(2%)=4/(ζωn)</code>；<code>tr=(π−β)/ωd</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-44" data-qid="S1-44" data-type="判断题" data-answer="B" data-col="basic" data-src="模拟试卷（第1套）· 第44题" data-href="basic/kp/b3-3.html#q-S1-44">
+<div class="q-head"><span class="q-no">03</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第44题</span></div>
+<div class="q-stem">阻尼比ζ越大，系统响应速度越快。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．错误</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>错误。在欠阻尼范围（0&lt;ζ&lt;1）内，ζ 越大超调越小、但上升变慢、峰值时间推后、响应速度变慢；临界阻尼/过阻尼系统响应更慢。ζ 改的是振荡强弱（平稳性），不是越快。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>tp=π/(ωn√(1−ζ²))</code>：ζ 增大 → tp 增大（越慢）；<code>σ%=e^(−ζπ/√(1−ζ²))</code>：ζ 增大 → σ% 减小。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-07" data-qid="S2-07" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第2套）· 第7题" data-href="basic/kp/b3-3.html#q-S2-07">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第7题</span></div>
+<div class="q-stem">系统超调量主要反映（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">响应速度</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">相对稳定性（振荡程度）</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统增益</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．相对稳定性（振荡程度）</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超调量 <code>σ%=[c(tp)−c(∞)]/c(∞)×100%</code> 反映响应的平稳程度（阻尼大小、振荡强弱），即<b>相对稳定性</b>，C 正确。A 响应速度由 tr、tp、ts 反映；B 稳态误差是稳态性能；D 系统增益影响稳态值，不由超调反映。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>：ζ 越大 → σ% 越小；与 ωn 无关。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-19" data-qid="S2-19" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第19题" data-href="basic/kp/b3-3.html#q-S2-19">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第19题</span></div>
+<div class="q-stem">上升时间t<sub>r</sub>是指（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">响应从0上升到稳态值的时间</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">响应调节完成的时间</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">稳态误差为零的时间</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">响应达到峰值的时间</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．响应从0上升到稳态值的时间</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>上升时间 <code>tr</code> 的定义是单位阶跃响应<b>第一次从 0 上升到稳态值（100%）</b>所需的时间（欠阻尼），A 正确。B 调节完成的时间是调节时间 ts；C 稳态误差为零的时间不是定义；D 到达峰值的时间是峰值时间 tp。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>tr=(π−β)/ωd</code>，<code>β=arccosζ</code>，<code>ωd=ωn√(1−ζ²)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-29" data-qid="S2-29" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第2套）· 第29题" data-href="basic/kp/b3-3.html#q-S2-29">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第29题</span></div>
+<div class="q-stem">峰值时间t<sub>p</sub>是指（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">调节时间</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">响应上升到稳态值的时间</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">响应第一次到达峰值的时间</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">达到稳态值5%范围内的时间</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．响应第一次到达峰值的时间</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>峰值时间 <code>tp</code> 是单位阶跃响应<b>第一次到达峰值</b>所需的时间，C 正确。A 调节时间是 ts；B 上升到稳态值的全部时间是 tr/tp 等，≠“第一次达峰”；D 进入 ±5% 误差带并保持的时间是调节时间 ts。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>tp=π/ωd=π/(ωn√(1−ζ²))</code>；峰值 <code>c(tp)=1+σ%</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-35" data-qid="S2-35" data-type="多选题" data-answer="ABCD" data-col="basic" data-src="模拟试卷（第2套）· 第35题" data-href="basic/kp/b3-3.html#q-S2-35">
+<div class="q-head"><span class="q-no">07</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第35题</span></div>
+<div class="q-stem">二阶系统的性能指标包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">超调量</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">调节时间</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">上升时间</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">峰值时间</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．超调量；B．调节时间；C．上升时间；D．峰值时间</span></div>
+<div class="q-note">原卷答案 ABC。二阶系统动态性能指标按定义包括上升时间、峰值时间、超调量、调节时间，峰值时间 tp 也是其中之一，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>二阶系统（欠阻尼）常用的动态性能指标有：<b>上升时间 tr、峰值时间 tp、超调量 σ%、调节时间 ts</b>，另有延迟时间、振荡次数等。四项都属于性能指标。区分：σ% 看平稳性，tr、tp、ts 看快速性；稳态误差是稳态指标。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>tr=(π−β)/ωd</code>；<code>tp=π/ωd</code>；<code>ts(2%)=4/(ζωn)</code>；<code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-19" data-qid="S3-19" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第3套）· 第19题" data-href="basic/kp/b3-3.html#q-S3-19">
+<div class="q-head"><span class="q-no">08</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第19题</span></div>
+<div class="q-stem">系统调节时间t<sub>s</sub>反映（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统响应的快慢</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统阻尼比</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统超调量</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．系统响应的快慢</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>调节时间 <code>ts</code> 是响应进入并保持在稳态值 ±5%（或 ±2%）误差带内所需的时间，反映<b>系统响应的快慢（快速性）</b>，A 正确。B 阻尼比 ζ 影响超调与平稳性；C 稳态误差是稳态性能；D 超调量是平稳性指标。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ts(5%)≈3/(ζωn)</code>，<code>ts(2%)≈4/(ζωn)</code>；tp、tr 也反映快速性。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b3-3" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b3-2.html"><span class="dir">← 上一个知识点</span><span class="title">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="pager-link next" href="b3-4.html"><span class="dir">下一个知识点 →</span><span class="title">b3-4 系统稳定性与劳斯判据</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

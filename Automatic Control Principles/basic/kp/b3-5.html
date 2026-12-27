@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b3-5 稳态误差、系统型别与静态误差系数 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link active" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b3-5 稳态误差、系统型别与静态误差系数">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第3章 · 线性系统的时域分析法 / 知识点 12</div>
+<h1>b3-5 · 稳态误差、系统型别与静态误差系数</h1>
+<div class="meta-row"><span class="tag">第3章 · 线性系统的时域分析法</span><span class="tag">7 题</span><span class="tag">单选 6 · 判断 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">系统型别怎么确定？Kp、Kv、Ka 怎样计算？0 型、I 型、II 型系统对阶跃、斜坡、抛物线输入的稳态误差分别是多少？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">稳态误差是模拟卷计算题的高频点，但规律很整齐：先看系统型别 v，再看输入信号是几阶，查表即可。</p>
+<h3>1. 稳态误差的定义与适用条件</h3>
+<ul>
+<li>误差：<code>e(t)=r(t)−b(t)</code>（单位负反馈时 <code>b(t)=c(t)</code>，<code>e=r−c</code>）。<b>稳态误差</b> <code>e_ss=lim(t→∞) e(t)</code>。</li>
+<li>用终值定理求：<code>e_ss = lim(s→0) s·E(s)</code>。前提是<b>系统稳定</b>；不稳定系统谈稳态误差没有意义。</li>
+<li>阶跃响应中：<code>e_ss=输入值−输出稳态值</code>（单位负反馈）。</li>
+</ul>
+<h3>2. 系统型别与静态误差系数</h3>
+<div class="formula-card"><div class="fc-title">把开环传递函数化为尾 1 标准形：G(s)H(s) = K·∏(τ_j s+1) / ［s^v·∏(T_i s+1)］</div><ul>
+<li><b>系统型别 v</b>：开环传递函数中<b>积分环节的个数</b>（即 s=0 处极点的重数）。v=0 为 0 型，v=1 为 I 型，v=2 为 II 型……</li>
+<li><code>K</code>：开环增益（开环放大系数）。</li>
+<li><b>静态位置误差系数</b>：<code>K_p = lim(s→0) G(s)H(s)</code>。</li>
+<li><b>静态速度误差系数</b>：<code>K_v = lim(s→0) s·G(s)H(s)</code>。</li>
+<li><b>静态加速度误差系数</b>：<code>K_a = lim(s→0) s²·G(s)H(s)</code>。</li>
+</ul></div>
+<h3>3. 稳态误差查表（单位反馈 / 误差定义为 r−c）</h3>
+<div class="formula-card"><div class="fc-title">不同型别系统在三种典型输入下的稳态误差</div><ul>
+<li><b>0 型（v=0）</b>：单位阶跃 → <code>1/(1+K_p)</code>（常数）；单位斜坡 → <code>∞</code>；单位抛物线 → <code>∞</code>。</li>
+<li><b>I 型（v=1）</b>：单位阶跃 → <code>0</code>；单位斜坡 → <code>1/K_v</code>（常数）；单位抛物线 → <code>∞</code>。</li>
+<li><b>II 型（v=2）</b>：单位阶跃 → <code>0</code>；单位斜坡 → <code>0</code>；单位抛物线 → <code>1/K_a</code>（常数）。</li>
+<li>更一般地：输入 <code>r(t)=t^k</code> 时，v 比输入阶次 k 少 1 得常数误差，v≥k+1 时误差为 0，v&lt;k 时误差为 ∞。</li>
+</ul></div>
+<h3>4. 例题方法</h3>
+<ol class="step-list">
+<li>把开环传递函数写成尾 1 标准形，数出 <code>s^v</code> 的个数 v 与开环增益 K。</li>
+<li>由输入类型选系数：阶跃用 <code>K_p</code>，斜坡用 <code>K_v</code>，抛物线用 <code>K_a</code>。</li>
+<li>计算系数：如 <code>G(s)=12/[s(s+3)]</code>：化为 <code>4/[s(0.333s+1)]</code>，v=1，<code>K_v=4</code>，单位斜坡 <code>e_ss=1/4=0.25</code>。<br>
+<code>G(s)=20/[(s+1)(s+5)]</code>：0 型，<code>K_p=20/5=4</code>，单位阶跃 <code>e_ss=1/(1+4)=0.2</code>。<br>
+<code>G(s)=8/[s²(s+2)]</code>：II 型，<code>K_a=8/2=4</code>，单位抛物线 <code>e_ss=1/4=0.25</code>。</li>
+</ol>
+<h3>5. 影响稳态误差的因素</h3>
+<ul>
+<li>稳态误差的大小与<b>系统型别 v、开环增益 K、输入信号的类型（阶次与幅值）</b>有关；与阻尼比 ζ、超调量、调节时间无关。</li>
+<li>增大开环增益 K → 静态误差系数增大 → 稳态误差减小（但可能使稳定性变差）；增加积分环节 → 提高系统型别 → 可消除对应阶次输入的稳态误差（但相位裕度下降，动态变差）。</li>
+<li>减小静态误差系数、提高输入信号阶次、减少积分环节，都会使稳态误差增大。</li>
+<li>注意 <code>K</code> 与静态误差系数不是一回事：要先把开环传递函数化为尾 1 标准形，K 才是开环增益；如 <code>K/(s(s+2)(s+5))</code> 的 K 要化成 <code>(K/10)/(s(s/2+1)(s/5+1))</code> 才对应开环增益 <code>K/10</code>，<code>K_v=K/10</code>。例外：直接写 <code>G(s)=12/[s(s+3)]</code> 时按原式计算 <code>K_v=lim sG=12/3=4</code>，结果同标准化后一致。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>0 型系统对单位斜坡误差为 ∞，不是 1/K。</li>
+<li>I 型系统对单位阶跃误差为 0，对单位斜坡才是 1/K_v。</li>
+<li>单位负反馈且 <code>G(s)=12/(s+3)</code>：<code>K_p=12/3=4</code>，阶跃 <code>e_ss=1/(1+4)=0.2</code>（若你在某份资料上看到 0.25，那是把 s+3 误当 s+4 了）。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（7 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-13" title="0型系统对单位斜坡输入的稳态误差为（ ）。">01</a> <a href="#q-S1-17" title="阶跃响应中，稳态误差等于（ ）。">02</a> <a href="#q-S2-15" title="I型系统对单位斜坡输入的稳态误差为（ ）。">03</a> <a href="#q-S2-22" title="系统稳态误差的大小与（ ）有关。">04</a> <a href="#q-S2-45" title="开环增益越大，0型系统的稳态误差越小。（ ）">05</a> <a href="#q-S3-20" title="0型系统对单位阶跃输入的稳态误差为（ ）。">06</a> <a href="#q-S3-30" title="I型系统对单位阶跃输入的稳态误差为（ ）。">07</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（7）</option><option value="单选题">单选题（6）</option><option value="判断题">判断题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">7 题</span></div>
+<article class="q-card" id="q-S1-13" data-qid="S1-13" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第1套）· 第13题" data-href="basic/kp/b3-5.html#q-S1-13">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第13题</span></div>
+<div class="q-stem">0型系统对单位斜坡输入的稳态误差为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1/(1+K)</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">无穷大</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1/K</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">零</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．无穷大</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>0 型系统没有积分环节，<code>K<sub>v</sub>=lim(s→0) sG=0</code>，对单位斜坡输入的稳态误差 <code>1/K<sub>v</sub>=∞</code>，B 正确。A 是 0 型系统对单位阶跃的误差 <code>1/(1+Kp)</code>；C 是 I 型系统对单位斜坡的误差 <code>1/K<sub>v</sub></code>；D 是 I/II 型系统对阶跃（或 II 型对斜坡）的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：阶跃 <code>1/(1+K)</code>，斜坡 <code>∞</code>；I 型：阶跃 0，斜坡 <code>1/K</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-17" data-qid="S1-17" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第1套）· 第17题" data-href="basic/kp/b3-5.html#q-S1-17">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第17题</span></div>
+<div class="q-stem">阶跃响应中，稳态误差等于（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">调节时间</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">输入值减去输出稳态值</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">超调量</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">输出稳态值减去输入终值</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．输入值减去输出稳态值</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>稳态误差定义为输入与输出的稳态差：单位负反馈阶跃响应中 <code>e<sub>ss</sub>=r(t)−c(∞)</code>，即<b>输入值减去输出稳态值</b>，B 正确。A 调节时间是动态性能指标；C 超调量是动态性能指标；D 符号写反了，误差是“输入减输出”而不是“输出减输入”。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>e<sub>ss</sub>=lim(t→∞)[r(t)−c(t)]=r−c(∞)</code>（单位负反馈）。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-15" data-qid="S2-15" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第2套）· 第15题" data-href="basic/kp/b3-5.html#q-S2-15">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第15题</span></div>
+<div class="q-stem">I型系统对单位斜坡输入的稳态误差为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">K</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1/K</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">零</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">无穷大</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．1/K</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>I 型系统开环含一个积分环节，开环增益为 K 时 <code>K<sub>v</sub>=K</code>，对单位斜坡输入 <code>r(t)=t</code> 的稳态误差为 <code>1/K<sub>v</sub>=1/K</code>，B 正确。A 是 K_v 本身；C 零是 I 型对单位阶跃或 II 型对斜坡的误差；D 无穷大是 0 型对斜坡的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：阶跃 0；单位斜坡 <code>1/K<sub>v</sub>=1/K</code>；单位抛物线 ∞。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-22" data-qid="S2-22" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第22题" data-href="basic/kp/b3-5.html#q-S2-22">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第22题</span></div>
+<div class="q-stem">系统稳态误差的大小与（  ）有关。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统类型和开环增益</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统阻尼比</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">超调量</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">调节时间</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．系统类型和开环增益</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>稳态误差大小取决于<b>系统型别（积分环节数）、开环增益 K、输入信号类型</b>，A 正确。B 阻尼比 ζ、C 超调量、D 调节时间都是动态性能参数，不影响稳态误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Kp=lim GH</code>，<code>Kv=lim sGH</code>，<code>Ka=lim s²GH</code>；型别 v 与输入阶次决定误差是 0、常数还是 ∞。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-45" data-qid="S2-45" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第45题" data-href="basic/kp/b3-5.html#q-S2-45">
+<div class="q-head"><span class="q-no">05</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第45题</span></div>
+<div class="q-stem">开环增益越大，0型系统的稳态误差越小。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。0 型系统对单位阶跃的稳态误差 <code>e<sub>ss</sub>=1/(1+Kp)=1/(1+K)</code>，开环增益 K 越大分母越大，稳态误差越小（但 K 过大会使稳定性变差）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：<code>Kp=K</code>，<code>e<sub>ss</sub>=1/(1+K)</code>；阶跃误差随 K 增大而减小但不为 0。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-20" data-qid="S3-20" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第20题" data-href="basic/kp/b3-5.html#q-S3-20">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第20题</span></div>
+<div class="q-stem">0型系统对单位阶跃输入的稳态误差为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">零</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1/(1+K)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">无穷大</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1/K</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．1/(1+K)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>0 型系统 <code>Kp=lim(s→0)G(s)=K</code>，对单位阶跃输入的稳态误差 <code>e<sub>ss</sub>=1/(1+Kp)=1/(1+K)</code>，B 正确。A 零是 I 型及以上系统对阶跃的误差；C 无穷大是 0 型对斜坡的误差；D <code>1/K</code> 是 I 型对斜坡的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：<code>e<sub>ss</sub>(阶跃)=1/(1+K)</code>；0 型：<code>e<sub>ss</sub>(斜坡)=∞</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-30" data-qid="S3-30" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第3套）· 第30题" data-href="basic/kp/b3-5.html#q-S3-30">
+<div class="q-head"><span class="q-no">07</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第30题</span></div>
+<div class="q-stem">I型系统对单位阶跃输入的稳态误差为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">常数1/K</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">常数K</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">无穷大</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">零</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．零</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>I 型系统含一个积分环节，<code>Kp=∞</code>，对单位阶跃输入的稳态误差为 <code>1/(1+Kp)=0</code>，D 正确。A 常数 1/K 是 I 型对单位斜坡的误差；B 常数 K 不是误差；C 无穷大是 0 型对斜坡或 I 型对抛物线的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：阶跃 0；斜坡 <code>1/Kv=1/K</code>；抛物线 ∞。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b3-5" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b3-4.html"><span class="dir">← 上一个知识点</span><span class="title">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="pager-link next" href="b4-1.html"><span class="dir">下一个知识点 →</span><span class="title">b4-1 根轨迹的概念与基本方程</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

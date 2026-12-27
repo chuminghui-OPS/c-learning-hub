@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b4-1 根轨迹的概念与基本方程 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link active" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b4-1 根轨迹的概念与基本方程">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第4章 · 根轨迹法 / 知识点 13</div>
+<h1>b4-1 · 根轨迹的概念与基本方程</h1>
+<div class="meta-row"><span class="tag">第4章 · 根轨迹法</span><span class="tag">7 题</span><span class="tag">单选 6 · 判断 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">什么是根轨迹？根轨迹方程 1+G(s)H(s)=0 怎样分解成模值条件与相角条件？起点、终点、分支数有什么规律？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">根轨迹法不直接解高阶特征方程，而是研究开环增益变化时闭环极点在 s 平面上的走向。概念题集中在定义、方程、起点终点、分支数。</p>
+<h3>1. 根轨迹的定义</h3>
+<p>当系统某个参数（最常用的是<b>开环增益 K*</b>）从 <b>0 变化到 +∞</b> 时，闭环特征根在 s 平面上移动所描绘出的轨迹，称为根轨迹。根轨迹上的每一个点都对应某个 <code>K*</code> 值下的一个闭环极点。</p>
+<h3>2. 根轨迹方程</h3>
+<div class="formula-card"><div class="fc-title">由闭环特征方程出发</div><ul>
+<li>闭环特征方程：<code>1+G(s)H(s)=0</code>，即 <code>G(s)H(s)=−1</code>。</li>
+<li>写成指数形式：<b>模值条件</b> <code>|G(s)H(s)|=1</code>；<b>相角条件</b> <code>∠G(s)H(s)=(2k+1)π</code>（即 ±180°、±540°…，k 为整数）。</li>
+<li><b>相角条件是根轨迹的充要条件</b>：s 平面上满足相角条件的点都在根轨迹上；模值条件用来确定该点对应的 <code>K*</code> 值（<code>K* = ∏|s−p_i| / ∏|s−z_j|</code>）。</li>
+<li>因此判断某点是否在根轨迹上，只需验证相角条件；根轨迹上的点同时满足模值条件与相角条件（在对应 K* 下）。</li>
+</ul></div>
+<h3>3. 起点、终点与分支数</h3>
+<ul>
+<li><b>起点（K*=0）</b>：开环极点（<code>n</code> 个）。因为 K*→0 时特征方程退化为分母为零，闭环根等于开环极点。</li>
+<li><b>终点（K*→∞）</b>：开环零点（<code>m</code> 个），以及 <code>n−m</code> 个无穷远处的零点（沿渐近线走向无穷远）。</li>
+<li><b>分支数</b>：等于开环极点个数 <code>n</code>（也是最简情况下闭环极点个数、<code>max(n,m)</code>）；根轨迹关于实轴对称，且是连续的曲线。</li>
+<li><b>出发角（出射角）</b>：根轨迹从开环极点出发时的切线方向角；<b>到达角（入射角）</b>：到达开环零点时的切线方向角。两者都由相角条件求得。</li>
+</ul>
+<h3>4. 根轨迹与系统稳定性</h3>
+<ul>
+<li>若根轨迹<b>全部位于左半 s 平面</b>：对一切 <code>K*&gt;0</code>，闭环极点都在左半平面，系统稳定。</li>
+<li>若根轨迹<b>全部位于右半 s 平面</b>：对一切 <code>K*&gt;0</code> 闭环极点都在右半平面，系统不稳定。</li>
+<li>若根轨迹部分在左、部分在右（穿过虚轴）：使根轨迹穿过虚轴的那个 <code>K*</code> 就是临界增益；<code>K*</code> 小于该值时稳定，大于时不稳定。穿过虚轴的点就是闭环极点落在虚轴上的<b>临界稳定</b>状态。</li>
+<li>一阶系统特征方程 <code>s+a+K*=0</code>，根 <code>s=−(a+K*)</code>：K* 从 0→∞ 时根从开环极点 <code>−a</code> 沿负实轴向左移动到 <code>−∞</code>，始终在左半平面，恒稳定。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>根轨迹的参数是<b>开环增益 K*</b>（或某个开环参数），不是输入幅值、阻尼比或自然频率。</li>
+<li>起点是<b>开环极点</b>，终点是<b>开环零点（含无穷远零点）</b>，不要与闭环零极点混淆。</li>
+<li>根轨迹与虚轴的交点对应系统<b>临界稳定</b>，不是“无振荡”“稳态误差为 0”。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（7 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-30" title="根轨迹出发角是从（ ）出发的切线角。">01</a> <a href="#q-S2-11" title="若根轨迹全部位于左半平面，系统对所有正值K（ ）。">02</a> <a href="#q-S2-49" title="根轨迹完全在右半s平面时，系统对所有正K值都不稳定。（ ）">03</a> <a href="#q-S3-10" title="根轨迹上的点满足（ ）条件。">04</a> <a href="#q-S3-14" title="根轨迹方程为（ ）。">05</a> <a href="#q-S3-24" title="一阶系统s+a+K=0，K从0→∞时，根从（ ）移动到（ ）。">06</a> <a href="#q-S3-27" title="根轨迹的起始点（K=0）位于（ ）。">07</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（7）</option><option value="单选题">单选题（6）</option><option value="判断题">判断题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">7 题</span></div>
+<article class="q-card" id="q-S1-30" data-qid="S1-30" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第1套）· 第30题" data-href="basic/kp/b4-1.html#q-S1-30">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第30题</span></div>
+<div class="q-stem">根轨迹出发角是从（  ）出发的切线角。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">开环零点</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">开环极点</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">渐近线</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">分离点</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．开环极点</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹的出发角（出射角）是根轨迹<b>离开开环极点</b>时的切线方向角，B 正确；到达角（入射角）才是到达开环零点时的切线角（A 错）。C 渐近线是根轨迹趋于无穷远时的方向线；D 分离点是分支相遇又分开的点，不是出发位置。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>出射角由相角条件求：<code>θp=180°+Σ∠(p−z<sub>j</sub>)−Σ∠(p−p<sub>k</sub>)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-11" data-qid="S2-11" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第2套）· 第11题" data-href="basic/kp/b4-1.html#q-S2-11">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第11题</span></div>
+<div class="q-stem">若根轨迹全部位于左半平面，系统对所有正值K（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">不稳定</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">振荡</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">临界稳定</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">稳定</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．稳定</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹上的点就是不同 <code>K*</code> 值下的闭环极点。若根轨迹<b>全部位于左半 s 平面</b>，则对任意正 K* 闭环极点都在左半平面，闭环系统稳定，D 正确。A 与结论相反；B “振荡”可能但稳定性结论是稳定；C 临界稳定对应根轨迹在虚轴上的点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>根轨迹起于开环极点、终于开环零点（含 n−m 个无穷远零点）；全部在左半平面 → 对一切 K*&gt;0 稳定。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-49" data-qid="S2-49" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第49题" data-href="basic/kp/b4-1.html#q-S2-49">
+<div class="q-head"><span class="q-no">03</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第49题</span></div>
+<div class="q-stem">根轨迹完全在右半s平面时，系统对所有正K值都不稳定。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-note">原卷答案 B。根轨迹就是闭环极点的移动轨迹：若它完全位于右半 s 平面，则对任意 K&gt;0 闭环极点都在右半平面，系统必不稳定，原卷答案有误，本站订正为 A。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹上的点就是对应 <code>K*&gt;0</code> 时的闭环极点。根轨迹<b>完全在右半 s 平面</b>，说明对一切正 K* 闭环极点实部都大于 0，系统对任何正值 K 都不稳定，所以说法正确，选 A。若根轨迹全部在左半平面才对一切正 K 稳定。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>闭环稳定 ⇔ 全部闭环极点 <code>Re(s)&lt;0</code>；根轨迹全在右半平面 ⇒ 恒不稳定。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-10" data-qid="S3-10" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第10题" data-href="basic/kp/b4-1.html#q-S3-10">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第10题</span></div>
+<div class="q-stem">根轨迹上的点满足（  ）条件。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">模值条件</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">模值和相角条件</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">相角条件</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">只满足相角条件</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．模值和相角条件</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹方程 <code>G(s)H(s)=−1</code> 等价于<b>相角条件</b> <code>∠GH=(2k+1)π</code> 与<b>模值条件</b> <code>|GH|=1</code>：相角条件决定点在不在根轨迹上（充要），模值条件确定该点对应的 K*。根轨迹上的点（在对应 K* 下）<b>同时满足模值条件和相角条件</b>，B 正确。A、C、D 都只说了一方面。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>相角条件 <code>Σ∠(s−z)−Σ∠(s−p)=(2k+1)π</code>；模值条件 <code>K*=∏|s−p|/∏|s−z|</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-14" data-qid="S3-14" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第3套）· 第14题" data-href="basic/kp/b4-1.html#q-S3-14">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第14题</span></div>
+<div class="q-stem">根轨迹方程为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">H(s)=0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">G(s)=0</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1+G(s)H(s)=0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">G(s)H(s)=1</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．1+G(s)H(s)=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹方程由闭环特征方程 <code>1+G(s)H(s)=0</code> 得到，即 <code>G(s)H(s)=−1</code>，C 正确。A、B 只写单个环节为零不是特征方程；D <code>G(s)H(s)=1</code> 是错误的（应为 −1，负反馈）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>1+G(s)H(s)=0</code> ⇔ <code>G(s)H(s)=−1</code> ⇔ 模值条件 1 且相角条件 (2k+1)π。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-24" data-qid="S3-24" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第3套）· 第24题" data-href="basic/kp/b4-1.html#q-S3-24">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第24题</span></div>
+<div class="q-stem">一阶系统s+a+K=0，K从0→∞时，根从（  ）移动到（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">s=a 移到 -∞</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">s=-a 移到 +∞</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">s=0 移到 -a</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">s=-a 移到 -∞</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．s=-a 移到 -∞</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>特征方程 <code>s+a+K=0</code> 的根为 <code>s=−a−K</code>。K 从 0 增大到 ∞ 时，根从开环极点 <code>s=−a</code> 沿负实轴<b>向左移到 −∞</b>，D 正确。A 起点写成了 +a 且终点对但起点错；B 向右到 +∞ 方向错；C 从 0 到 −a 不对。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>一阶系统根轨迹：起点 <code>−a</code>（K=0）→ 终点 <code>−∞</code>（K→∞），全程在左半平面，恒稳定。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-27" data-qid="S3-27" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第3套）· 第27题" data-href="basic/kp/b4-1.html#q-S3-27">
+<div class="q-head"><span class="q-no">07</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第27题</span></div>
+<div class="q-stem">根轨迹的起始点（K=0）位于（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">原点</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">虚轴上</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">开环极点</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">开环零点</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．开环极点</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹的起始点（<code>K*=0</code>）位于<b>开环极点</b>：K*→0 时特征方程趋于 <code>∏(s−p<sub>i</sub>)=0</code>，闭环根等于开环极点，C 正确。终点（K*→∞）才是开环零点；原点、虚轴只是某些特殊极点的位置。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>起点 K*=0：开环极点 p<sub>i</sub>；终点 K*→∞：开环零点 z<sub>j</sub> 与 n−m 个无穷远零点。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b4-1" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b3-5.html"><span class="dir">← 上一个知识点</span><span class="title">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<a class="pager-link next" href="b4-2.html"><span class="dir">下一个知识点 →</span><span class="title">b4-2 根轨迹的绘制法则与参数计算</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

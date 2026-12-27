@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a3-3 二阶系统动态性能指标的计算 · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link active" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a3-3 二阶系统动态性能指标的计算">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第3章 · 时域分析与稳态误差 / 知识点 06</div>
+<h1>a3-3 · 二阶系统动态性能指标的计算</h1>
+<div class="meta-row"><span class="tag">第3章 · 时域分析与稳态误差</span><span class="tag">19 题</span><span class="tag">多选 7 · 单选 12</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">tr、tp、ts、σ%、振荡次数 N 的公式与用法？已知性能指标怎样反求 ζ、ωn？由闭环传递函数怎样判断有没有超调、超调多大、多快到达峰值？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">这是拔高题和模拟卷中计算密度最高的知识点。所有公式默认：<b>欠阻尼（0&lt;ζ&lt;1）二阶系统、单位阶跃输入、无闭环零点</b>。</p>
+<h3>1. 公式总表</h3>
+<div class="formula-card"><div class="fc-title">ω_d = ω_n√(1−ζ²)</div><ul>
+<li>上升时间：<code>t_r=(π−β)/ω_d</code>，<code>β=arccos ζ</code>（弧度）。</li>
+<li>峰值时间：<code>t_p=π/ω_d</code>。</li>
+<li>超调量：<code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>（只与 ζ 有关）。</li>
+<li>调节时间：<code>t_s(2%)≈4/(ζω_n)</code>，<code>t_s(5%)≈3/(ζω_n)</code>。</li>
+<li>振荡次数：<code>N≈1.5√(1−ζ²)/ζ</code>（按 2% 误差带，约等于 <code>t_s/(2t_p)</code> 的一半；考试若给公式按题目）。</li>
+<li>峰值 <code>c(t_p)=1+e^(−ζπ/√(1−ζ²))</code>；<code>c(t_p)=1+σ%</code>。</li>
+<li>阻尼振荡频率 <code>ω_d=ω_n√(1−ζ²)</code>；角频率越大振荡越快。</li>
+</ul></div>
+<h3>2. 常用数值表（背下来省时间）</h3>
+<div class="formula-card"><div class="fc-title">ζ → σ%</div><ul>
+<li>ζ=0.9：≈0.15%；0.8：≈1.5%；0.707：≈4.3%；0.6：≈9.5%；0.5：≈16.3%；0.4：≈25.4%；0.3：≈37.2%；0.2：≈52.7%；0.1：≈72.9%。</li>
+<li>“σ%≤5%”对应 <code>ζ≥0.69</code>；“σ%=4.3%”时 <code>ζ=0.707</code>；<code>ζ=0.6</code> 时 <code>σ%≈9.5%</code>；ζ=0.5 时 <code>σ%=16.3%</code>。</li>
+</ul></div>
+<h3>3. 正向计算示例</h3>
+<ol class="step-list">
+<li><code>Φ(s)=25/(s²+6s+25)</code>：<code>ω_n=5</code>，<code>ζ=0.6</code>，<code>ω_d=4</code>。
+<ul>
+<li><code>t_p=π/4≈0.785 s</code>；<code>σ%=e^(−0.6π/0.8)=e^(−2.356)=9.5%</code>；<code>t_s(2%)=4/(0.6×5)=1.33 s</code>；<code>t_s(5%)=1.0 s</code>；<code>t_r=(π−arccos0.6)/4=(3.1416−0.9273)/4≈0.554 s</code>。</li>
+</ul></li>
+<li><code>Φ(s)=16/(s²+4s+16)</code>：<code>ω_n=4</code>，<code>ζ=0.5</code>，<code>ω_d=4√0.75=3.464</code>。
+<ul><li><code>σ%=16.3%</code>；<code>t_p=π/3.464=0.907 s</code>；<code>t_s(2%)=4/(0.5×4)=2 s</code>；<code>t_s(5%)=1.5 s</code>。</li></ul></li>
+<li><code>G=10/[s(s+2)]</code> 单位负反馈：<code>Φ=10/(s²+2s+10)</code>，<code>ω_n=√10=3.16</code>，<code>ζ=2/(2×3.16)=0.316</code>。
+<ul><li><code>ω_d=3</code>；<code>t_p=π/3=1.047 s</code>；<code>σ%=e^(−0.316π/0.949)≈35.1%</code>；<code>t_s(5%)=3/(0.316×3.162)=3.0 s</code>。</li></ul></li>
+</ol>
+<h3>4. 反向计算（由指标求参数）</h3>
+<div class="formula-card"><div class="fc-title">反求套路</div><ul>
+<li>由 <code>σ%</code> 求 ζ：<code>ζ=［ln(100/σ)］/√［π²+ln²(100/σ)］</code>（σ 用百分数数值）。如 σ%=16.3% → ln(100/16.3)=1.813 → ζ=1.813/√(9.87+3.29)=0.5。σ%=4.3% → ζ≈0.707。</li>
+<li>由 <code>t_p</code> 与 ζ 求 ω_n：<code>ω_n=π/(t_p√(1−ζ²))</code>。</li>
+<li>由 <code>t_s</code> 与 ζ 求 ω_n：<code>ω_n=4/(ζ t_s)</code>（2% 误差带）。</li>
+<li>由 <code>t_r</code> 与 ζ：<code>ω_n=(π−arccosζ)/(t_r√(1−ζ²))</code>。</li>
+<li>已知 <code>σ%=9.5%</code>：解得 ζ=0.6；若同时 <code>t_p=0.785 s</code> → <code>ω_d=4</code> → <code>ω_n=5</code>，<code>Φ=25/(s²+6s+25)</code>。</li>
+</ul></div>
+<h3>5. 结论型判断</h3>
+<ul>
+<li>超调量只与 ζ 有关，与 ω_n 无关；调整 ω_n 只改变快慢，不改变超调大小。</li>
+<li>ζ 增大（欠阻尼段）：σ% 减小、t_p 增大、t_s（近似式 4/(ζω_n)）减小——注意近似式给出的 ts 随 ζ 增大是减小的，但严格曲线在 ζ→1 附近会变慢；考试按近似公式答题。</li>
+<li>闭环传递函数分子上若多一个零点，超调会增大、响应加快，上述公式不再直接适用。</li>
+<li>二阶系统动态性能指标：上升时间、峰值时间、超调量、调节时间（稳态误差不算动态指标）。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li><code>ζ=0.6</code> 对应 σ%≈9.5%，<code>ζ=0.5</code> 才是 16.3%，别套错；<code>ζ=0.707</code> 对应 4.3%。</li>
+<li>公式里的指数是 <code>−ζπ/√(1−ζ²)</code>，括号内分母是 √(1−ζ²) 而不是 (1−ζ²)。</li>
+<li>先确认是欠阻尼（0&lt;ζ&lt;1）才能用这套公式；过阻尼、临界阻尼套用就错。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（19 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L2-04" title="影响欠阻尼二阶系统单位阶跃响应超调量的参数有（）">01</a> <a href="#q-L2-10" title="衡量系统动态性能指标的有（）">02</a> <a href="#q-M1-06" title="欠阻尼二阶系统，ζ=0.6，超调量公式 σ%=e−ζπ/√(1−ζ2)×100%">03</a> <a href="#q-M1-36" title="二阶系统 Φ(s)=16s2+6s+16，峰值时间 tp=πωn√(1−ζ2)，">04</a> <a href="#q-M2-12" title="单位负反馈开环 G(s)=16s(s+4)，闭环Φ(s)=16s2+4s+16，">05</a> <a href="#q-H1-04" title="系统 Φ(s)=100s2+12s+100，峰值时间 tp=（）">06</a> <a href="#q-H1-05" title="同上题，上升时间 tr=π-βωd（β=arccosζ）为（）">07</a> <a href="#q-H1-06" title="同上题，超调量 σ%=（ ）">08</a> <a href="#q-H1-07" title="同上题，调节时间 ts（±2%误差带）为（）">09</a> <a href="#q-H1-27" title="已知二阶系统超调量 σ%=25.4%，则阻尼比 ζ=（）">10</a> <a href="#q-H1-31" title="单位负反馈 G(s)=Ks(s+2)，要求 ζ=0.707，则 K=（）">11</a> <a href="#q-H1-32" title="上题系统，峰值时间 tp=（）">12</a> <a href="#q-H1-33" title="上题系统，超调量 σ%=（）">13</a> <a href="#q-H1-36" title="闭环特征方程 s2+2s+5=0，峰值时间 tp=（）">14</a> <a href="#q-H1-38" title="Φ(s)=400s2+20s+400，调节时间 ts（±2%）为（）">15</a> <a href="#q-H2-01" title="Φ(s)=100s2+12s+100，下列计算正确的有（）">16</a> <a href="#q-H2-11" title="G(s)=Ks(s+2) 取 K=2，正确的有（）">17</a> <a href="#q-H2-15" title="特征方程 s2+2s+5=0，正确的有（）">18</a> <a href="#q-H2-16" title="Φ(s)=400s2+20s+400，正确的有（）">19</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（19）</option><option value="多选题">多选题（7）</option><option value="单选题">单选题（12）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">19 题</span></div>
+<article class="q-card" id="q-L2-04" data-qid="L2-04" data-type="多选题" data-answer="A" data-col="advanced" data-src="低难度 · 多项选择 第4题" data-href="advanced/kp/a3-3.html#q-L2-04">
+<div class="q-head"><span class="q-no">01</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第4题</span></div>
+<div class="q-stem">影响欠阻尼二阶系统单位阶跃响应超调量的参数有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">阻尼比<span class="m">ζ</span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">自然振荡角频率<span class="m">ω<sub>n</sub></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">时间常数T</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">开环增益K</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．阻尼比ζ</span></div>
+<div class="q-note">原卷答案 AB。欠阻尼二阶系统超调量 σ%=e^(−ζπ/√(1−ζ²)) 只取决于阻尼比 ζ，与自然振荡角频率 ωn 无关（ωn 只改变响应快慢），故本站订正为 A。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超调量 <code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>，是 ζ 的单值函数，<b>只受阻尼比 ζ 影响</b>，A 正确。自然振荡角频率 ωn 增大只使 tp、tr、ts 成比例缩短（变快），不改变 σ%；时间常数 T、开环增益 K 不是二阶标准式的独立参数（K 会影响 ζ、ωn，但归根结底通过 ζ 起作用）。答案 A。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>；<code>tp=π/(ωn√(1−ζ²))</code>（ωn 影响快慢，不影响超调）。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-10" data-qid="L2-10" data-type="多选题" data-answer="ABCD" data-col="advanced" data-src="低难度 · 多项选择 第10题" data-href="advanced/kp/a3-3.html#q-L2-10">
+<div class="q-head"><span class="q-no">02</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第10题</span></div>
+<div class="q-stem">衡量系统动态性能指标的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">上升时间<span class="m">t<sub>r</sub></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">峰值时间<span class="m">t<sub>p</sub></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">超调量<span class="m">σ%</span></span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">调节时间<span class="m">t<sub>s</sub></span></span></button>
+<button type="button" class="q-opt" data-opt="E"><span class="ol">E.</span><span class="ot">稳态误差<span class="m">e<sub>ss</sub></span></span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．上升时间tr；B．峰值时间tp；C．超调量σ%；D．调节时间ts</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>动态性能指标：上升时间 tr、峰值时间 tp、超调量 σ%、调节时间 ts，另有振荡次数等，A、B、C、D 都正确。E 稳态误差属于<b>稳态性能指标</b>，不是动态指标。答案 ABCD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>动态指标：tr、tp、σ%、ts；稳态指标：ess（或静态误差系数）。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-06" data-qid="M1-06" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第6题" data-href="advanced/kp/a3-3.html#q-M1-06">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第6题</span></div>
+<div class="q-stem">欠阻尼二阶系统，ζ=0.6，超调量公式 σ%=e<sup>−ζπ/√(1−ζ<sup>2</sup>)</sup>×100%，σ% 大约为（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">9.5%</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">16.3%</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">25%</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">43%</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．9.5%</span></div>
+<div class="q-note">原卷答案 B。ζ=0.6 代入公式得 σ%≈9.5%；16.3% 是 ζ=0.5 时的超调量，原卷答案有误，故本站订正为 A。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>代入超调公式：<code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>，ζ=0.6 时 <code>√(1−0.36)=0.8</code>，指数 <code>=−0.6π/0.8=−0.75π≈−2.356</code>，<code>e^(−2.356)≈0.095</code>，即 <b>9.5%</b>，A 正确。B 16.3% 对应 ζ=0.5；C 25% 对应 ζ≈0.4；D 43% 偏大，对应 ζ≈0.28。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>；ζ=0.6 → <code>e^(−2.356)=0.095</code>；常用值：ζ=0.707→4.3%，ζ=0.5→16.3%，ζ=0.4→25.4%。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-36" data-qid="M1-36" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第36题" data-href="advanced/kp/a3-3.html#q-M1-36">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第36题</span></div>
+<div class="q-stem">二阶系统 Φ(s)=<span class="frac"><span class="fn">16</span><span class="fd">s<sup>2</sup>+6s+16</span></span>，峰值时间 t<sub>p</sub>=<span class="frac"><span class="fn">π</span><span class="fd">ω<sub>n</sub>√(1−ζ<sup>2</sup>)</span></span>，ω<sub>n</sub>=（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">4</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">16</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">3</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">√(16)</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．4</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>对照标准式 <code>Φ=ωn²/(s²+2ζωn s+ωn²)</code>：<code>Φ=16/(s²+6s+16)</code>，常数项 <code>ωn²=16</code> → <code>ωn=4</code>，A 正确。B 16 是 ωn²；C 3 是 ζωn；D √16 与 A 数值相同但题目表达按 A 记。由 <code>2ζωn=6</code> 得 ζ=0.75，<code>tp=π/(4√(1−0.5625))=π/2.646≈1.19 s</code>。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn²=16→ωn=4</code>；<code>ζ=6/(2×4)=0.75</code>；<code>tp=π/(ωn√(1−ζ²))≈1.19 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-12" data-qid="M2-12" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第12题" data-href="advanced/kp/a3-3.html#q-M2-12">
+<div class="q-head"><span class="q-no">05</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第12题</span></div>
+<div class="q-stem">单位负反馈开环 G(s)=<span class="frac"><span class="fn">16</span><span class="fd">s(s+4)</span></span>，闭环Φ(s)=<span class="frac"><span class="fn">16</span><span class="fd">s<sup>2</sup>+4s+16</span></span>，性能指标正确（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">ω<sub>n</sub>=4</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ζ=0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">σ%=e<sup>−0.5π/√0.75</sup>×100%</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">过阻尼系统</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．ωn=4；B．ζ=0.5；C．σ%=e−0.5π/√0.75×100%</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=16/[s(s+4)]</code> 单位负反馈 → <code>Φ=16/(s²+4s+16)</code>。对照标准式：<code>ωn=4</code>（A 对）；<code>ζ=4/(2×4)=0.5</code>（B 对）；<code>σ%=e^(−0.5π/√(1−0.25))×100%</code>（C 对）；<code>ζ=0.5&lt;1</code> 是欠阻尼，不是过阻尼（D 错）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn=4</code>，<code>ζ=0.5</code>，<code>σ%=16.3%</code>，<code>tp=π/(4×0.866)=0.907 s</code>，<code>ts(2%)=2 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-04" data-qid="H1-04" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第4题" data-href="advanced/kp/a3-3.html#q-H1-04">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第4题</span></div>
+<div class="q-stem">系统 Φ(s)=<span class="frac"><span class="fn">100</span><span class="fd">s<sup>2</sup>+12s+100</span></span>，峰值时间 t<sub>p</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.314 s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.393 s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.524 s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.785 s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.393 s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>由 <code>Φ=100/(s²+12s+100)</code>：<code>ωn=√100=10</code>，<code>ζ=12/(2×10)=0.6</code>，阻尼振荡频率 <code>ωd=ωn√(1−ζ²)=10×0.8=8 rad/s</code>。峰值时间 <code>tp=π/ωd=π/8≈0.393 s</code>，B 正确。A 0.314=π/10 是忘了乘 √(1−ζ²)；C 0.524 与 D 0.785 不对应。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn=10</code>，<code>ζ=0.6</code>，<code>ωd=8</code>；<code>tp=π/ωd=0.393 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-05" data-qid="H1-05" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第5题" data-href="advanced/kp/a3-3.html#q-H1-05">
+<div class="q-head"><span class="q-no">07</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第5题</span></div>
+<div class="q-stem">同上题，上升时间 t<sub>r</sub>=<span class="frac"><span class="fn">π-β</span><span class="fd">ω<sub>d</sub></span></span>（β=arccosζ）为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.277 s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.393 s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.524 s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.157 s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0.277 s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>上升时间 <code>tr=(π−β)/ωd</code>，<code>β=arccosζ=arccos0.6≈53.13°≈0.9273 rad</code>。所以 <code>tr=(3.1416−0.9273)/8=2.2143/8≈0.277 s</code>，A 正确。B 0.393 是 tp；C 0.524 偏大、D 0.157 偏小，都不能由公式得出（0.157 相当于把分母算成 16 左右，0.524 相当于把 π−β 算成 4 左右）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>β=arccos0.6=0.9273 rad</code>；<code>tr=(π−β)/ωd=0.277 s</code>；<code>tp=π/ωd=0.393 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-06" data-qid="H1-06" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第6题" data-href="advanced/kp/a3-3.html#q-H1-06">
+<div class="q-head"><span class="q-no">08</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第6题</span></div>
+<div class="q-stem">同上题，超调量 σ%=（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">4.3%</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">9.5%</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">16.3%</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">25.4%</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．9.5%</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>，ζ=0.6：<code>√(1−ζ²)=0.8</code>，指数 <code>=−0.6π/0.8=−2.356</code>，<code>e^(−2.356)≈0.095</code>，得 <b>9.5%</b>，B 正确。A 4.3% 对应 ζ=0.707；C 16.3% 对应 ζ=0.5；D 25.4% 对应 ζ=0.4。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>σ%=e^(−2.356)×100%≈9.5%</code>；常用对照：ζ=0.4→25.4%，0.5→16.3%，0.6→9.5%，0.707→4.3%。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-07" data-qid="H1-07" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第7题" data-href="advanced/kp/a3-3.html#q-H1-07">
+<div class="q-head"><span class="q-no">09</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第7题</span></div>
+<div class="q-stem">同上题，调节时间 t<sub>s</sub>（±2%误差带）为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.5 s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.667 s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.4 s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1.0 s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.667 s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>±2% 误差带的调节时间 <code>ts≈4/(ζωn)</code>。这里 <code>ζωn=0.6×10=6</code>，所以 <code>ts=4/6≈0.667 s</code>，B 正确。A 0.5 是把公式写成 3/(ζωn)；C 0.4、D 1.0 无依据（若按 ±5% 带宽则为 3/6=0.5 s，恰是 A 的数）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ts(±2%)≈4/(ζωn)=0.667 s</code>；<code>ts(±5%)≈3/(ζωn)=0.5 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-27" data-qid="H1-27" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第27题" data-href="advanced/kp/a3-3.html#q-H1-27">
+<div class="q-head"><span class="q-no">10</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第27题</span></div>
+<div class="q-stem">已知二阶系统超调量 σ%=25.4%，则阻尼比 ζ=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.3</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.4</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.5</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.6</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.4</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>二阶系统超调量只由 ζ 决定：<code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>。常用对照表：ζ=0.4 → 25.4%，ζ=0.5 → 16.3%，ζ=0.6 → 9.5%，ζ=0.707 → 4.3%。本题 σ%=25.4% → <b>ζ=0.4</b>，B 正确。也可反解：<code>ln(1/0.254)=1.371=ζπ/√(1−ζ²)</code> → <code>ζ²/(1−ζ²)=0.1907</code> → <code>ζ²=0.160</code> → ζ=0.4。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>反解：<code>ζ=ln(1/σ)/√(π²+ln²(1/σ))</code>；<code>ln(1/0.254)=1.371</code> → <code>ζ=1.371/√(9.87+1.88)=0.4</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-31" data-qid="H1-31" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第31题" data-href="advanced/kp/a3-3.html#q-H1-31">
+<div class="q-head"><span class="q-no">11</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第31题</span></div>
+<div class="q-stem">单位负反馈 G(s)=<span class="frac"><span class="fn">K</span><span class="fd">s(s+2)</span></span>，要求 ζ=0.707，则 K=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">2</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">4</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">8</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．2</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=K/[s(s+2)]</code> 单位负反馈 → <code>Φ=K/(s²+2s+K)</code>。对照标准式：<code>ωn=√K</code>，<code>2ζωn=2</code> → <code>ζ=1/√K</code>。要求 ζ=0.707：<code>1/√K=0.707</code> → <code>√K=√2</code> → <code>K=2</code>，B 正确。A 1 得 ζ=1（临界阻尼）；C 4 得 ζ=0.5；D 8 得 ζ≈0.354。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ζ=2/(2√K)=1/√K</code>；ζ=0.707 → <code>K=2</code>，<code>ωn=√2</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-32" data-qid="H1-32" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第32题" data-href="advanced/kp/a3-3.html#q-H1-32">
+<div class="q-head"><span class="q-no">12</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第32题</span></div>
+<div class="q-stem">上题系统，峰值时间 t<sub>p</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1.57 s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">3.14 s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">2.22 s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">4.44 s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．3.14 s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>接上题 K=2：<code>ωn=√2≈1.414</code>，<code>ζ=0.707</code>，<code>ωd=ωn√(1−ζ²)=1.414×0.707≈1</code>。峰值时间 <code>tp=π/ωd=π/1≈3.14 s</code>，B 正确。A 1.57 是 π/2（把 ωd 当成 2）；C 2.22、D 4.44 无依据。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωd=1 rad/s</code>；<code>tp=π/ωd=3.14 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-33" data-qid="H1-33" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第33题" data-href="advanced/kp/a3-3.html#q-H1-33">
+<div class="q-head"><span class="q-no">13</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第33题</span></div>
+<div class="q-stem">上题系统，超调量 σ%=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">4.3%</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">9.5%</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">16.3%</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">25.4%</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．4.3%</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>ζ=0.707（即 1/√2）是工程上常说的“最佳阻尼比”，此时超调量 <code>σ%=e^(−ζπ/√(1−ζ²))=e^(−π)=0.0432</code>，即 <b>4.3%</b>，A 正确。（因为 ζ=√2/2 → ζ/√(1−ζ²)=1。）B 9.5% 对应 ζ=0.6；C 16.3% 对应 ζ=0.5；D 25.4% 对应 ζ=0.4。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0.707：<code>σ%=e^(−π)×100%≈4.3%</code>；<code>tp=3.14 s</code>，<code>ts(2%)≈4/(0.707×1.414)=4 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-36" data-qid="H1-36" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第36题" data-href="advanced/kp/a3-3.html#q-H1-36">
+<div class="q-head"><span class="q-no">14</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第36题</span></div>
+<div class="q-stem">闭环特征方程 s<sup>2</sup>+2s+5=0，峰值时间 t<sub>p</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1.57 s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">2.24 s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1.11 s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.71 s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．1.57 s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>特征方程 <code>s²+2s+5=0</code> 与标准式 <code>s²+2ζωn s+ωn²</code> 对照：<code>ωn²=5 → ωn=√5≈2.236</code>；<code>2ζωn=2 → ζ=2/(2×2.236)=0.447</code>。阻尼振荡频率 <code>ωd=ωn√(1−ζ²)=2.236×√0.8=2</code>（也可直接由求根公式：<code>s=(−2±j√16)/2=−1±j2</code> 得虚部 ωd=2）。峰值时间 <code>tp=π/ωd=π/2≈1.57 s</code>，A 正确。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>s=−1±j2</code> → <code>ωd=2</code>；<code>tp=π/2=1.57 s</code>；<code>σ%=e^(−1×π/2)=e^(−1.5708)=20.8%</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-38" data-qid="H1-38" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第38题" data-href="advanced/kp/a3-3.html#q-H1-38">
+<div class="q-head"><span class="q-no">15</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第38题</span></div>
+<div class="q-stem">Φ(s)=<span class="frac"><span class="fn">400</span><span class="fd">s<sup>2</sup>+20s+400</span></span>，调节时间 t<sub>s</sub>（±2%）为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.2 s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.4 s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.8 s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1.0 s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.4 s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>Φ=400/(s²+20s+400)</code>：<code>ωn=√400=20</code>，<code>ζ=20/(2×20)=0.5</code>。±2% 调节时间 <code>ts≈4/(ζωn)=4/(0.5×20)=4/10=0.4 s</code>，B 正确。A 0.2 是把分母算错；C 0.8 是误乘了 2；D 1.0 无依据（±5% 时为 3/10=0.3 s）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ζωn=10</code>；<code>ts(2%)=4/(ζωn)=0.4 s</code>；<code>tp=π/ωd=π/17.32≈0.181 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-01" data-qid="H2-01" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="高难度 · 多项选择 第1题" data-href="advanced/kp/a3-3.html#q-H2-01">
+<div class="q-head"><span class="q-no">16</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第1题</span></div>
+<div class="q-stem">Φ(s)=<span class="frac"><span class="fn">100</span><span class="fd">s<sup>2</sup>+12s+100</span></span>，下列计算正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">ω<sub>n</sub>=10</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ζ=0.6</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">σ%≈9.5%</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">t<sub>s</sub>(2%)=0.5  s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．ωn=10；B．ζ=0.6；C．σ%≈9.5%</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>Φ=100/(s²+12s+100)</code>：<code>ωn=10</code>（A 对）；<code>ζ=12/20=0.6</code>（B 对）；<code>σ%=e^(−0.6π/0.8)×100%≈9.5%</code>（C 对）；<code>ts(2%)=4/(ζωn)=4/6≈0.667 s</code>，D 说 0.5 s 是错的（0.5 s 是 ±5% 带的 3/6）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn=10</code>，<code>ζ=0.6</code>，<code>σ%=9.5%</code>，<code>tp=0.393 s</code>，<code>ts(2%)=0.667 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-11" data-qid="H2-11" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="高难度 · 多项选择 第11题" data-href="advanced/kp/a3-3.html#q-H2-11">
+<div class="q-head"><span class="q-no">17</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第11题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">K</span><span class="fd">s(s+2)</span></span> 取 K=2，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">ζ=0.707</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ω<sub>n</sub>=1.414</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">t<sub>p</sub>=3.14  s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">σ%=16.3%</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．ζ=0.707；B．ωn=1.414；C．tp=3.14  s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>K=2：<code>Φ=2/(s²+2s+2)</code>，<code>ωn=√2≈1.414</code>（B 对）；<code>ζ=2/(2×1.414)=0.707</code>（A 对）；<code>ωd=ωn√(1−ζ²)=√2×0.707=1</code>，<code>tp=π/1=3.14 s</code>（C 对）；ζ=0.707 时 <code>σ%=4.3%</code>，D 的 16.3% 是 ζ=0.5，错。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn=1.414</code>，<code>ζ=0.707</code>，<code>tp=3.14 s</code>，<code>σ%=4.3%</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-15" data-qid="H2-15" data-type="多选题" data-answer="BCD" data-col="advanced" data-src="高难度 · 多项选择 第15题" data-href="advanced/kp/a3-3.html#q-H2-15">
+<div class="q-head"><span class="q-no">18</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第15题</span></div>
+<div class="q-stem">特征方程 s<sup>2</sup>+2s+5=0，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">闭环极点为 −2±j</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ζ=0.447</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">ω<sub>n</sub>=2.24</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">t<sub>p</sub>=1.57  s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．ζ=0.447；C．ωn=2.24；D．tp=1.57  s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>s²+2s+5=0</code> 求根：<code>s=−1±j2</code>，A 的 −2±j1 错；<code>ωn=√5≈2.236</code>（C 对）；<code>ζ=2/(2√5)=0.447</code>（B 对）；<code>ωd=2</code>，<code>tp=π/2≈1.57 s</code>（D 对）。答案 BCD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>s=−1±j2</code>：<code>ωn=2.236</code>，<code>ζ=0.447</code>，<code>tp=1.57 s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-16" data-qid="H2-16" data-type="多选题" data-answer="ABD" data-col="advanced" data-src="高难度 · 多项选择 第16题" data-href="advanced/kp/a3-3.html#q-H2-16">
+<div class="q-head"><span class="q-no">19</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第16题</span></div>
+<div class="q-stem">Φ(s)=<span class="frac"><span class="fn">400</span><span class="fd">s<sup>2</sup>+20s+400</span></span>，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">ω<sub>n</sub>=20</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ζ=0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">t<sub>s</sub>(5%)=0.6  s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">t<sub>s</sub>(2%)=0.4  s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．ωn=20；B．ζ=0.5；D．ts(2%)=0.4  s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>Φ=400/(s²+20s+400)</code>：<code>ωn=20</code>（A 对）；<code>ζ=20/(2×20)=0.5</code>（B 对）；<code>ζωn=10</code>；<code>ts(5%)=3/(ζωn)=0.3 s</code>，C 说 0.6 错；<code>ts(2%)=4/(ζωn)=0.4 s</code>（D 对）。答案 ABD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωn=20</code>，<code>ζ=0.5</code>，<code>σ%=16.3%</code>，<code>ts(5%)=0.3 s</code>，<code>ts(2%)=0.4 s</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a3-3" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a3-2.html"><span class="dir">← 上一个知识点</span><span class="title">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="pager-link next" href="a3-4.html"><span class="dir">下一个知识点 →</span><span class="title">a3-4 稳定性与劳斯判据（拔高）</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

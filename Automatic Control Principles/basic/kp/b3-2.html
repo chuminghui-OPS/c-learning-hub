@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b3-2 二阶系统标准形式与阻尼状态 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link active" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b3-2 二阶系统标准形式与阻尼状态">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第3章 · 线性系统的时域分析法 / 知识点 09</div>
+<h1>b3-2 · 二阶系统标准形式与阻尼状态</h1>
+<div class="meta-row"><span class="tag">第3章 · 线性系统的时域分析法</span><span class="tag">6 题</span><span class="tag">单选 4 · 判断 2</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">二阶系统标准传递函数长什么样？ζ 和 ωn 各代表什么？ζ 取不同值时阶跃响应分别是什么形态？主导极点又是什么？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">二阶系统是时域分析的主角。先认清标准形式里的两个参数 <code>ζ</code>、<code>ω_n</code>，再按阻尼比分类记住响应形态。</p>
+<h3>1. 标准形式</h3>
+<div class="formula-card"><div class="fc-title">二阶系统标准闭环传递函数</div><ul>
+<li><code>Φ(s) = ω_n² / (s² + 2ζω_n s + ω_n²)</code>，分母多项式为 <code>s²+2ζω_n s+ω_n²</code>。</li>
+<li><code>ω_n</code>：<b>无阻尼自然振荡角频率（自然频率）</b>，量纲 rad/s，决定振荡的“快慢”。</li>
+<li><code>ζ</code>：<b>阻尼比</b>，无量纲，决定振荡的“强弱”。</li>
+<li>对照标准式读参数：若分母 <code>s²+as+b</code>，则 <code>ω_n=√b</code>，<code>ζ=a/(2√b)</code>。例如 <code>Φ=25/(s²+8s+25)</code>：<code>ω_n=5</code>，<code>ζ=8/(2×5)=0.8</code>。</li>
+<li>闭环极点：<code>s₁,₂ = −ζω_n ± jω_n√(1−ζ²)</code>（<code>0&lt;ζ&lt;1</code> 时为一对共轭复根，实部 <code>−ζω_n</code>，虚部 <code>±ω_d</code>，<code>ω_d=ω_n√(1−ζ²)</code> 为阻尼振荡频率）。</li>
+</ul></div>
+<h3>2. 按阻尼比 ζ 分类（单位阶跃响应）</h3>
+<div class="formula-card"><div class="fc-title">五种阻尼状态（必记）</div><ul>
+<li><code>ζ=0</code>：<b>零阻尼（无阻尼）</b>，一对纯虚根，响应为<b>等幅振荡</b>（不衰减）。</li>
+<li><code>0&lt;ζ&lt;1</code>：<b>欠阻尼</b>，共轭复根，响应为<b>衰减振荡</b>，有超调，是最常用的工作状态。</li>
+<li><code>ζ=1</code>：<b>临界阻尼</b>，二重负实根，响应<b>单调上升、无超调</b>，是不出现振荡的最快响应。</li>
+<li><code>ζ&gt;1</code>：<b>过阻尼</b>，两个不等负实根，响应单调上升但比临界阻尼更慢，无超调。</li>
+<li><code>ζ&lt;0</code>：负阻尼，响应发散振荡，系统不稳定。</li>
+</ul></div>
+<h3>3. ζ 与响应形态的关系</h3>
+<ul>
+<li>欠阻尼时，<b>ζ 越大，超调量越小</b>；<code>ζ</code> 越小，振荡越剧烈、超调越大。</li>
+<li>但不是说 ζ 越大响应越快：在欠阻尼范围内，ζ 增大通常使上升变慢、峰值时间推后。无超调并不等于“越快”，临界阻尼常作为兼顾快速与平稳的折中。</li>
+<li><b>主导极点</b>：距虚轴最近的极点（实部绝对值最小），它对动态响应的影响最大，其余远离虚轴的极点影响可以忽略。高阶系统若存在一对这样的共轭复极点且附近无零点，可近似为二阶系统分析。</li>
+<li><b>闭环极点位置与响应</b>：极点都在左半平面时系统稳定；极点离虚轴越远（实部越负），对应的响应分量衰减越快；靠近虚轴的极点决定缓慢的过渡过程。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li><code>ζ=1</code> 是临界阻尼，<code>ζ=0</code> 是无阻尼（等幅振荡），不要混淆。</li>
+<li>欠阻尼二阶系统阶跃响应“有衰减振荡”而非“等幅振荡”或“发散振荡”。</li>
+<li><code>ω_n</code> 不是时间常数，也不是增益。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（6 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-05" title="二阶系统标准传递函数中，ωn表示（ ）。">01</a> <a href="#q-S1-21" title="二阶系统标准传递函数中，ζ表示（ ）。">02</a> <a href="#q-S1-27" title="二阶欠阻尼系统（0&amp;lt;ζ&amp;lt;1）阶跃响应的特点是（ ）。">03</a> <a href="#q-S2-47" title="二阶欠阻尼系统（0&amp;lt;ζ&amp;lt;1）的阶跃响应具有超调现象。（ ）">04</a> <a href="#q-S3-22" title="系统阻尼比ζ=0时，阶跃响应为（ ）。">05</a> <a href="#q-S3-44" title="二阶系统阻尼比越小，超调量越大。（ ）">06</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（6）</option><option value="单选题">单选题（4）</option><option value="判断题">判断题（2）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">6 题</span></div>
+<article class="q-card" id="q-S1-05" data-qid="S1-05" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第1套）· 第5题" data-href="basic/kp/b3-2.html#q-S1-05">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第5题</span></div>
+<div class="q-stem">二阶系统标准传递函数中，ω<sub>n</sub>表示（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">时间常数</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">阻尼比</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">自然频率</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">增益</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．自然频率</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>二阶系统标准闭环传递函数 <code>Φ(s)=ωn²/(s²+2ζωn s+ωn²)</code> 中，<code>ωn</code> 是<b>无阻尼自然振荡角频率（自然频率）</b>，C 正确。A 时间常数是一阶系统的 T（与 ωn 互为倒数但不是同一个概念）；B 阻尼比是 ζ；D 增益是 K，都不指 ωn。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Φ(s)=ωn²/(s²+2ζωn s+ωn²)</code>；对照 <code>s²+as+b</code> 得 <code>ωn=√b</code>，<code>ζ=a/(2√b)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-21" data-qid="S1-21" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第1套）· 第21题" data-href="basic/kp/b3-2.html#q-S1-21">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第21题</span></div>
+<div class="q-stem">二阶系统标准传递函数中，ζ表示（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">增益</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">时间常数</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">自然频率</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">阻尼比</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．阻尼比</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>二阶系统标准式 <code>Φ(s)=ωn²/(s²+2ζωn s+ωn²)</code> 中 <code>ζ</code> 称为<b>阻尼比</b>，决定超调量与振荡强弱，D 正确。A 增益是 K；B 时间常数是 T（一阶系统参数）；C 自然频率是 ωn。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ζ&lt;1</code> 欠阻尼（有超调）；<code>ζ=1</code> 临界阻尼；<code>ζ&gt;1</code> 过阻尼。σ% 只与 ζ 有关。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-27" data-qid="S1-27" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第1套）· 第27题" data-href="basic/kp/b3-2.html#q-S1-27">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第27题</span></div>
+<div class="q-stem">二阶欠阻尼系统（0&lt;ζ&lt;1）阶跃响应的特点是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">发散振荡</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">等幅振荡</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">有衰减振荡</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">无超调，单调上升</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．有衰减振荡</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>0&lt;ζ&lt;1 为欠阻尼，闭环极点为左半平面共轭复根，单位阶跃响应是<b>衰减振荡</b>（有超调，振荡逐渐衰减到稳态值），C 正确。A 发散振荡对应 ζ&lt;0（不稳定）；B 等幅振荡对应 ζ=0（无阻尼）；D 单调无超调对应 ζ≥1（临界阻尼/过阻尼）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>欠阻尼单位阶跃：<code>c(t)=1−[e^(−ζωn t)/√(1−ζ²)]·sin(ωd t+β)</code>，<code>ωd=ωn√(1−ζ²)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-47" data-qid="S2-47" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第47题" data-href="basic/kp/b3-2.html#q-S2-47">
+<div class="q-head"><span class="q-no">04</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第47题</span></div>
+<div class="q-stem">二阶欠阻尼系统（0&lt;ζ&lt;1）的阶跃响应具有超调现象。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。0&lt;ζ&lt;1 为欠阻尼，闭环极点为左半平面共轭复根，单位阶跃响应为衰减振荡，最大值超过稳态值，<b>存在超调</b>；ζ≥1 时才无超调。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>σ%=e^(−ζπ/√(1−ζ²))×100%&gt;0</code>（0&lt;ζ&lt;1）。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-22" data-qid="S3-22" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第22题" data-href="basic/kp/b3-2.html#q-S3-22">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第22题</span></div>
+<div class="q-stem">系统阻尼比ζ=0时，阶跃响应为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">发散振荡</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">等幅振荡</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">衰减振荡</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">单调上升</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．等幅振荡</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>ζ=0 为<b>无阻尼</b>，闭环极点为一对纯虚根 <code>±jωn</code>，单位阶跃响应为频率 ωn 的<b>等幅振荡</b>（不衰减），B 正确。A 发散振荡对应 ζ&lt;0；C 衰减振荡对应 0&lt;ζ&lt;1（欠阻尼）；D 单调上升对应 ζ≥1（临界/过阻尼）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0：<code>c(t)=1−cos(ωn t)</code>，等幅振荡，超调量 100%。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-44" data-qid="S3-44" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第3套）· 第44题" data-href="basic/kp/b3-2.html#q-S3-44">
+<div class="q-head"><span class="q-no">06</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第44题</span></div>
+<div class="q-stem">二阶系统阻尼比越小，超调量越大。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。欠阻尼二阶系统 <code>σ%=e^(−ζπ/√(1−ζ²))×100%</code> 只与 ζ 有关：ζ 越小，指数绝对值越大，<code>σ%</code> 越大、振荡越剧烈；ζ 越大超调越小。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0.2→52.7%；ζ=0.4→25.4%；ζ=0.5→16.3%；ζ=0.6→9.5%；ζ=0.707→4.3%。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b3-2" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b3-1.html"><span class="dir">← 上一个知识点</span><span class="title">b3-1 一阶系统的时域响应</span></a>
+<a class="pager-link next" href="b3-3.html"><span class="dir">下一个知识点 →</span><span class="title">b3-3 二阶系统动态性能指标</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b1-2 控制系统的组成与方框图 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link active" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b1-2 控制系统的组成与方框图">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第1章 · 自动控制的一般概念 / 知识点 02</div>
+<h1>b1-2 · 控制系统的组成与方框图</h1>
+<div class="meta-row"><span class="tag">第1章 · 自动控制的一般概念</span><span class="tag">6 题</span><span class="tag">单选 3 · 多选 3</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">系统由哪些元件组成？方框图中信号怎么流、引出点和比较点各做什么？测量元件、比较元件的作用是什么？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">控制系统的组成元件和作用是纯记忆题，但方框图的画法与信号流向是后面第 2 章化简的基础，一起掌握。</p>
+<h3>1. 自动控制系统的组成元件及作用</h3>
+<ul>
+<li><b>给定元件</b>：产生与希望输出相对应的给定信号。</li>
+<li><b>测量元件（反馈元件/检测元件）</b>：<b>检测被控量，并把它转换成与给定信号同量纲的反馈信号</b>。如温度传感器、测速发电机、编码器。</li>
+<li><b>比较元件</b>：<b>比较给定信号与反馈信号</b>，求出偏差信号 <code>e = r − b</code>。</li>
+<li><b>放大元件（控制器/运算放大）</b>：将偏差信号放大，提供足够的能量与合适的控制规律（比例、积分、微分等），产生控制信号。</li>
+<li><b>执行元件</b>：直接驱动被控对象，使被控量发生变化，如电动机、调节阀、液压缸。</li>
+<li><b>校正元件</b>：串联或反馈接入系统中改善系统的动态、稳态性能。</li>
+<li><b>被控对象</b>：工作的主体；<b>扰动作用</b>是外加的干扰信号。</li>
+</ul>
+<h3>2. 方框图的读法与信号流向</h3>
+<div class="formula-card"><div class="fc-title">方框图的四种基本元素</div><ul>
+<li><b>信号线</b>：带箭头的有向线段，箭头表示信号传递方向；方框图中信号总体<b>从左到右</b>流动（输入端在左、输出端在右），不是任意方向。</li>
+<li><b>方框（环节）</b>：框内写环节的传递函数，表示输入到输出的运算关系。</li>
+<li><b>综合点（比较点、求和点）</b>：对两个或以上信号进行加减运算，用“○”或圆圈内写明“+、−”表示。</li>
+<li><b>引出点（分支点）</b>：把<b>同一信号</b>引出送到多个环节（或引到观测点），<b>不改变信号</b>，也不是信号相加减的地方。</li>
+</ul></div>
+<h3>3. 典型闭环结构的几个传递函数（提前记住，b2-4 会用）</h3>
+<ul>
+<li>前向通道传递函数 <code>G(s)</code>，反馈通道传递函数 <code>H(s)</code>。</li>
+<li><b>开环传递函数</b>：<code>G(s)H(s)</code>（前向通道与反馈通道传递函数之积，默认负反馈比较点取“−”）。</li>
+<li><b>闭环传递函数</b>（输入到输出）：<code>Φ(s) = G(s) / (1 + G(s)H(s))</code>；单位负反馈 <code>H(s)=1</code> 时 <code>Φ(s) = G(s)/(1+G(s))</code>。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>方框图三个基本连接：串联相乘、并联相加、反馈用 <code>G/(1±GH)</code>；<b>“微分运算合并”不是方框图化简规则</b>。</li>
+<li>“并联环节总传递函数等于各环节传递函数之积”是错的，应为<b>代数和</b>。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（6 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-03" title="在控制系统框图中，信号流向（ ）。">01</a> <a href="#q-S1-26" title="自动控制系统中，测量元件的作用是（ ）。">02</a> <a href="#q-S1-40" title="自动控制系统的组成要素包括（ ）。">03</a> <a href="#q-S2-36" title="自动控制系统的组成要素包括（ ）。">04</a> <a href="#q-S3-18" title="控制系统中，比较元件的功能是（ ）。">05</a> <a href="#q-S3-38" title="自动控制系统的组成要素包括（ ）。">06</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（6）</option><option value="单选题">单选题（3）</option><option value="多选题">多选题（3）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">6 题</span></div>
+<article class="q-card" id="q-S1-03" data-qid="S1-03" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第1套）· 第3题" data-href="basic/kp/b1-2.html#q-S1-03">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第3题</span></div>
+<div class="q-stem">在控制系统框图中，信号流向（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">任意方向</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">由上到下</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">从左到右</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">从右到左</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．从左到右</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>方框图是系统信号的传递图，信号线带箭头，整体<b>从左（输入）到右（输出）</b>流动，C 正确。A 任意方向忽略箭头；B 由上到下、D 从右到左都不符合方框图惯例。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>方框图基本元素：信号线（箭头）、方框（传递函数）、比较点（加减）、引出点（引出同一信号）。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-26" data-qid="S1-26" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第1套）· 第26题" data-href="basic/kp/b1-2.html#q-S1-26">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第26题</span></div>
+<div class="q-stem">自动控制系统中，测量元件的作用是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">检测被控量并转换为反馈信号</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">执行控制指令</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">放大偏差信号</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">产生控制信号</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．检测被控量并转换为反馈信号</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>测量元件（反馈元件）的作用是<b>检测被控量，并把它变换成与给定信号同量纲的反馈信号</b>，A 正确。B 执行控制指令是执行元件（电机、调节阀）；C 放大偏差信号是放大元件；D 产生控制信号的是控制器（放大元件/运算环节）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>组成：给定 → 比较（求偏差）→ 放大/控制 → 执行 → 对象 → 输出；测量元件从输出取反馈。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-40" data-qid="S1-40" data-type="多选题" data-answer="ABCD" data-col="basic" data-src="模拟试卷（第1套）· 第40题" data-href="basic/kp/b1-2.html#q-S1-40">
+<div class="q-head"><span class="q-no">03</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第40题</span></div>
+<div class="q-stem">自动控制系统的组成要素包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">测量元件</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">比较元件</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">控制器</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">执行元件</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．测量元件；B．比较元件；C．控制器；D．执行元件</span></div>
+<div class="q-note">原卷答案 AB。自动控制系统的组成要素除测量元件、比较元件外，还包括控制器（放大/运算元件）、执行元件及被控对象，各项均为系统不可缺少的组成环节，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>自动控制系统一般由<b>给定元件、测量元件、比较元件（求偏差）、放大元件/控制器、执行元件、校正元件和被控对象</b>组成。题中 A 测量元件（检测被控量并转为反馈）、B 比较元件（求偏差）、C 控制器（按偏差给出控制作用）、D 执行元件（驱动对象）都是系统的组成要素，全部正确。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>测量 → 比较 → 控制（放大）→ 执行 → 对象；输出再经测量反馈回比较点。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-36" data-qid="S2-36" data-type="多选题" data-answer="ABCD" data-col="basic" data-src="模拟试卷（第2套）· 第36题" data-href="basic/kp/b1-2.html#q-S2-36">
+<div class="q-head"><span class="q-no">04</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第36题</span></div>
+<div class="q-stem">自动控制系统的组成要素包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">测量元件</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">比较元件</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">控制器</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">执行元件</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．测量元件；B．比较元件；C．控制器；D．执行元件</span></div>
+<div class="q-note">原卷答案 AB。与第1套第40题、第3套第38题为同一道题：测量元件、比较元件、控制器、执行元件都是自动控制系统的组成环节，故本站一并订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>自动控制系统由给定元件、<b>测量元件</b>（A）、<b>比较元件</b>（B）、放大元件/<b>控制器</b>（C）、<b>执行元件</b>（D）、校正元件和被控对象等组成。其中测量元件检测被控量变为反馈信号，比较元件求偏差，控制器按偏差产生控制信号，执行元件驱动对象，四项都正确。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>给定 → 比较 → 控制 → 执行 → 对象；测量反馈 → 比较。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-18" data-qid="S3-18" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第3套）· 第18题" data-href="basic/kp/b1-2.html#q-S3-18">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第18题</span></div>
+<div class="q-stem">控制系统中，比较元件的功能是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">比较给定与反馈信号</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">产生给定信号</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">驱动被控对象</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">放大信号</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．比较给定与反馈信号</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>比较元件（比较点）的功能是<b>比较给定信号与反馈信号，求出偏差信号</b> <code>e=r−b</code>，A 正确。B 产生给定信号是给定元件；C 驱动被控对象是执行元件；D 放大信号是放大元件。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>e(t)=r(t)−b(t)</code>（负反馈比较点取“−”）。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-38" data-qid="S3-38" data-type="多选题" data-answer="ABCD" data-col="basic" data-src="模拟试卷（第3套）· 第38题" data-href="basic/kp/b1-2.html#q-S3-38">
+<div class="q-head"><span class="q-no">06</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第38题</span></div>
+<div class="q-stem">自动控制系统的组成要素包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">测量元件</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">比较元件</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">控制器</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">执行元件</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．测量元件；B．比较元件；C．控制器；D．执行元件</span></div>
+<div class="q-note">原卷答案 AB。与第1套第40题、第2套第36题为同一道题：测量元件、比较元件、控制器（放大元件）、执行元件都是自动控制系统的组成要素，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>自动控制系统由给定元件、测量元件（检测被控量转成反馈信号）、比较元件（求偏差）、控制器/放大元件（产生控制作用）、执行元件（驱动对象）、校正元件和被控对象组成。A、B、C、D 均为系统组成要素。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>测量 → 比较 → 控制 → 执行 → 对象；反馈由测量元件送到比较元件。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b1-2" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b1-1.html"><span class="dir">← 上一个知识点</span><span class="title">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="pager-link next" href="b1-3.html"><span class="dir">下一个知识点 →</span><span class="title">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a6-2 相位滞后校正与校正装置参数 · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link active" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a6-2 相位滞后校正与校正装置参数">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第6章 · 线性系统的校正 / 知识点 18</div>
+<h1>a6-2 · 相位滞后校正与校正装置参数</h1>
+<div class="meta-row"><span class="tag">第6章 · 线性系统的校正</span><span class="tag">7 题</span><span class="tag">单选 4 · 多选 3</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">滞后网络的传递函数、转折频率、高频衰减与最大滞后角怎样计算？为什么它能提高稳态精度又不明显损失相角裕度？滞后校正的设计步骤与适用场合是什么？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">拔高题对滞后校正的要求：会认参数、会求转折频率与相角、能说清“为什么能提高稳态精度/为什么截止频率减小”，并了解与超前校正的选用区别。</p>
+<h3>1. 相位滞后网络</h3>
+<div class="formula-card"><div class="fc-title">Gc(s) = (1+Ts)/(1+βTs)，β&gt;1（常采用带增益形式 βGc(s)）</div><ul>
+<li><b>零点</b> <code>−1/T</code>，<b>极点</b> <code>−1/(βT)</code>；<code>β&gt;1</code> ⇒ 极点在零点<b>左侧</b>，极点转折频率更低。</li>
+<li><b>转折频率</b>：<code>ω₁=1/(βT)</code>（极点，第一个转折），<code>ω₂=1/T</code>（零点，第二个转折）；<code>ω₂/ω₁=β</code>。</li>
+<li><b>增益</b>：低频增益 1；高频增益 <code>1/β</code>（高频被衰减 β 倍，<code>−20lgβ</code> dB）；若取 <code>βGc(s)=β(1+Ts)/(1+βTs)</code>：低频增益 β（<code>20lgβ</code> dB），高频增益 1。</li>
+<li><b>相角</b>：<code>φ(ω)=arctan(ωT)−arctan(ωβT)&lt;0</code>（滞后）；<b>最大滞后角</b> <code>φ_m=arcsin［(β−1)/(β+1)］</code>，出现在 <code>ω_m=1/(T√β)</code>。</li>
+<li>数值：β=10→φm=54.9°，ωm 处衰减 10 dB；β=5→φm=41.8°；β=4→36.9°；β=2→19.5°。</li>
+</ul></div>
+<h3>2. 滞后校正的作用机理</h3>
+<ul>
+<li><b>提高稳态精度</b>：采用带增益 β 的滞后网络时，低频段增益提高 β 倍，静态误差系数（Kp、Kv、Ka）扩大 <b>β 倍</b>，稳态误差变为原来的 1/β（或减小到 1/β）。</li>
+<li><b>提高/保持相角裕度</b>：网络对中高频的衰减使开环幅频曲线下移，新截止频率 <code>ω_c</code> 降低；原系统在较低频率处相角滞后较小（离 −180° 更远），因此相角裕度得以保持或增大。<b>注意它是靠降低 ω_c 间接获得相角裕度，而不是像超前网络那样“直接提供”正相移。</b></li>
+<li><b>代价</b>：截止频率降低 → <b>带宽变窄、响应变慢、调节时间变长</b>。</li>
+<li><b>设计原则</b>：把零点转折频率 <code>ω₂=1/T</code> 放在新截止频率 <code>ω_c</code> 的左边足够远处（常取 <code>ω₂=(0.1～0.25)ω_c</code>），使 <code>ω_c</code> 处的滞后相角尽量小（如 <code>ω_c=10ω₂</code> 时滞后约 −5.7°）；若把转折频率放在 ω_c 附近会产生很大滞后，反而降低相角裕度。</li>
+</ul>
+<h3>3. 滞后校正的频域设计步骤</h3>
+<ol class="step-list">
+<li>由稳态误差要求定 K（或由 K 与 β 共同满足）。</li>
+<li>作原系统 Bode 图，求原 <code>ω_c0</code>、<code>γ₀</code>。</li>
+<li>按要求的 <code>γ_req</code> 选定新的截止频率 <code>ω_c</code>：在原相频曲线上找满足 <code>φ₀(ω_c)=−180°+γ_req+(5°～12°)</code> 的频率作为 <code>ω_c</code>（新 ω_c&lt;原 ω_c0）。</li>
+<li>求衰减量：<code>20lgβ = −20lg|G₀(jω_c)|</code>（即 <code>β=1/|G₀(jω_c)|</code> 用未加滞后网络的 K 系统在 ω_c 处的幅值倒数），把曲线在该处压低到 0 dB。</li>
+<li>取 <code>ω₂=1/T=(0.1～0.25)ω_c</code>，则 <code>T=(4～10)/ω_c</code>；<code>ω₁=ω₂/β</code>，<code>βT=1/ω₁</code>。</li>
+<li>写出 <code>G_c(s)=(1+Ts)/(1+βTs)</code>（并按需决定是否把 β 归入开环增益），校验 γ、h 与稳态误差。</li>
+</ol>
+<div class="formula-card"><div class="fc-title">计算小例</div><ul>
+<li><code>G_c=(1+10s)/(1+100s)</code>：T=10，βT=100 → β=10；ω₂=1/T=0.1 rad/s，ω₁=1/(βT)=0.01 rad/s；高频衰减 20dB；<code>ω_m=1/(10√10)=0.0316 rad/s</code>，最大滞后 54.9°；<code>ω=0.1</code> 处：<code>φ=atan1−atan10=45°−84.3°=−39.3°</code>，<code>|Gc|=√2/√101=0.141</code>（−17 dB）。</li>
+<li>设计例：要求新 <code>ω_c=2 rad/s</code>，原系统在 2 rad/s 的幅值为 20 dB，则 <code>20lgβ=20 dB→β=10</code>；取 <code>ω₂=0.1ω_c=0.2→T=5 s</code>，<code>βT=50 s</code>；<code>G_c=(1+5s)/(1+50s)</code>，<code>ω₁=0.02 rad/s</code>、<code>ω₂=0.2 rad/s</code>。</li>
+<li>若取带增益形式：<code>βG_c=10(1+5s)/(1+50s)</code>，低频增益 20 dB，K_v 扩大 10 倍。</li>
+</ul></div>
+<h3>4. 滞后校正的适用与不足</h3>
+<ul>
+<li><b>适用</b>：① 动态性能（稳定裕度、超调）已可，稳态精度不足；② 要求高频抗噪声（希望带宽窄）；③ 原系统在 ω_c 附近相角已经滞后很大、超前校正补不过来，但低频段相角储备较好。</li>
+<li><b>不足</b>：降低带宽和响应速度；时间常数大，物理实现需较大电容/电阻；在截止频率附近产生附加滞后；不能“显著提高带宽”，也不能“直接增大相位裕量”。</li>
+<li><b>与超前对比</b>：超前——提 γ、提 ω_c、提带宽、高频噪声大、不改善稳态；滞后——提稳态精度、降 ω_c、降带宽、响应慢、利用低频相角储备；滞后-超前——两者兼得，适用于同时要求稳态精度与动态性能的场合。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>滞后网络：<b>极点</b>对应频率 <code>ω₁=1/(βT)</code>（更低），<b>零点</b>对应 <code>ω₂=1/T</code>；转折频率之比 <code>ω₂/ω₁=β</code>。</li>
+<li>“滞后校正直接增大相位裕量”错误；“滞后校正能提高系统带宽/加快响应”错误。</li>
+<li>设计时零点转折频率应<b>远离</b>（小于）截止频率（如 0.1ω_c），不是放在 ω_c 处。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（7 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-31" title="滞后校正装置的主要作用是（）">01</a> <a href="#q-L2-14" title="相位滞后校正的特点有（）">02</a> <a href="#q-M1-28" title="串联滞后校正 Gc(s)=1+Ts1+β Ts,β&amp;gt;1，若β=8，低频增益">03</a> <a href="#q-M1-38" title="串联滞后校正 β=12，静态误差系数扩大倍数为（）">04</a> <a href="#q-M2-15" title="串联滞后校正 Gc(s)=1+Ts1+β Ts,β&amp;gt;1，特点正确（）">05</a> <a href="#q-H1-30" title="滞后校正 Gc(s)=1+Ts1+β Ts，β=10、T=10，在 ω=0.1 ">06</a> <a href="#q-H2-10" title="滞后校正 Gc(s)=1+Ts1+β Ts，β=10、T=10，正确的有（）">07</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（7）</option><option value="单选题">单选题（4）</option><option value="多选题">多选题（3）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">7 题</span></div>
+<article class="q-card" id="q-L1-31" data-qid="L1-31" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第31题" data-href="advanced/kp/a6-2.html#q-L1-31">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第31题</span></div>
+<div class="q-stem">滞后校正装置的主要作用是（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">提高系统截止频率，加快响应</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">降低中高频增益，减小稳态误差，同时保持相角裕度</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">提供大量正相位提升相角裕度</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">消除系统所有振荡</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．降低中高频增益，减小稳态误差，同时保持相角裕度</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>滞后校正利用其高频衰减（带增益形式下低频提升 β 倍），<b>降低中高频增益使截止频率左移</b>，利用原系统低频处更大的相角来保持相角裕度；同时低频增益提高 β 倍，<b>减小稳态误差</b>，B 正确。它降低截止频率、响应变慢（A 错）；提供负相移而非正相移（C 错）；不能“消除所有振荡”（D 错）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>βGc=β(1+Ts)/(1+βTs)</code>：低频 β 倍、高频 1 倍；<code>ω₁=1/(βT)</code>，<code>ω₂=1/T</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-14" data-qid="L2-14" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="低难度 · 多项选择 第14题" data-href="advanced/kp/a6-2.html#q-L2-14">
+<div class="q-head"><span class="q-no">02</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第14题</span></div>
+<div class="q-stem">相位滞后校正的特点有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">低频段增益提高，减小稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">会降低系统带宽，响应变慢</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">产生负相移，设计时要避免在截止频率处相角损失过大</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">可以显著提高系统带宽</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．低频段增益提高，减小稳态误差；B．会降低系统带宽，响应变慢；C．产生负相移，设计时要避免在截止频率处相角损失过大</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>相位滞后校正的特点：采用带增益 β 形式时低频增益提高 β 倍，静态误差系数扩大 β 倍、减小稳态误差（A 对）；使截止频率降低、带宽变窄、响应变慢（B 对）；本身产生负相移，设计时转折频率要远离截止频率、避免在 ωc 处相角损失过大（C 对）。D 错误：它不能显著提高带宽。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>βGc(s)=β(1+Ts)/(1+βTs)</code>；<code>ω₁=1/(βT)</code>，<code>ω₂=1/T</code>，<code>ω₂=(0.1～0.25)ωc</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-28" data-qid="M1-28" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第28题" data-href="advanced/kp/a6-2.html#q-M1-28">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第28题</span></div>
+<div class="q-stem">串联滞后校正 G<sub>c</sub>(s)=<span class="frac"><span class="fn">1+Ts</span><span class="fd">1+β Ts</span></span>,β&gt;1，若β=8，低频增益放大倍数为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">8</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1/8</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">√(8)</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1/√(8)</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．8</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>滞后网络 <code>Gc=(1+Ts)/(1+βTs)</code> 本身低频增益 1、高频 1/β；取带增益形式 <code>βGc(s)=β(1+Ts)/(1+βTs)</code> 时，低频增益为 β、高频增益 1，即<b>低频增益相对高频放大了 β 倍</b>。β=8 时低频增益放大 8 倍，A 正确。B 1/8 是高频衰减倍数（对不带增益的网络）；C、D 的 √β 没有依据。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>βGc(s)=β(1+Ts)/(1+βTs)</code>：低频 <code>20lgβ</code> dB，高频 0 dB；静态误差系数扩大 β 倍，误差为原来的 1/β。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-38" data-qid="M1-38" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第38题" data-href="advanced/kp/a6-2.html#q-M1-38">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第38题</span></div>
+<div class="q-stem">串联滞后校正 β=12，静态误差系数扩大倍数为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">12倍</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1/12倍</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">√(12)倍</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">不变</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．12倍</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>采用带增益 β 的滞后网络 <code>βGc=β(1+Ts)/(1+βTs)</code> 时，低频段增益提高 β 倍，因此静态误差系数（Kp、Kv、Ka）扩大 <b>β 倍</b>，稳态误差变为原来的 1/β。β=12 → 扩大 12 倍，A 正确。B 1/12 倍是误差的缩小倍数而非误差系数的倍数；C √β、D 不变均错。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Kp、Kv、Ka</code> 扩大 β 倍（+20lgβ dB），<code>ess</code> 变为 <code>1/β</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-15" data-qid="M2-15" data-type="多选题" data-answer="AB" data-col="advanced" data-src="中等难度 · 多项选择 第15题" data-href="advanced/kp/a6-2.html#q-M2-15">
+<div class="q-head"><span class="q-no">05</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第15题</span></div>
+<div class="q-stem">串联滞后校正 G<sub>c</sub>(s)=<span class="frac"><span class="fn">1+Ts</span><span class="fd">1+β Ts</span></span>,β&gt;1，特点正确（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">低频增益放大β倍</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">转折频率 ω<sub>1</sub>=<span class="frac"><span class="fn">1</span><span class="fd">βT</span></span>，ω<sub>2</sub>=<span class="frac"><span class="fn">1</span><span class="fd">T</span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">高频引入负相移</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">提高截止频率</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．低频增益放大β倍；B．转折频率 ω1=1βT，ω2=1T</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>带增益 β 的滞后网络 <code>βGc=(1+Ts)/(1+βTs)</code> 取 <code>βGc=β(1+Ts)/(1+βTs)</code>：低频增益放大 β 倍（A 对）；转折频率 <code>ω₁=1/(βT)</code>（极点）、<code>ω₂=1/T</code>（零点）（B 对）。C 表述不准确：滞后网络在转折频率附近的中频段相角最负，高频段相角又趋于 0°，不能用“高频引入负相移”作为其特点；D 错误：滞后校正使截止频率降低而不是提高。答案 AB。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ω₁=1/(βT)&lt;ω₂=1/T</code>，<code>ω₂/ω₁=β</code>；高频衰减 <code>20lgβ</code> dB（不带增益形式）。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-30" data-qid="H1-30" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第30题" data-href="advanced/kp/a6-2.html#q-H1-30">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第30题</span></div>
+<div class="q-stem">滞后校正 G<sub>c</sub>(s)=<span class="frac"><span class="fn">1+Ts</span><span class="fd">1+β Ts</span></span>，β=10、T=10，在 ω=0.1  rad/s 处的相角为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">-39.3°</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">-45°</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">-5.7°</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">-84.3°</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．-39.3°</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>滞后网络 <code>Gc=(1+Ts)/(1+βTs)</code>，<code>φ(ω)=arctan(ωT)−arctan(βωT)</code>。β=10、T=10、ω=0.1：<code>ωT=1</code>，<code>βωT=10</code> → <code>φ=arctan1−arctan10=45°−84.29°=−39.29°</code>，A 正确。B −45° 是只算了分子；C −5.7° 是 arctan(0.1) 的误用；D −84.3° 只是第二个 arctan。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φ(0.1)=45°−84.3°=−39.3°</code>；两个转折频率 <code>1/(βT)=0.01</code>、<code>1/T=0.1</code>，最大滞后在几何中点 <code>0.0316</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-10" data-qid="H2-10" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="高难度 · 多项选择 第10题" data-href="advanced/kp/a6-2.html#q-H2-10">
+<div class="q-head"><span class="q-no">07</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第10题</span></div>
+<div class="q-stem">滞后校正 G<sub>c</sub>(s)=<span class="frac"><span class="fn">1+Ts</span><span class="fd">1+β Ts</span></span>，β=10、T=10，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">转折频率为 0.01 与 0.1  rad/s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">高频增益衰减为原来的 1/10</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">ω=0.1  rad/s 处相角约 -39.3°</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">低频增益提高10倍</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．转折频率为 0.01 与 0.1  rad/s；B．高频增益衰减为原来的 1/10；C．ω=0.1  rad/s 处相角约 -39.3°</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>滞后网络 <code>Gc=(1+Ts)/(1+βTs)</code>，β=10、T=10：<code>ω₁=1/(βT)=0.01</code>，<code>ω₂=1/T=0.1 rad/s</code>（A 对）；高频 <code>|Gc|→1/β=0.1</code>，衰减为原来的 1/10（B 对）；<code>φ(0.1)=arctan(1)−arctan(10)=45°−84.3°=−39.3°</code>（C 对）；这个网络本身低频增益为 1，D 说的“低频增益提高 10 倍”只有在串联增益 β 后才成立，故 D 错。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ω₁=0.01</code>，<code>ω₂=0.1</code>；高频衰减 <code>20lg10=20 dB</code>；最大滞后出现在 <code>ω=1/(T√β)=0.0316</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a6-2" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a6-1.html"><span class="dir">← 上一个知识点</span><span class="title">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="pager-link next" href="../index.html"><span class="dir">本专栏学完了 →</span><span class="title">返回专栏首页，去做套题检验</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>
