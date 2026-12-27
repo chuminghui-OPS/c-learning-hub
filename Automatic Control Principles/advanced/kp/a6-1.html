@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a6-1 校正的基本概念与相位超前校正 · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link active" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a6-1 校正的基本概念与相位超前校正">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第6章 · 线性系统的校正 / 知识点 17</div>
+<h1>a6-1 · 校正的基本概念与相位超前校正</h1>
+<div class="meta-row"><span class="tag">第6章 · 线性系统的校正</span><span class="tag">13 题</span><span class="tag">单选 8 · 多选 5</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">串联校正、反馈校正、前馈校正分别怎样连接？超前网络的传递函数、最大超前角、最大超前频率和参数 a、T 怎样计算？超前校正的设计步骤与优缺点是什么？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">拔高题在这里要求会算超前网络的 <code>φ_m、a、ω_m、T</code>，以及给定要求（相角裕度、稳态误差、ω_c）时能说出或算出一个超前校正装置。</p>
+<h3>1. 校正方式与分类（速记）</h3>
+<div class="formula-card"><div class="fc-title">位置决定名称</div><ul>
+<li><b>串联校正</b>：校正装置串联在前向通道（比较点之后）——最常用；分<b>超前、滞后、滞后-超前</b>三种网络；PID 的 PI/PD 也分别相当于滞后/超前校正。</li>
+<li><b>反馈校正（并联校正）</b>：校正装置与部分前向环节构成局部反馈；可抑制被包围环节的参数波动和非线性，改善性能。</li>
+<li><b>前馈校正（复合校正）</b>：给定或扰动经前馈通道引入；按扰动前馈不改变闭环特征方程，不影响稳定性。</li>
+<li>校正目的：改变系统结构与参数（加入校正装置），使系统的稳、准、快指标满足要求。</li>
+</ul></div>
+<h3>2. 相位超前网络</h3>
+<div class="formula-card"><div class="fc-title">Gc(s) = (1+aTs)/(1+Ts)，a&gt;1；或带增益形式 aGc(s)</div><ul>
+<li>零点 <code>−1/(aT)</code> 在极点 <code>−1/T</code> 的<b>左侧</b>（a&gt;1）。低频增益 1（0 dB），高频增益 a（<code>20lg a</code> dB）→ 高频噪声被放大 a 倍。</li>
+<li>两个转折频率：<code>ω₁=1/(aT)</code>、<code>ω₂=1/T</code>；中心频率 <code>ω_m=1/(T√a)</code>；在 <code>ω_m</code> 处提供<b>最大超前角</b> <code>φ_m</code>，同时提供 <code>10lg a</code> dB 的幅值提升。</li>
+<li><b>最大超前角</b> <code>sinφ_m=(a−1)/(a+1)</code>，<code>φ_m=arcsin［(a−1)/(a+1)］</code>；反解 <code>a=(1+sinφ_m)/(1−sinφ_m)</code>。</li>
+<li><b>参数互求</b>：<code>ω_m=1/(T√a)</code> ⇔ <code>T=1/(ω_m√a)</code>；由转折频率：<code>T=1/ω₂</code>，<code>a=ω₂/ω₁</code>。</li>
+<li>数值：a=2→φm=19.5°；a=3→30°；a=4→36.9°；a=5→41.8°；a=6→46.0°；a=9→53.1°；a=10→54.9°；a=16→61.9°。φm=40°→a=4.60；φm=45°→a=5.83；φm=50°→a=7.55；φm=30°→a=3。</li>
+</ul></div>
+<h3>3. 超前校正的设计步骤（频域法）</h3>
+<ol class="step-list">
+<li>由稳态误差要求确定开环增益 K（满足稳态精度）。</li>
+<li>按 K 画原系统 Bode 图，求原截止频率 <code>ω_c0</code> 与相角裕度 <code>γ₀</code>（若不稳定则 γ₀&lt;0）。</li>
+<li>确定需要补充的最大超前角：<code>φ_m = γ_req − γ₀ + Δ</code>，其中 <code>Δ=(5°～12°)</code> 为补偿校正后截止频率右移引起的相角下降（经验取 5°～10°）。</li>
+<li>由 <code>φ_m</code> 算 <code>a=(1+sinφ_m)/(1−sinφ_m)</code>；求 <code>10lg a</code>。</li>
+<li>在新的截止频率 <code>ω_m</code> 处应满足 <code>L₀(ω_m)=−10lg a</code>（原系统幅值在该点恰被超前网络的 +10lg a 抬到 0 dB），由此从原 L₀ 曲线上解出 <code>ω_m</code>。</li>
+<li><code>T=1/(ω_m√a)</code>，写出 <code>G_c(s)=(1+aTs)/(1+Ts)</code>；必要时把 <code>a</code> 倍增益的调整一并纳入 K。</li>
+<li>校验：新 <code>ω_c≈ω_m</code>，<code>γ=180°+φ₀(ω_m)+φ_m</code> 是否满足要求，否则重选 Δ 迭代。</li>
+</ol>
+<div class="formula-card"><div class="fc-title">设计小例</div><ul>
+<li>原系统 <code>G₀=K/［s(s+1)］</code>，要求 K_v=... 设 K=...，若原 <code>ω_c0=2 rad/s</code>，<code>γ₀=180°−90°−atan2=90°−63.4°=26.6°</code>；要求 γ≥45°，取 Δ=8.4°，则 <code>φ_m=45°−26.6°+8.4°=26.8°</code> → <code>a=(1+0.451)/(1−0.451)=2.64</code> → <code>10lg a≈4.2 dB</code>；在 L₀ 上找 L₀(ω_m)=−4.2 dB 的频率得 ω_m，再由 <code>T=1/(ω_m√a)</code> 定 T。</li>
+<li>若已知 <code>a=4，ω_m=5</code>：<code>T=1/(5×2)=0.1</code>，<code>G_c=(1+0.4s)/(1+0.1s)</code>，<code>φ_m=36.9°</code>，提供 +6 dB。</li>
+<li>若 <code>G_c=(1+0.4s)/(1+0.1s)</code>：a=4，转折 2.5 rad/s 与 10 rad/s，<code>ω_m=√(2.5×10)=5 rad/s</code>。</li>
+</ul></div>
+<h3>4. 超前校正的优缺点与适用性</h3>
+<ul>
+<li><b>优点</b>：提供正相移，提高相角裕度；提高截止频率和带宽，加快响应；可改善动态性能、使不稳定系统稳定。</li>
+<li><b>缺点</b>：高频增益放大 a 倍，抗高频噪声能力下降；最大超前角有限（一般 <code>φ_m≤60°～65°</code>，对应 a≤15～20），若原系统相角滞后过大（如含大时间常数或多个惯性）需多级串联；对稳态精度无直接改善（不改变低频增益与型别）。</li>
+<li><b>不适用</b>：原系统在 ω_c 处相角已接近 −180° 且需补的角度超过 60°；要求大幅减小稳态误差；要求抑制高频噪声。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>a 的公式：<code>a=(1+sinφm)/(1−sinφm)</code>，不是 <code>(1−sin)/(1+sin)</code>。</li>
+<li>超前网络是<b>零点在极点左侧</b>，高频增益大（a 倍）；转折频率小的是零点 1/(aT)。</li>
+<li>设计时 <code>φ_m</code> 要在所需相角基础上<b>加</b> 5°～12° 的补偿量，不是减。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（13 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-30" title="超前校正装置的主要相角特性是（）">01</a> <a href="#q-L1-32" title="超前校正适合用来（）">02</a> <a href="#q-L1-33" title="校正前系统不稳定，希望通过校正使系统稳定，优先提高相角裕度，选（）">03</a> <a href="#q-L1-40" title="串联校正装置与原系统的连接方式是（）">04</a> <a href="#q-L2-12" title="属于串联校正方法的有（）">05</a> <a href="#q-L2-13" title="相位超前校正的特点有（）">06</a> <a href="#q-L2-20" title="校正的目的一般包括（）">07</a> <a href="#q-M1-26" title="串联超前校正 Gc(s)=1+aTs1+Ts,a&amp;gt;1，a=2，最大超前相角">08</a> <a href="#q-M1-27" title="超前校正装置，a=4，T=0.1，最大超前角对应的频率 ωm=1T√(a)=（）">09</a> <a href="#q-M2-09" title="串联超前校正 Gc(s)=1+aTs1+Ts,a&amp;gt;1，结论正确（）">10</a> <a href="#q-H1-28" title="要求串联超前校正装置最大超前相角 φm=40°，则分度系数 a=（）">11</a> <a href="#q-H1-29" title="超前校正 Gc(s)=1+aTs1+Ts，a=4，ωm=10 rad/s，则 T">12</a> <a href="#q-H2-09" title="超前校正 Gc(s)=1+aTs1+Ts,a=4，正确的有（）">13</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（13）</option><option value="单选题">单选题（8）</option><option value="多选题">多选题（5）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">13 题</span></div>
+<article class="q-card" id="q-L1-30" data-qid="L1-30" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第30题" data-href="advanced/kp/a6-1.html#q-L1-30">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第30题</span></div>
+<div class="q-stem">超前校正装置的主要相角特性是（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">提供正相移（相位超前）</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">提供负相移（相位滞后）</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">相移恒为0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">相移恒为-180°</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．提供正相移（相位超前）</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前校正装置的传递函数 <code>Gc=(1+aTs)/(1+Ts)（a&gt;1）</code>，<code>φ(ω)=arctan(aωT)−arctan(ωT)&gt;0</code>，输出相位领先输入，主要相角特性是<b>提供正相移（相位超前）</b>，A 正确。提供负相移是滞后校正（B 错）；C、D 与超前网络不符。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φm=arcsin[(a−1)/(a+1)]</code>，<code>ωm=1/(T√a)</code>，最大超前角处幅值提升 <code>10lg a</code> dB。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-32" data-qid="L1-32" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第32题" data-href="advanced/kp/a6-1.html#q-L1-32">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第32题</span></div>
+<div class="q-stem">超前校正适合用来（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">改善系统动态性能，提高相角裕度、加快响应</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">大幅度减小系统稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">抑制低频扰动</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">降低系统带宽</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．改善系统动态性能，提高相角裕度、加快响应</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前校正提供相位超前，提高相角裕度、提高截止频率与带宽，<b>改善动态性能（减小超调、加快响应）</b>，也能把不稳定系统校成稳定，A 正确。它对低频增益和稳态误差改善甚微（B 错）；不用于抑制低频扰动（C 错）；它增大带宽而不是降低（D 错）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φm=arcsin[(a−1)/(a+1)]</code>；高频增益放大 a 倍，是主要缺点。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-33" data-qid="L1-33" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第33题" data-href="advanced/kp/a6-1.html#q-L1-33">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第33题</span></div>
+<div class="q-stem">校正前系统不稳定，希望通过校正使系统稳定，优先提高相角裕度，选（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">相位超前校正</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">相位滞后校正</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">单纯增益调整</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">微分负反馈不能</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．相位超前校正</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前校正在截止频率附近提供正相移，能直接提高相角裕度，因此当系统不稳定或相角裕度严重不足、需要优先提高相角裕度时，优先选<b>相位超前校正</b>，A 正确。滞后校正靠降低截止频率间接获得相角裕度、响应变慢，不适合“优先提高相角裕度使不稳定系统稳定”的场合（B 错）；单纯增益调整一般使系统更不稳定（C 错）；D 表述混乱，不是优选方案。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>γ=180°+φ(ωc)</code>；超前校正使 <code>φ(ωc)</code> 增加，从而 <code>γ</code> 增大。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-40" data-qid="L1-40" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第40题" data-href="advanced/kp/a6-1.html#q-L1-40">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第40题</span></div>
+<div class="q-stem">串联校正装置与原系统的连接方式是（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">并联在反馈通道</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">串联在前向通道</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">并联在输入端口</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">串联在反馈信号线</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．串联在前向通道</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>串联校正装置是<b>串联接在系统前向通道</b>中（比较点之后、被控对象之前），B 正确。A 并联在反馈通道是错误位置；C 接在输入端口不是串联校正；D 串联在反馈信号线也不属于串联校正。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>串联校正：<code>G<sub>c</sub>(s)</code> 串联在前向通道；反馈校正：构成局部反馈；前馈校正：前馈通道。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-12" data-qid="L2-12" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="低难度 · 多项选择 第12题" data-href="advanced/kp/a6-1.html#q-L2-12">
+<div class="q-head"><span class="q-no">05</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第12题</span></div>
+<div class="q-stem">属于串联校正方法的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">相位超前校正</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">相位滞后校正</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">相位滞后-超前校正</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">反馈校正</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．相位超前校正；B．相位滞后校正；C．相位滞后-超前校正</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>串联校正方法按网络特性分为：相位超前校正（A）、相位滞后校正（B）、相位滞后-超前校正（C）。D 反馈校正（并联校正）不属于串联校正。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>串联校正装置串联在前向通道；反馈校正构成局部反馈回路。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-13" data-qid="L2-13" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="低难度 · 多项选择 第13题" data-href="advanced/kp/a6-1.html#q-L2-13">
+<div class="q-head"><span class="q-no">06</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第13题</span></div>
+<div class="q-stem">相位超前校正的特点有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">提供正相位，提升相角裕度</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">提高系统带宽，加快响应速度</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">对高频噪声有放大作用</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">主要用于大幅减小稳态误差</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．提供正相位，提升相角裕度；B．提高系统带宽，加快响应速度；C．对高频噪声有放大作用</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>相位超前校正的特点：提供正相移、提高相角裕度（A 对）；提高截止频率和带宽、加快响应（B 对）；高频增益放大 a 倍，对高频噪声有放大作用（C 对）。D 错误：超前校正对稳态误差改善很小，不能“大幅减小稳态误差”（那是滞后校正或提高型别的任务）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Gc=(1+aTs)/(1+Ts)</code>，<code>a&gt;1</code>；高频增益 <code>20lg a</code> dB；<code>φm=arcsin[(a−1)/(a+1)]</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-20" data-qid="L2-20" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="低难度 · 多项选择 第20题" data-href="advanced/kp/a6-1.html#q-L2-20">
+<div class="q-head"><span class="q-no">07</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第20题</span></div>
+<div class="q-stem">校正的目的一般包括（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">保证系统稳定，满足相角裕度要求</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">改善动态响应，降低超调量，缩短调节时间</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">减小稳态误差，提高控制精度</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">消除外部扰动</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．保证系统稳定，满足相角裕度要求；B．改善动态响应，降低超调量，缩短调节时间；C．减小稳态误差，提高控制精度</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>校正的目的：保证系统稳定并满足相角裕度等稳定性要求（A 对）；改善动态响应，减小超调、缩短调节时间（B 对）；减小稳态误差、提高控制精度（C 对）。D 错误：校正装置不是用来“消除外部扰动”，抑制扰动靠闭环负反馈/前馈补偿，且不能消除所有外部扰动。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>校正目的：稳、准、快达标；方式：串联超前/滞后/滞后-超前、反馈校正、复合（前馈）校正。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-26" data-qid="M1-26" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第26题" data-href="advanced/kp/a6-1.html#q-M1-26">
+<div class="q-head"><span class="q-no">08</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第26题</span></div>
+<div class="q-stem">串联超前校正 G<sub>c</sub>(s)=<span class="frac"><span class="fn">1+aTs</span><span class="fd">1+Ts</span></span>,a&gt;1，a=2，最大超前相角 φm=arcsin<span class="frac"><span class="fn">a-1</span><span class="fd">a+1</span></span> 约为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">19.5°</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">30°</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">45°</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">60°</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．19.5°</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>sinφm=(a−1)/(a+1)</code>，a=2：<code>sinφm=1/3</code>，<code>φm=arcsin(1/3)≈19.5°</code>，A 正确。B 30° 对应 a=3；C 45° 对应 a≈5.83；D 60° 对应 a=13.9。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φm=arcsin[(a−1)/(a+1)]</code>；a=2 → 19.5°；<code>a=(1+sinφm)/(1−sinφm)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-27" data-qid="M1-27" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第27题" data-href="advanced/kp/a6-1.html#q-M1-27">
+<div class="q-head"><span class="q-no">09</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第27题</span></div>
+<div class="q-stem">超前校正装置，a=4，T=0.1，最大超前角对应的频率 ω<sub>m</sub>=<span class="frac"><span class="fn">1</span><span class="fd">T√(a)</span></span>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">5 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">10 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">20 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.5 rad/s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．5 rad/s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>ωm=1/(T√a)</code>，a=4 → √a=2，T=0.1：<code>ωm=1/(0.1×2)=5 rad/s</code>，A 正确。B 10 是 1/T；C 20 是 1/(T√a) 误算成乘；D 0.5 是倒过来算错单位。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωm=1/(T√a)</code>，两个转折频率 <code>ω₁=1/(aT)=2.5</code>、<code>ω₂=1/T=10</code>，几何中点 <code>√(2.5×10)=5</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-09" data-qid="M2-09" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第9题" data-href="advanced/kp/a6-1.html#q-M2-09">
+<div class="q-head"><span class="q-no">10</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第9题</span></div>
+<div class="q-stem">串联超前校正 G<sub>c</sub>(s)=<span class="frac"><span class="fn">1+aTs</span><span class="fd">1+Ts</span></span>,a&gt;1，结论正确（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">φm=arcsin<span class="frac"><span class="fn">a-1</span><span class="fd">a+1</span></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ω<sub>m</sub>=<span class="frac"><span class="fn">1</span><span class="fd">T√(a)</span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">高频增益放大a倍</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">低频增益放大a倍</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．φm=arcsina-1a+1；B．ωm=1T√(a)；C．高频增益放大a倍</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前网络 <code>Gc=(1+aTs)/(1+Ts)，a&gt;1</code>：最大超前角 <code>φm=arcsin[(a−1)/(a+1)]</code>（A 对）；<code>ωm=1/(T√a)</code>（B 对）；<code>ω→∞</code> 时 <code>|Gc|→a</code>，高频增益放大 a 倍（C 对）；低频增益为 1，不放大（D 错）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>低频 0 dB、高频 <code>20lg a</code> dB；<code>ωm</code> 处幅值提升 <code>10lg a</code> dB、相角 <code>φm</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-28" data-qid="H1-28" data-type="单选题" data-answer="C" data-col="advanced" data-src="高难度 · 单项选择 第28题" data-href="advanced/kp/a6-1.html#q-H1-28">
+<div class="q-head"><span class="q-no">11</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第28题</span></div>
+<div class="q-stem">要求串联超前校正装置最大超前相角 φm=40°，则分度系数 a=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">2.0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">3.0</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">4.6</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">6.0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．4.6</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前网络最大超前角与分度系数 a 的关系：<code>sinφm=(a−1)/(a+1)</code>，反解 <code>a=(1+sinφm)/(1−sinφm)</code>。φm=40°：<code>sin40°≈0.6428</code>，<code>a=1.6428/0.3572≈4.60</code>，C 正确。A 2.0 对应 φm≈19.5°；B 3.0 对应 30°；D 6.0 对应约 45.6°。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>a=(1+sin40°)/(1−sin40°)=4.60</code>；<code>φm=arcsin[(a−1)/(a+1)]</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-29" data-qid="H1-29" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第29题" data-href="advanced/kp/a6-1.html#q-H1-29">
+<div class="q-head"><span class="q-no">12</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第29题</span></div>
+<div class="q-stem">超前校正 G<sub>c</sub>(s)=<span class="frac"><span class="fn">1+aTs</span><span class="fd">1+Ts</span></span>，a=4，ω<sub>m</sub>=10  rad/s，则 T=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.05 s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.1 s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.2 s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.025 s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0.05 s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前网络 <code>Gc=(1+aTs)/(1+Ts)</code>，最大超前角出现在两个转折频率的几何中点 <code>ωm=1/(T√a)</code>。已知 a=4（√a=2）、ωm=10：<code>T=1/(ωm√a)=1/(10×2)=0.05 s</code>，A 正确。B 0.1 是 1/ωm（忘了除以 √a）；C 0.2 是乘了 √a；D 0.025 多除了一次 2。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωm=1/(T√a)</code> → <code>T=1/(10×2)=0.05 s</code>；两个转折频率 <code>1/(aT)=5</code>、<code>1/T=20 rad/s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-09" data-qid="H2-09" data-type="多选题" data-answer="ABD" data-col="advanced" data-src="高难度 · 多项选择 第9题" data-href="advanced/kp/a6-1.html#q-H2-09">
+<div class="q-head"><span class="q-no">13</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第9题</span></div>
+<div class="q-stem">超前校正 G<sub>c</sub>(s)=<span class="frac"><span class="fn">1+aTs</span><span class="fd">1+Ts</span></span>,a=4，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">φm≈36.9°</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">高频增益为低频增益的4倍</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">低频增益提高4倍</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">φm 随 a 增大而增大</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．φm≈36.9°；B．高频增益为低频增益的4倍；D．φm 随 a 增大而增大</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前网络 <code>Gc=(1+aTs)/(1+Ts)</code>，a=4：<code>φm=arcsin[(a−1)/(a+1)]=arcsin(0.6)=36.87°≈36.9°</code>（A 对）；低频增益 1，高频 <code>ω→∞</code> 时 Gc→a=4，即高频增益是低频的 4 倍（B 对）；低频增益没有提高（C 错，提高低频增益是滞后校正/增益调整做的事）；<code>φm=arcsin[(a−1)/(a+1)]</code> 随 a 增大而增大（D 对）。答案 ABD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>a=4：<code>φm=36.9°</code>；<code>ωm=1/(2T)</code>；最大幅值提升 <code>20lg√4≈6.02 dB</code>，高频总提升 <code>20lg4≈12 dB</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a6-1" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a5-6.html"><span class="dir">← 上一个知识点</span><span class="title">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<a class="pager-link next" href="a6-2.html"><span class="dir">下一个知识点 →</span><span class="title">a6-2 相位滞后校正与校正装置参数</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

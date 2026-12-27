@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a5-6 谐振峰值、带宽与频域性能指标（拔高） · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link active" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a5-6 谐振峰值、带宽与频域性能指标（拔高）">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第5章 · 频域分析法 / 知识点 16</div>
+<h1>a5-6 · 谐振峰值、带宽与频域性能指标（拔高）</h1>
+<div class="meta-row"><span class="tag">第5章 · 频域分析法</span><span class="tag">11 题</span><span class="tag">单选 7 · 多选 4</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">谐振频率 ωr、谐振峰值 Mr 的公式与存在条件？闭环带宽 ωb 怎样计算？Mr、ωr、ωb 与 ζ、ωn、超调量、调节时间之间怎样换算？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">拨高题在频域指标上要求会算：给 ω_n、ζ 求 M_r、ω_r、ω_b，或由 M_r 反求 ζ 再由 ζ 求 σ%、t_s。</p>
+<h3>1. 二阶系统（振荡环节/典型二阶闭环）的谐振参数</h3>
+<div class="formula-card"><div class="fc-title">Φ(s)=ωn²/(s²+2ζωn s+ωn²)，0&lt;ζ&lt;1</div><ul>
+<li><b>存在条件</b>：<code>0&lt;ζ&lt;√2/2≈0.707</code> 时幅频特性有谐振峰；<code>ζ≥0.707</code> 无谐振峰，<code>M_r=1</code>（低频值），<code>ω_r=0</code>（习惯说“不存在”）。</li>
+<li><b>谐振频率</b>：<code>ω_r=ω_n√(1−2ζ²)</code>（<code>ω_r&lt;ω_n</code>；ζ 越小越接近 ω_n）。</li>
+<li><b>谐振峰值</b>：<code>M_r=1/(2ζ√(1−ζ²))=(1/2ζ)/√(1−ζ²)</code>。ζ 越小 <code>M_r</code> 越大。</li>
+<li>数值：ζ=0.707 → Mr=1；ζ=0.6 → <code>Mr=1/(1.2×0.8)=1.042</code>，<code>ω_r=0.529ω_n</code>；ζ=0.5 → <code>Mr=1.155</code>，<code>ω_r=0.707ω_n</code>；ζ=0.4 → <code>Mr=1.364</code>，<code>ω_r=0.825ω_n</code>；ζ=0.3 → <code>Mr=1.747</code>，<code>ω_r=0.906ω_n</code>；ζ=0.2 → <code>Mr=2.55</code>，<code>ω_r=0.959ω_n</code>。</li>
+<li>由 <code>M_r</code> 反求 ζ：<code>M_r²(4ζ⁴−4ζ²+1)=1</code> 解出 <code>ζ</code>（取 0&lt;ζ&lt;0.707 的解）。常用值：Mr=1.155→ζ=0.5；Mr=1.364→ζ=0.4；Mr=2.55→ζ≈0.2。</li>
+</ul></div>
+<h3>2. 闭环带宽 ω_b</h3>
+<div class="formula-card"><div class="fc-title">带宽定义与公式</div><ul>
+<li><b>定义</b>：闭环幅频 <code>|Φ(jω)|</code> 下降到低频值（通常为 1，即 0 dB）的 <code>1/√2≈0.707</code>（−3 dB）时所对应的频率 <code>ω_b</code>；<code>(0, ω_b)</code> 为带宽。</li>
+<li><b>一阶系统</b> <code>Φ=1/(Ts+1)</code>：<code>ω_b=1/T</code>；<code>Φ=K/(Ts+1)</code> 的 <code>ω_b</code> 仍为 <code>1/T</code>。</li>
+<li><b>二阶系统</b>（单位低频增益）：<code>ω_b=ω_n√［(1−2ζ²)+√(4ζ⁴−4ζ²+2)］</code>。</li>
+<li>典型值：ζ=0.707：<code>ω_b=ω_n</code>（因为 <code>1−2ζ²=0</code>，<code>√(4ζ⁴−4ζ²+2)=√1=1</code>）；ζ=0.5：<code>ω_b=ω_n√(0.5+√1.25)=ω_n√1.618=1.272ω_n</code>；ζ=0.4：<code>ω_b=ω_n√(0.68+√1.4624)=ω_n√(0.68+1.209)=ω_n√1.889=1.374ω_n</code>；ζ=0.2：<code>ω_b=ω_n√(0.92+√1.8464)=ω_n√(0.92+1.359)=ω_n√2.279=1.510ω_n</code>；ζ→0：<code>ω_b→√(1+√2)·ω_n≈1.554ω_n</code>。</li>
+</ul></div>
+<h3>3. 频域指标与时域指标的换算关系</h3>
+<ul>
+<li><b>Mr 与 σ%</b>：<code>M_r</code> 增大 ⇔ ζ 减小 ⇔ <code>σ%</code> 增大（相对稳定性变差）；一般用 <code>σ%≈16%＋…</code> 或查 ζ 换算：ζ=0.5 → Mr=1.155、σ%=16.3%；ζ=0.4 → Mr=1.364、σ%=25.4%；ζ=0.3 → Mr=1.747、σ%=37.2%；ζ=0.2 → Mr=2.55、σ%=52.7%。</li>
+<li><b>ω_b 与 t_s</b>：带宽越大响应越快，<code>t_s≈4/(ζω_n)</code> 随 ω_n 增大而减小，而 <code>ω_b</code> 随 ω_n 增大而增大，两者近似反比：<code>ω_b·t_s ≈ 常数</code>（约 6～8，随 ζ 变）。</li>
+<li><b>ω_c 与 ω_b</b>：开环截止频率 ω_c 与闭环带宽 ω_b 同量级（二阶典型系统 <code>ω_b≈(1.3~1.6)ω_c</code> 的说法随教材而异），ω_c 大则响应快。</li>
+<li><b>γ 与 ζ、Mr、σ%</b>：<code>γ</code> 越大 → <code>ζ</code> 越大 → <code>Mr</code> 越小 → <code>σ%</code> 越小 → 平稳性越好。</li>
+<li><b>带宽的工程意义</b>：带宽大 → 响应快、复现快速信号能力强、能通过高频信号，但也<b>易引入高频噪声</b>、抗干扰能力差；带宽小 → 响应慢、抗高频噪声好。</li>
+</ul>
+<h3>4. 计算示例</h3>
+<div class="formula-card"><div class="fc-title">正反算各一</div><ul>
+<li><code>Φ=100/(s²+10s+100)</code>：<code>ω_n=10</code>，<code>ζ=10/20=0.5</code>；<code>ω_r=7.07 rad/s</code>，<code>M_r=1.155</code>；<code>ω_b=12.72 rad/s</code>；<code>σ%=16.3%</code>；<code>t_s(2%)=4/(0.5×10)=0.8 s</code>；<code>t_p=π/(10×0.866)=0.363 s</code>。</li>
+<li>测得二阶系统 <code>M_r=1.364</code>：得 ζ≈0.4；若 <code>ω_r=8.25 rad/s</code> → <code>ω_n=ω_r/0.825=10 rad/s</code>；<code>σ%≈25.4%</code>；<code>t_s(2%)=4/(0.4×10)=1 s</code>；<code>t_p=π/(10×0.9165)=0.343 s</code>。</li>
+<li>一阶系统 <code>Φ=1/(0.1s+1)</code>：<code>ω_b=10 rad/s</code>；<code>t_s(2%)=4T=0.4 s</code>；带宽增大到 20 rad/s（T=0.05）则 <code>t_s=0.2 s</code>。</li>
+</ul></div>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li><code>ζ≥0.707</code> 时无谐振峰，不要代公式算 Mr（会得到 ≤1 的不存在值）。</li>
+<li><code>ω_r</code> 的根号内是 <code>1−2ζ²</code>，不是 <code>1−ζ²</code>（后者是 ω_d）；又因为 <code>1−2ζ²&lt;1−ζ²&lt;1</code>，所以 <code>ω_r&lt;ω_d&lt;ω_n</code>（ζ 越接近 0.707，ωr 越接近 0；ζ≥0.707 后不再有谐振峰）。</li>
+<li>带宽变大响应快，但抗高频噪声能力<b>变差</b>；“带宽越窄越容易振荡”错误（振荡看 ζ）。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（11 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-29" title="谐振峰值Mr越大，二阶系统的（）">01</a> <a href="#q-L1-34" title="带宽ωb越大，系统（）">02</a> <a href="#q-L2-16" title="系统带宽的工程意义包括（）">03</a> <a href="#q-M1-24" title="二阶振荡环节 ωn=5，ζ=0.4，谐振频率 ωr=ωn√(1−2ζ2)=（ ）">04</a> <a href="#q-M1-25" title="欠阻尼二阶系统 ζ=0.4，谐振峰值 Mr=12ζ√(1-ζ2) 约等于（）">05</a> <a href="#q-M2-08" title="ζ=0.5欠阻尼二阶系统，表达式正确的（）">06</a> <a href="#q-M2-19" title="振荡环节 G(s)=ωn2s2+2ζωn s+ωn2，ζ=0.4，正确的（）">07</a> <a href="#q-H1-25" title="振荡环节 ζ=0.3、ωn=10，谐振峰值 Mr=（ ）">08</a> <a href="#q-H1-26" title="同上题，谐振频率 ωr=（ ）">09</a> <a href="#q-H1-37" title="一阶系统 G(s)=10.05s+1，带宽 ωb=（ ）">10</a> <a href="#q-H2-07" title="振荡环节 ζ=0.3、ωn=10，正确的有（）">11</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（11）</option><option value="单选题">单选题（7）</option><option value="多选题">多选题（4）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">11 题</span></div>
+<article class="q-card" id="q-L1-29" data-qid="L1-29" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第29题" data-href="advanced/kp/a5-6.html#q-L1-29">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第29题</span></div>
+<div class="q-stem">谐振峰值<span class="m">M<sub>r</sub></span>越大，二阶系统的（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">超调量越大</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">超调量越小</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">响应速度越快</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">稳态误差越小</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．超调量越大</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>二阶系统谐振峰值 <code>Mr=1/(2ζ√(1−ζ²))</code>，与超调量 <code>σ%=e^(−ζπ/√(1−ζ²))</code> 都由 ζ 决定且变化方向一致：<b>Mr 越大 ⇔ ζ 越小 ⇔ 超调量越大</b>，A 正确。B 相反；C 响应快慢主要由 ωn 决定；D 稳态误差与 Mr 无关。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0.5：Mr=1.155，σ%=16.3%；ζ=0.4：Mr=1.364，σ%=25.4%；ζ→0 两者都增大。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-34" data-qid="L1-34" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第34题" data-href="advanced/kp/a5-6.html#q-L1-34">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第34题</span></div>
+<div class="q-stem">带宽<span class="m">ω<sub>b</sub></span>越大，系统（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">响应越快，抗高频噪声能力变差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">响应越慢，抗高频噪声越好</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">稳态误差越小</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">超调量一定越小</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．响应越快，抗高频噪声能力变差</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>带宽 <code>ωb</code> 越宽，系统能通过的信号频率越高，<b>响应越快</b>（调节时间越短）；但同时让更多高频成分通过，<b>抗高频噪声能力变差</b>，A 正确。B 相反；C 稳态误差由低频段决定，与带宽无关；D 超调由 ζ 决定，带宽大不保证超调小。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>一阶：<code>ωb=1/T</code>，<code>ts=4T=4/ωb</code>；带宽与响应速度正相关、与抗高频噪声能力负相关。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-16" data-qid="L2-16" data-type="多选题" data-answer="ABD" data-col="advanced" data-src="低难度 · 多项选择 第16题" data-href="advanced/kp/a5-6.html#q-L2-16">
+<div class="q-head"><span class="q-no">03</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第16题</span></div>
+<div class="q-stem">系统带宽的工程意义包括（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">带宽大，响应速度快</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">带宽大，更容易受高频噪声干扰</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">带宽越小，系统越容易振荡</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">带宽与时域调节时间相关</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．带宽大，响应速度快；B．带宽大，更容易受高频噪声干扰；D．带宽与时域调节时间相关</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>带宽的工程意义：带宽大 → 响应速度快（A 对）；带宽大 → 高频成分容易通过，更容易受高频噪声干扰（B 对）；带宽与时域调节时间相关，近似成反比（D 对）。C 错误：系统是否容易振荡由阻尼比 ζ（或相角裕度）决定，不是带宽越小越容易振荡。答案 ABD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>一阶：<code>ωb=1/T</code>，<code>ts=4/ωb</code>；带宽 ↑ → ts ↓、抗高频噪声能力 ↓。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-24" data-qid="M1-24" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第24题" data-href="advanced/kp/a5-6.html#q-M1-24">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第24题</span></div>
+<div class="q-stem">二阶振荡环节 ω<sub>n</sub>=5，ζ=0.4，谐振频率 ω<sub>r</sub>=ω<sub>n</sub>√(1−2ζ<sup>2</sup>)=（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">√(21)</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">√(17)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">√(25)</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">√(8)</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．√(17)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>ωr=ωn√(1−2ζ²)</code>，代入 <code>ωn=5，ζ=0.4</code>：<code>1−2×0.16=0.68</code>，<code>ωr=5√0.68=√(25×0.68)=√17≈4.12 rad/s</code>，B 正确。A √21 对应 <code>1−2ζ²=21/25=0.84→ζ≈0.283</code>；C √25 是 ωn；D √8 对应 <code>1−2ζ²=8/25</code>。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωr=ωn√(1−2ζ²)</code>，存在条件 <code>0&lt;ζ&lt;0.707</code>；ζ=0.4 → <code>ωr=0.825ωn=4.12</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-25" data-qid="M1-25" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第25题" data-href="advanced/kp/a5-6.html#q-M1-25">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第25题</span></div>
+<div class="q-stem">欠阻尼二阶系统 ζ=0.4，谐振峰值 M<sub>r</sub>=<span class="frac"><span class="fn">1</span><span class="fd">2ζ√(1-ζ<sup>2</sup>)</span></span> 约等于（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1.09</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1.36</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">2.0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.87</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．1.36</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>Mr=1/(2ζ√(1−ζ²))</code>，ζ=0.4：<code>√(1−0.16)=√0.84≈0.9165</code>，<code>Mr=1/(0.8×0.9165)=1/0.733=1.364</code>，约 1.36，B 正确。A 1.09 偏小（ζ=0.6 时才 1.04）；C 2.0 对应 ζ≈0.26；D 0.87 是 √0.75 之类的运算错误。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Mr=1/(2ζ√(1−ζ²))</code>；ζ=0.4 → <code>Mr=1.364</code>（同时 σ%=25.4%，ωr=0.825ωn）。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-08" data-qid="M2-08" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第8题" data-href="advanced/kp/a5-6.html#q-M2-08">
+<div class="q-head"><span class="q-no">06</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第8题</span></div>
+<div class="q-stem">ζ=0.5欠阻尼二阶系统，表达式正确的（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">σ%=e<sup>−ζπ/√(1−ζ<sup>2</sup>)</sup>×100%</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">M<sub>r</sub>=<span class="frac"><span class="fn">1</span><span class="fd">2ζ√(1-ζ<sup>2</sup>)</span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">ω<sub>r</sub>=ω<sub>n</sub>√(1-2ζ<sup>2</sup>)</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统无超调</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．σ%=e−ζπ/√(1−ζ2)×100%；B．Mr=12ζ√(1-ζ2)；C．ωr=ωn√(1-2ζ2)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>ζ=0.5 时：超调量公式 <code>σ%=e^(−ζπ/√(1−ζ²))×100%</code> 正确（A 对）；谐振峰值 <code>Mr=1/(2ζ√(1−ζ²))</code>（B 对）；谐振频率 <code>ωr=ωn√(1−2ζ²)</code> 且 ζ=0.5&lt;0.707 存在（C 对）；ζ=0.5 欠阻尼，<code>σ%=16.3%&gt;0</code>，有超调，D 错。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0.5：<code>Mr=1/(2×0.5×0.866)=1.155</code>，<code>ωr=0.707ωn</code>，<code>σ%=16.3%</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-19" data-qid="M2-19" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第19题" data-href="advanced/kp/a5-6.html#q-M2-19">
+<div class="q-head"><span class="q-no">07</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第19题</span></div>
+<div class="q-stem">振荡环节 G(s)=<span class="frac"><span class="fn">ω<sub>n</sub>2</span><span class="fd">s<sup>2</sup>+2ζω<sub>n</sub> s+ω<sub>n</sub>2</span></span>，ζ=0.4，正确的（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">存在谐振峰值</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">M<sub>r</sub>=<span class="frac"><span class="fn">1</span><span class="fd">2ζ√(1-ζ<sup>2</sup>)</span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">ω<sub>r</sub>=ω<sub>n</sub>√(1−2ζ<sup>2</sup>)</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">对数幅频无凸起</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．存在谐振峰值；B．Mr=12ζ√(1-ζ2)；C．ωr=ωn√(1−2ζ2)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>ζ=0.4&lt;0.707，幅频特性<b>存在谐振峰</b>（A 对、D 错）；<code>Mr=1/(2ζ√(1−ζ²))</code>（B 对）；<code>ωr=ωn√(1−2ζ²)</code> 且 <code>1−2×0.16=0.68&gt;0</code>（C 对）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0.4：<code>ωr=0.825ωn</code>，<code>Mr=1.364</code>，<code>A(ωn)=1/(2ζ)=1.25</code>，对数幅频在谐振频率附近有凸起。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-25" data-qid="H1-25" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第25题" data-href="advanced/kp/a5-6.html#q-H1-25">
+<div class="q-head"><span class="q-no">08</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第25题</span></div>
+<div class="q-stem">振荡环节 ζ=0.3、ω<sub>n</sub>=10，谐振峰值 M<sub>r</sub>=（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1.36</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1.75</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">2.00</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1.05</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．1.75</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>ζ=0.3&lt;0.707，存在谐振峰。谐振峰值 <code>Mr=1/(2ζ√(1−ζ²))=1/(2×0.3×√0.91)=1/(0.6×0.9539)=1.747</code>，约 1.75，B 正确。A 1.36 对应 ζ=0.4；C 2.0 对应 ζ≈0.26；D 1.05 对应 ζ≈0.6（此时已很接近无峰）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Mr=1/(2ζ√(1−ζ²))=1.75</code>；<code>ωr=ωn√(1−2ζ²)=10√0.82=9.06</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-26" data-qid="H1-26" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第26题" data-href="advanced/kp/a5-6.html#q-H1-26">
+<div class="q-head"><span class="q-no">09</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第26题</span></div>
+<div class="q-stem">同上题，谐振频率 ω<sub>r</sub>=（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">9.06 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">10.0 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">8.25 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">7.07 rad/s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．9.06 rad/s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>ωr=ωn√(1−2ζ²)</code>。ζ=0.3：<code>1−2×0.09=0.82</code>，<code>ωr=10×√0.82=10×0.9055≈9.06 rad/s</code>，A 正确。B 10 是 ωn（因为有阻尼，谐振频率总比 ωn 小）；C 8.25、D 7.07 无依据。注意谐振频率与阻尼振荡频率不同，<code>ωd=ωn√(1−ζ²)=9.54</code>，<code>ωr&lt;ωd&lt;ωn</code>。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωr=ωn√(1−2ζ²)=9.06 rad/s</code>；<code>ωd=ωn√(1−ζ²)=9.54</code>；<code>ωn=10</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-37" data-qid="H1-37" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第37题" data-href="advanced/kp/a5-6.html#q-H1-37">
+<div class="q-head"><span class="q-no">10</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第37题</span></div>
+<div class="q-stem">一阶系统 G(s)=<span class="frac"><span class="fn">1</span><span class="fd">0.05s+1</span></span>，带宽 ω<sub>b</sub>=（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.05 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">20 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">5 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.5 rad/s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．20 rad/s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>一阶系统 <code>G=1/(Ts+1)</code> 的幅频 <code>A(ω)=1/√(1+ω²T²)</code>，带宽定义为 A 降到低频值的 0.707（−3 dB）所对应频率：<code>1/√(1+(ωT)²)=1/√2 → ωT=1 → ωb=1/T</code>。T=0.05 s → <code>ωb=1/0.05=20 rad/s</code>，B 正确。A 0.05 是 T 的数值；C 5、D 0.5 是算错。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>一阶：<code>ωb=1/T</code>；T=0.05 → <code>ωb=20 rad/s</code>；一阶系统时间常数越小、带宽越宽、响应越快。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-07" data-qid="H2-07" data-type="多选题" data-answer="ABD" data-col="advanced" data-src="高难度 · 多项选择 第7题" data-href="advanced/kp/a5-6.html#q-H2-07">
+<div class="q-head"><span class="q-no">11</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第7题</span></div>
+<div class="q-stem">振荡环节 ζ=0.3、ω<sub>n</sub>=10，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">M<sub>r</sub>≈1.75</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ω<sub>r</sub>≈9.06  rad/s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">无谐振峰值</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">σ%≈37.2%</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．Mr≈1.75；B．ωr≈9.06  rad/s；D．σ%≈37.2%</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>ζ=0.3、ωn=10：<code>Mr=1/(2ζ√(1−ζ²))=1.747≈1.75</code>（A 对）；<code>ωr=ωn√(1−2ζ²)=10√0.82≈9.06</code>（B 对）；ζ=0.3&lt;0.707 存在谐振峰值，C 错；<code>σ%=e^(−0.3π/√0.91)×100%=e^(−0.988)×100%≈37.2%</code>（D 对）。答案 ABD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Mr=1.75</code>，<code>ωr=9.06</code>，<code>σ%=37.2%</code>，<code>A(ωn)=1/(2ζ)=1.67</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a5-6" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a5-5.html"><span class="dir">← 上一个知识点</span><span class="title">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="pager-link next" href="a6-1.html"><span class="dir">下一个知识点 →</span><span class="title">a6-1 校正的基本概念与相位超前校正</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a2-1 微分方程与传递函数（拔高） · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link active" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a2-1 微分方程与传递函数（拔高）">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第2章 · 数学模型 / 知识点 02</div>
+<h1>a2-1 · 微分方程与传递函数（拔高）</h1>
+<div class="meta-row"><span class="tag">第2章 · 数学模型</span><span class="tag">7 题</span><span class="tag">单选 5 · 多选 2</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">传递函数的定义、适用条件与零极点如何确定？由微分方程怎样写传递函数，由传递函数怎样反写微分方程？拉氏变换与终值定理怎样用来求稳态值？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">拔高题对这里的考查更偏计算：给微分方程求传递函数、给传递函数反写微分方程、求零极点、用拉氏变换终值定理求稳态值，以及判断关于传递函数性质的各种说法。</p>
+<h3>1. 传递函数的概念（必记）</h3>
+<div class="formula-card"><div class="fc-title">定义与一般式</div><ul>
+<li><b>定义</b>：线性定常系统在<b>零初始条件</b>下，输出拉氏变换与输入拉氏变换之比 <code>G(s)=C(s)/R(s)</code>。</li>
+<li><b>一般式</b>：<code>G(s)=(b_m s^m+b_(m−1)s^(m−1)+…+b₀)/(a_n s^n+a_(n−1)s^(n−1)+…+a₀)</code>。</li>
+<li><b>只取决于系统结构与参数</b>，与输入形式、初始条件无关；是 s 的有理分式；只适用于<b>线性定常</b>系统（零初始条件）。</li>
+<li><b>零点</b>：分子多项式 <code>N(s)=0</code> 的根（使传递函数为零）；<b>极点</b>：分母多项式 <code>D(s)=0</code> 的根（使传递函数无穷大），即特征根；闭环系统的闭环极点就是 <code>1+G(s)H(s)=0</code> 的根。</li>
+<li>若分子、分母有公因式，约分后的最简形式才反映真实的零极点（被约去的零极点对构成“偶极子”，不能参与对消后的零极点计数）。</li>
+</ul></div>
+<h3>2. 微分方程 ⇄ 传递函数</h3>
+<div class="formula-card"><div class="fc-title">零初始条件下：d/dt → s，积分 → 1/s</div><ul>
+<li><b>由微分方程写传递函数</b>：把 <code>c^(k)(t)</code> 换成 <code>s^k C(s)</code>、<code>r^(j)(t)</code> 换成 <code>s^j R(s)</code>，归并后求比值并约分。<br>例：<code>c″(t)+3c′(t)+2c(t)=r′(t)+3r(t)</code> → <code>Φ(s)=(s+3)/(s²+3s+2)</code>，零点 −3，极点 −1、−2。</li>
+<li><b>由传递函数反写微分方程</b>：交叉相乘 <code>(s²+…+a₀)C(s)=(…+b₀)R(s)</code>，再逐项反变换。<br>例：<code>Φ(s)=(2s+1)/(s²+4s+3)</code> → <code>c″+4c′+3c=2r′+r</code>。</li>
+<li>若传递函数含大于 1 的 s 最高次（非真分式），说明含微分环节，实际物理系统较少见。</li>
+</ul></div>
+<h3>3. 拉氏变换与终值定理</h3>
+<div class="formula-card"><div class="fc-title">常用变换对与定理</div><ul>
+<li><code>1(t) ↔ 1/s</code>；<code>t ↔ 1/s²</code>；<code>t²/2 ↔ 1/s³</code>；<code>δ(t) ↔ 1</code>；<code>e^(−at) ↔ 1/(s+a)</code>；<code>sin ωt ↔ ω/(s²+ω²)</code>。</li>
+<li>零初始条件：<code>L{c′(t)}=sC(s)</code>，<code>L{c″(t)}=s²C(s)</code>。</li>
+<li><b>终值定理</b>：<code>lim(t→∞) f(t)=lim(s→0) sF(s)</code>，使用前提是 <code>sF(s)</code> 的极点全部位于左半 s 平面（即系统稳定）。用传递函数求稳态值：<code>c(∞)=lim(s→0) s·Φ(s)·R(s)</code>。<br>例：<code>Φ(s)=3/(2s+1)</code>，单位阶跃 <code>R=1/s</code>：<code>c(∞)=lim(s→0) s·3/(2s+1)·1/s=3</code>。</li>
+<li>若 <code>sF(s)</code> 含有右半平面极点或虚轴极点，终值定理不成立，时域极限可能发散或振荡无极限。</li>
+</ul></div>
+<h3>4. 常见概念判断题结论</h3>
+<ul>
+<li>传递函数只描述系统的输入输出关系，不反映系统内部中间变量的信息（现代控制的状态空间描述可反映）；同一传递函数可以对应不同的内部结构实现。</li>
+<li>传递函数对非线性系统、时变系统不适用；“非线性系统可以用叠加原理”错误。</li>
+<li>传递函数的分母=0 为特征方程；特征方程只由系统结构与参数决定，与输入无关。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>零点是<b>分子</b>根，极点是<b>分母</b>根。</li>
+<li>由传递函数写微分方程时，<code>2s+1</code> 对应 <code>2r′+r</code>，不要漏掉输入1阶导数项。</li>
+<li>终值定理求稳态值前先确认系统稳定。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（7 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-04" title="传递函数的适用范围是（）">01</a> <a href="#q-L1-05" title="传递函数的零点是指（）">02</a> <a href="#q-L1-06" title="微分方程 c″(t)+2c′(t)+c(t)=r(t)，零初始条件下，系统传递函">03</a> <a href="#q-L2-02" title="下列属于线性定常系统数学模型形式的有（）">04</a> <a href="#q-M1-01" title="已知微分方程 3c″(t)+6c′(t)+12c(t)=6r(t)，零初始条件，">05</a> <a href="#q-M2-01" title="微分方程 4c″+8c′+16c=8r，零初始条件，说法正确的有（）">06</a> <a href="#q-H1-01" title="系统微分方程 c‴+6c″+11c′+6c=2r′+6r，零初始条件下的传递函数">07</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（7）</option><option value="单选题">单选题（5）</option><option value="多选题">多选题（2）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">7 题</span></div>
+<article class="q-card" id="q-L1-04" data-qid="L1-04" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第4题" data-href="advanced/kp/a2-1.html#q-L1-04">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第4题</span></div>
+<div class="q-stem">传递函数的适用范围是（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">非线性定常系统</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">线性定常零初始条件系统</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">线性时变系统</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">任意线性系统</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．线性定常零初始条件系统</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>传递函数定义为<b>线性定常系统</b>在<b>零初始条件</b>下输出与输入拉氏变换之比，B 正确。非线性定常、线性时变系统都不能用传递函数描述（A、C 错）；D “任意线性系统”包含线性时变系统，错误。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>适用条件：线性定常（LTI）+ 零初始条件；只由结构和参数决定。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-05" data-qid="L1-05" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第5题" data-href="advanced/kp/a2-1.html#q-L1-05">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第5题</span></div>
+<div class="q-stem">传递函数的零点是指（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">使分母多项式为零的s值</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">使分子多项式为零的s值</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统输出为零的时间点</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统输入为零的时间点</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．使分子多项式为零的s值</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>传递函数 <code>G(s)=N(s)/D(s)</code> 的<b>零点</b>是使<b>分子多项式 N(s)=0</b> 的 s 值，B 正确。A 使分母为零的是极点；C、D 是时域中的时刻，与复频域的零点不是一回事。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>零点：<code>N(s)=0</code>；极点：<code>D(s)=0</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-06" data-qid="L1-06" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第6题" data-href="advanced/kp/a2-1.html#q-L1-06">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第6题</span></div>
+<div class="q-stem">微分方程 <span class="m">c″(t)+2c′(t)+c(t)=r(t)</span>，零初始条件下，系统传递函数为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot"><span class="m"><span class="frac"><span class="fn">1</span><span class="fd">s<sup>2</sup>+2s+1</span></span></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot"><span class="m"><span class="frac"><span class="fn">s<sup>2</sup>+2s+1</span><span class="fd">1</span></span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot"><span class="m"><span class="frac"><span class="fn">1</span><span class="fd">s+2</span></span></span></span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot"><span class="m"><span class="frac"><span class="fn">1</span><span class="fd">s<sup>2</sup></span></span></span></span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．1s2+2s+1</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>原微分方程为 <code>c″(t)+2c′(t)+c(t)=r(t)</code>。零初始条件下取拉氏变换：<code>(s²+2s+1)C(s)=R(s)</code>，所以 <code>Φ(s)=C(s)/R(s)=1/(s²+2s+1)</code>，A 正确。B 把分子分母颠倒；C 是一次方程的结果；D 只对应 <code>c″=r</code>。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>c″+2c′+c=r</code> → <code>(s²+2s+1)C(s)=R(s)</code> → <code>Φ(s)=1/(s²+2s+1)=1/(s+1)²</code>（临界阻尼）。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-02" data-qid="L2-02" data-type="多选题" data-answer="ABCD" data-col="advanced" data-src="低难度 · 多项选择 第2题" data-href="advanced/kp/a2-1.html#q-L2-02">
+<div class="q-head"><span class="q-no">04</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第2题</span></div>
+<div class="q-stem">下列属于线性定常系统数学模型形式的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">微分方程</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">传递函数</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">方框图</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">频率特性</span></button>
+<button type="button" class="q-opt" data-opt="E"><span class="ol">E.</span><span class="ot">非线性代数方程</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．微分方程；B．传递函数；C．方框图；D．频率特性</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>线性定常系统的数学模型形式有：<b>微分方程</b>（时域）、<b>传递函数</b>（复频域）、<b>方框图</b>（图形）、<b>频率特性</b>（频域），A、B、C、D 正确。E 非线性代数方程不是线性定常系统的模型形式。答案 ABCD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>微分方程 ↔ 传递函数（零初始拉氏变换）；<code>s=jω</code> → 频率特性；方框图/信号流图表示结构。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-01" data-qid="M1-01" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第1题" data-href="advanced/kp/a2-1.html#q-M1-01">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第1题</span></div>
+<div class="q-stem">已知微分方程 3c″(t)+6c′(t)+12c(t)=6r(t)，零初始条件，系统传递函数为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot"><span class="frac"><span class="fn">6</span><span class="fd">3s<sup>2</sup>+6s+12</span></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot"><span class="frac"><span class="fn">2</span><span class="fd">s<sup>2</sup>+2s+4</span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot"><span class="frac"><span class="fn">1</span><span class="fd">s<sup>2</sup>+2s+4</span></span></span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot"><span class="frac"><span class="fn">6</span><span class="fd">s<sup>2</sup>+2s+4</span></span></span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．2s2+2s+4</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>零初始条件下对方程取拉氏变换：<code>3s²C(s)+6sC(s)+12C(s)=6R(s)</code>，所以 <code>Φ(s)=6/(3s²+6s+12)</code>。分子分母同除 3 化为首 1 标准形得 <code>2/(s²+2s+4)</code>，B 正确。A 没有约分；C 分子漏了系数 2；D 分母没有同除 3。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>3c″+6c′+12c=6r</code> → <code>Φ(s)=6/(3s²+6s+12)=2/(s²+2s+4)</code>；<code>ωn=2</code>，<code>ζ=0.5</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-01" data-qid="M2-01" data-type="多选题" data-answer="ABCD" data-col="advanced" data-src="中等难度 · 多项选择 第1题" data-href="advanced/kp/a2-1.html#q-M2-01">
+<div class="q-head"><span class="q-no">06</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第1题</span></div>
+<div class="q-stem">微分方程 4c″+8c′+16c=8r，零初始条件，说法正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">传递函数 Φ(s)=<span class="frac"><span class="fn">2</span><span class="fd">s<sup>2</sup>+2s+4</span></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ω<sub>n</sub>=2</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">ζ=0.5</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统欠阻尼</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．传递函数 Φ(s)=2s2+2s+4；B．ωn=2；C．ζ=0.5；D．系统欠阻尼</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>对 <code>4c″+8c′+16c=8r</code> 取零初始拉氏变换：<code>(4s²+8s+16)C=8R</code> → <code>Φ=8/(4s²+8s+16)=2/(s²+2s+4)</code>，A 正确。对照标准式：<code>ωn=√4=2</code>（B 对）；<code>ζ=2/(2×2)=0.5</code>（C 对）；<code>0&lt;ζ&lt;1</code> 为欠阻尼（D 对）。答案 ABCD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Φ=2/(s²+2s+4)</code>：<code>ωn=2</code>，<code>ζ=0.5</code>，欠阻尼，<code>σ%=16.3%</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-01" data-qid="H1-01" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第1题" data-href="advanced/kp/a2-1.html#q-H1-01">
+<div class="q-head"><span class="q-no">07</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第1题</span></div>
+<div class="q-stem">系统微分方程 c‴+6c″+11c′+6c=2r′+6r，零初始条件下的传递函数为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot"><span class="frac"><span class="fn">2s+6</span><span class="fd">s<sup>3</sup>+6s<sup>2</sup>+11s+6</span></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot"><span class="frac"><span class="fn">2s+6</span><span class="fd">s<sup>3</sup>+6s<sup>2</sup>+11s</span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot"><span class="frac"><span class="fn">6s+2</span><span class="fd">s<sup>3</sup>+6s<sup>2</sup>+11s+6</span></span></span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot"><span class="frac"><span class="fn">2</span><span class="fd">s<sup>3</sup>+6s<sup>2</sup>+11s+6</span></span></span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．2s+6s3+6s2+11s+6</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>零初始条件下逐项取拉氏变换：<code>c‴→s³C</code>，<code>c″→s²C</code>，<code>c′→sC</code>，<code>r′→sR</code>。方程变为 <code>(s³+6s²+11s+6)C(s)=(2s+6)R(s)</code>，所以 <code>Φ(s)=(2s+6)/(s³+6s²+11s+6)</code>，A 正确。C 把输入导数项的系数 2 和常数项 6 写反；B 漏了常数项 6；D 漏了输入的一阶导数项。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>c‴+6c″+11c′+6c=2r′+6r</code> → <code>Φ(s)=(2s+6)/(s³+6s²+11s+6)</code>；零点 −3，极点 −1、−2、−3（可约去 −3，最简为 <code>2/(s²+3s+2)</code>）。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a2-1" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a1-1.html"><span class="dir">← 上一个知识点</span><span class="title">a1-1 开环控制系统与闭环控制系统</span></a>
+<a class="pager-link next" href="a2-2.html"><span class="dir">下一个知识点 →</span><span class="title">a2-2 典型环节与方框图化简（拔高）</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

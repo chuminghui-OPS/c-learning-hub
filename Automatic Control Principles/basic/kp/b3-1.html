@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b3-1 一阶系统的时域响应 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link active" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b3-1 一阶系统的时域响应">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第3章 · 线性系统的时域分析法 / 知识点 08</div>
+<h1>b3-1 · 一阶系统的时域响应</h1>
+<div class="meta-row"><span class="tag">第3章 · 线性系统的时域分析法</span><span class="tag">1 题</span><span class="tag">单选 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">一阶系统的阶跃、脉冲响应长什么样？时间常数 T 对响应速度有什么影响？调节时间和带宽怎么算？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">一阶系统只有一个参数——时间常数 <code>T</code>。把阶跃响应、脉冲响应、调节时间、带宽四条结论一次记清。</p>
+<h3>1. 标准形式与极点</h3>
+<ul>
+<li>单位负反馈一阶系统（或典型一阶环节）：<code>Φ(s)=1/(Ts+1)</code>，<code>T</code> 为时间常数；更一般地 <code>K/(Ts+1)</code>。</li>
+<li>闭环极点：<code>s=−1/T</code>。极点在左半平面，<code>T</code> 越小，极点离虚轴越远，响应越快。</li>
+</ul>
+<h3>2. 一阶系统的典型响应</h3>
+<div class="formula-card"><div class="fc-title">必背结论</div><ul>
+<li><b>单位阶跃响应</b>：<code>c(t)=1−e^(−t/T)</code>（<code>t≥0</code>），单调上升、<b>无超调</b>；初始斜率为 <code>1/T</code>。</li>
+<li><b>单位脉冲响应</b>：<code>g(t)=(1/T)e^(−t/T)</code>，是<b>单调指数衰减</b>曲线，不是上升曲线。</li>
+<li><b>时间常数</b> <code>T</code>：阶跃响应上升到稳态值 63.2% 所需的时间；<code>t=3T</code> 时到达 95%，<code>t=4T</code> 时到达 98%。</li>
+<li><b>调节时间</b>：<code>t_s(±5%)=3T</code>，<code>t_s(±2%)=4T</code>（按“进入误差带后不再出去”）。</li>
+<li><b>带宽</b>：一阶系统幅频下降到低频值的 0.707 倍对应的频率 <code>ω_b=1/T</code>。</li>
+</ul></div>
+<h3>3. 时间常数 T 的影响</h3>
+<ul>
+<li><code>T</code> 越大 → 响应<b>越慢</b>（上升慢、调节时间长、带宽窄），但不能说稳态误差越大（一阶单位负反馈对阶跃稳态误差为 0）。</li>
+<li><code>T</code> 越小 → 响应越快、带宽越宽，同时也更容易通过高频噪声。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>一阶系统阶跃响应<b>没有超调</b>（超调量为 0），脉冲响应才是指数衰减。</li>
+<li>若传递函数写成 <code>4/(0.5s+2)</code>，要先化为 <code>2/(0.25s+1)</code> 再读 <code>T=0.25</code>。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（1 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-08" title="闭环极点位于左半平面越远，系统响应（ ）。">01</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（1）</option><option value="单选题">单选题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">1 题</span></div>
+<article class="q-card" id="q-S1-08" data-qid="S1-08" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第1套）· 第8题" data-href="basic/kp/b3-1.html#q-S1-08">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第8题</span></div>
+<div class="q-stem">闭环极点位于左半平面越远，系统响应（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">越不稳定</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">越慢</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">越快收敛</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">越震荡</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．越快收敛</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>闭环极点的位置决定响应分量的衰减快慢：响应中含 <code>e^(pt)</code> 形式的项（p 为闭环极点），<b>极点在左半平面且离虚轴越远（实部越负）</b>，e^(pt) 衰减越快、响应越快收敛到稳态，C 正确。以最熟悉的一阶系统 <code>Φ(s)=1/(Ts+1)</code> 为例：唯一极点 <code>p=−1/T</code>，T 越小，极点离虚轴越远，e^(−t/T) 衰减越快，调节时间 <code>ts≈3T~4T</code> 越短。左半平面极点都对应稳定系统，不会“越不稳定”；远离虚轴也不会“越慢”或“越振荡”（振荡由极点的虚部大小决定，而不是由离虚轴的距离决定）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>一阶系统：极点 <code>p=−1/T</code>，<code>T</code> 越小 → 极点离虚轴越远 → <code>e^(−t/T)</code> 衰减越快 → <code>ts</code> 越短。一般化：极点实部 <code>−ζωn</code> 绝对值越大 → 衰减越快 → 调节时间越短。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b3-1" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b2-4.html"><span class="dir">← 上一个知识点</span><span class="title">b2-4 闭环传递函数与特征方程</span></a>
+<a class="pager-link next" href="b3-2.html"><span class="dir">下一个知识点 →</span><span class="title">b3-2 二阶系统标准形式与阻尼状态</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a5-1 频率特性与 Nyquist 图（拔高） · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link active" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a5-1 频率特性与 Nyquist 图（拔高）">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第5章 · 频域分析法 / 知识点 11</div>
+<h1>a5-1 · 频率特性与 Nyquist 图（拔高）</h1>
+<div class="meta-row"><span class="tag">第5章 · 频域分析法</span><span class="tag">4 题</span><span class="tag">单选 3 · 多选 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">怎样由传递函数写 G(jω) 并求幅频、相频、实频、虚频？Nyquist 曲线的起点、终点、与实轴交点的规律是什么？如何快速画出典型系统的 Nyquist 草图？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">拔高题会直接给 G(s) 让你写 G(jω) 或求 A(ω)、φ(ω)、U(ω)、V(ω)，也会考 Nyquist 图起点、终点以及与负实轴交点的判断。</p>
+<h3>1. 由 G(s) 到 G(jω)：三条路</h3>
+<div class="formula-card"><div class="fc-title">G(jω)=G(s)|_(s=jω)</div><ul>
+<li><b>幅相形式</b>：<code>A(ω)=|G(jω)|</code>，<code>φ(ω)=∠G(jω)</code>，<code>G(jω)=A(ω)e^(jφ(ω))</code>。</li>
+<li><b>实虚形式</b>：把分母实数化，<code>G(jω)=U(ω)+jV(ω)</code>；<code>A=√(U²+V²)</code>，<code>φ=atan2(V,U)</code>。</li>
+<li><b>典型例</b>：<code>G(s)=1/(Ts+1)</code> → <code>G(jω)=1/(1+jωT)=(1−jωT)/(1+ω²T²)</code>，<code>U=1/(1+ω²T²)</code>，<code>V=−ωT/(1+ω²T²)</code>；<code>A=1/√(1+ω²T²)</code>，<code>φ=−arctan(ωT)</code>。Nyquist 曲线是<b>下半平面</b>的一个半圆（圆心 (1/2,0)，半径 1/2）。</li>
+<li><b>例</b>：<code>G(s)=10/[(s+1)(s+2)]</code> → <code>G(jω)=10/[(2−ω²)+j3ω]</code>；<code>ω=0</code>：U=5，V=0，A=5，φ=0°；<code>ω→∞</code>：A→0，φ→−180°。</li>
+</ul></div>
+<h3>2. Nyquist 图的起点与终点（开环 G(jω)H(jω)）</h3>
+<div class="formula-card"><div class="fc-title">看型别 v 与阶数差 n−m</div><ul>
+<li><b>起点 ω→0⁺</b>：<code>A(0)=K/（分母各因子在 ω=0 的值）</code>（0 型）；相角 = 0°（0 型）、−90°（I 型）、−180°（II 型）、−270°（III 型）。0 型起点在实轴上 <code>(K, j0)</code>；含积分环节的起点在无穷远。</li>
+<li><b>终点 ω→∞</b>：一般 <code>A→0</code>，相角趋于 <code>−(n−m)×90°</code>；若 n=m，终点在实轴上有限值；若 G 含纯延迟，幅值仍趋于 0 但相角趋于 −∞。</li>
+<li><b>与负实轴交点</b>：令 <code>φ(ω)=−180°</code>（或 V=0 且 U&lt;0）解出 <code>ω_g</code>，交点坐标为 <code>(−|G(jω_g)|, j0)</code>。</li>
+<li><b>例</b>：<code>G=K/[s(s+1)(s+2)]</code>：起点 ω→0，A→∞，φ→−90°（沿虚轴负半轴下来）；终点 A→0，φ→−270°（沿正虚轴方向趋近原点）。与负实轴交点满足 <code>atanω+atan(ω/2)=90° → ω=√2</code>，<code>|G(j√2)|=K/(√2·√3·√6)=K/6</code>，交点 <code>(−K/6, j0)</code>；临界 <code>K=6</code> 时曲线过 (−1,j0)。</li>
+<li><b>例</b>：<code>G=K/[s(Ts+1)]</code>（I 型）：<code>φ=−90°−atan(ωT)</code> 从 −90° 到 −180°，曲线位于第三象限，不与负实轴相交（只无限趋近原点）；<code>A=K/(ω√(1+ω²T²))</code> 单调减小。</li>
+</ul></div>
+<h3>3. 频率特性的几个概念辨析</h3>
+<ul>
+<li>频率特性是系统对<b>正弦输入</b>的<b>稳态</b>响应特性，输出与输入同频；只由系统结构和参数决定，与输入幅值无关（线性系统）。</li>
+<li>频率特性是传递函数令 <code>s=jω</code> 的结果，两者一一对应（对线性定常系统）；但频率特性只描述正弦稳态，不直接给出时域瞬态响应。</li>
+<li>Nyquist 图的横、纵坐标是 <code>U(ω)</code>、<code>V(ω)</code>，不是 ω 与 A(ω)；Bode 图横坐标才是对数频率 <code>lgω</code>。</li>
+<li>由 Nyquist 曲线<u>不能</u>直接读出时域超调量、调节时间；但可由曲线与 (−1,j0) 的位置关系判断闭环稳定性与稳定裕度。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>惯性环节 <code>1/(1+jωT)</code> 的 Nyquist 图在下半平面（相角为负，滞后），不是上半平面。</li>
+<li>起点相角由积分环节个数决定：v=1 → −90°，v=2 → −180°；终点相角按 <code>−(n−m)×90°</code> 算。</li>
+<li>求与负实轴交点时要确认交点在 (−∞, 0) 段上，交点幅值是以 (−1,j0) 为稳定边界的临界增益的倒数关系。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（4 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-21" title="频率特性的定义是：线性定常系统在（）作用下，稳态输出与输入的复数比">01</a> <a href="#q-L1-22" title="开环频率特性G(jω)，幅值A(ω)表示（）">02</a> <a href="#q-L2-08" title="关于奈奎斯特图（极坐标图）描述正确的是（）">03</a> <a href="#q-M1-35" title="开环 G(s)=12(s+2)(s+3)，ω→0+ 时，奈奎斯特曲线起点幅值为（">04</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（4）</option><option value="单选题">单选题（3）</option><option value="多选题">多选题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">4 题</span></div>
+<article class="q-card" id="q-L1-21" data-qid="L1-21" data-type="单选题" data-answer="C" data-col="advanced" data-src="低难度 · 单项选择 第21题" data-href="advanced/kp/a5-1.html#q-L1-21">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第21题</span></div>
+<div class="q-stem">频率特性的定义是：线性定常系统在（）作用下，稳态输出与输入的复数比</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">阶跃信号</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">斜坡信号</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">正弦信号</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">脉冲信号</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．正弦信号</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>频率特性是线性定常系统在<b>正弦信号</b>作用下，<b>稳态输出与输入的复数比</b>（随频率变化），C 正确。阶跃、斜坡、脉冲都是非正弦的时域典型信号，其响应不由频率特性直接定义。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>r=A sinωt</code> → 稳态 <code>c=A|G(jω)|sin(ωt+φ)</code>；<code>G(jω)=G(s)|<sub>s=jω</sub></code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-22" data-qid="L1-22" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第22题" data-href="advanced/kp/a5-1.html#q-L1-22">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第22题</span></div>
+<div class="q-stem">开环频率特性<span class="m">G(jω)</span>，幅值<span class="m">A(ω)</span>表示（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">输出与输入正弦信号相位差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">输出与输入正弦信号幅值之比</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统阻尼大小</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．输出与输入正弦信号幅值之比</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>开环频率特性 <code>G(jω)</code> 的幅值 <code>A(ω)=|G(jω)|</code> 表示<b>稳态输出与输入正弦信号的幅值之比</b>，B 正确。相位差由相频 <code>φ(ω)</code> 表示（A 错）；C 稳态误差、D 阻尼大小都不是 A(ω) 的含义。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>A(ω)=|G(jω)|</code>，<code>φ(ω)=∠G(jω)</code>，<code>G(jω)=A(ω)e^(jφ(ω))</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-08" data-qid="L2-08" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="低难度 · 多项选择 第8题" data-href="advanced/kp/a5-1.html#q-L2-08">
+<div class="q-head"><span class="q-no">03</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第8题</span></div>
+<div class="q-stem">关于奈奎斯特图（极坐标图）描述正确的是（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">以<span class="m">ω</span>为参变量，幅值为模，相角为辐角</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">最小相位系统可以由奈奎斯特图判断稳定性</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">横坐标实部、纵坐标虚部</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">可以直接读出时域超调量</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．以ω为参变量，幅值为模，相角为辐角；B．最小相位系统可以由奈奎斯特图判断稳定性；C．横坐标实部、纵坐标虚部</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>Nyquist 图以 ω 为参变量，幅值为模、相角为辐角（A 对）；横坐标实部 U(ω)、纵坐标虚部 V(ω)（C 对）；对最小相位（开环稳定）系统可由 Nyquist 图与 (−1,j0) 的关系判断闭环稳定性（B 对）。D 时域超调量不能从 Nyquist 图直接读出。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G(jω)=U(ω)+jV(ω)</code>；<code>A=√(U²+V²)</code>，<code>φ=arctan(V/U)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-35" data-qid="M1-35" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第35题" data-href="advanced/kp/a5-1.html#q-M1-35">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第35题</span></div>
+<div class="q-stem">开环 G(s)=<span class="frac"><span class="fn">12</span><span class="fd">(s+2)(s+3)</span></span>，ω→0+ 时，奈奎斯特曲线起点幅值为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">2</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">12</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">6</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">∞</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．2</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(s)=12/[(s+2)(s+3)]</code> 是 0 型系统，令 <code>s=jω</code>、<code>ω→0⁺</code>：<code>G(j0)=12/(2×3)=2</code>，相角 0°，Nyquist 曲线起点在正实轴 <code>(2, j0)</code>，幅值为 2，A 正确。B 12 是分子；C 6 是只除了一个常数因子；D ∞ 是含积分环节系统的起点特征。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：起点 <code>ω→0</code>，<code>G(j0)=K/(∏T<sub>i</sub>)</code>（尾 1 形式）；这里 <code>12/(2×3)=2</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a5-1" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a4-2.html"><span class="dir">← 上一个知识点</span><span class="title">a4-2 根轨迹绘制法则与参数计算</span></a>
+<a class="pager-link next" href="a5-2.html"><span class="dir">下一个知识点 →</span><span class="title">a5-2 典型环节的频率特性与计算</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

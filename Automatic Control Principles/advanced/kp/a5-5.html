@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a5-5 Nyquist 稳定判据与最小相位系统（拔高） · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link active" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a5-5 Nyquist 稳定判据与最小相位系统（拔高）">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第5章 · 频域分析法 / 知识点 15</div>
+<h1>a5-5 · Nyquist 稳定判据与最小相位系统（拔高）</h1>
+<div class="meta-row"><span class="tag">第5章 · 频域分析法</span><span class="tag">2 题</span><span class="tag">单选 2</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">Z=P−2N 中 Z、P、N 各代表什么？开环不稳定系统怎样用 Nyquist 判据判断闭环稳定性？最小相位系统与非最小相位系统的根本区别是什么？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">Nyquist 判据的拔高考查点：含开环右极点（P&gt;0）时不能用“包围即不稳定”的简化结论；要会用 Z=P−2N 计算；还要能区分最小相位与非最小相位系统。</p>
+<h3>1. Nyquist 稳定判据（穿越计数形式）</h3>
+<div class="formula-card"><div class="fc-title">Z = P − 2N</div><ul>
+<li><b>Z</b>：闭环系统在 s 右半平面的极点数；<b>Z=0 表示闭环稳定</b>，Z&gt;0 表示不稳定且有 Z 个右半平面闭环极点。</li>
+<li><b>P</b>：<b>开环</b>传递函数 <code>G(s)H(s)</code> 在 s 右半平面的极点数（开环不稳定极点个数）。</li>
+<li><b>N</b>：ω 从 0 到 +∞ 时，开环 Nyquist 曲线在实轴 <code>(−∞, −1)</code> 段上的<b>正穿越次数减负穿越次数</b>。<br>正穿越：曲线<b>由上向下</b>穿过该段（相角增加方向）；负穿越：由下向上穿过。曲线从该段上出发（起于 (−∞,−1)）或终止于该段算半个穿越。</li>
+<li>判据的另一表述：令 ω 从 −∞ 到 +∞ 的完整 Nyquist 曲线（含镜像）包围 (−1,j0) 点的圈数为 <code>N_enc</code>（逆时针为正），则 <code>Z=P−2N_enc</code>；两种表述等价，做题按题目采用的约定。</li>
+</ul></div>
+<h3>2. 各种情形的结论</h3>
+<ul>
+<li><b>开环稳定 P=0</b>：<code>Z=−2N</code> → 曲线不穿越（不包围）(−1,j0) → Z=0 → 闭环稳定；有穿越（包围）→ N≠0 → Z&gt;0 → 不稳定。</li>
+<li><b>开环不稳定 P&gt;0</b>：此时允许曲线包围 (−1,j0)，只要包围方向与次数满足 <code>N=P/2</code>，仍可得 Z=0 → 闭环稳定（“用反馈镇定不稳定对象”）。所以“Nyquist 曲线包围 (−1,j0) 就一定不稳定”是错的，必须看 P。</li>
+<li><b>临界情况</b>：曲线穿过 (−1,j0) 点，或 N 取半整数边界 → 闭环有纯虚根 → 临界稳定。</li>
+<li><b>γ、h 判据的适用范围</b>：<code>γ&gt;0 且 h&gt;1 ⇔ 稳定</code>只对开环稳定的最小相位系统成立；对 P&gt;0 的系统不能用这个简化结论。</li>
+</ul>
+<h3>3. 最小相位系统与非最小相位系统</h3>
+<div class="formula-card"><div class="fc-title">定义与判别</div><ul>
+<li><b>最小相位系统</b>：传递函数在 s 右半平面<b>既无极点也无零点</b>，且不含纯延迟环节 <code>e^(−τs)</code>（全部零、极点位于左半平面或原点）。</li>
+<li><b>非最小相位系统</b>：在右半 s 平面有零点（或极点），或者含纯延迟环节。例如 <code>G(s)=(1−s)/(1+s)</code>、<code>G(s)=1/(s−1)</code>、<code>G=e^(−τs)/(s+1)</code> 都是非最小相位系统。</li>
+<li><b>最小相位系统的性质</b>：① 相同幅频特性下，其相频滞后最小（相角变化范围最小）；② 幅频特性与相频特性<b>唯一对应</b>，知道幅频即可求出相频，可由 Bode 幅频图唯一确定传递函数；③ 低频段斜率直接反映型别；④ Nyquist 判据可简化。</li>
+<li><b>非最小相位系统的特点</b>：幅频相同而相频不同（相频滞后更大），不能仅由幅频确定传递函数；右半平面零点使阶跃响应出现反向起始（下冲）或超调增大，控制更难；纯延迟环节幅值为 1、相角 <code>−ωτ</code> 随频率无限滞后，严重消耗相角裕度。</li>
+<li>右半平面零点对根轨迹的“吸引”是反向的（把根轨迹往右拉），不利于稳定性。</li>
+</ul></div>
+<h3>4. 典型判断示例</h3>
+<ol class="step-list">
+<li><code>G(s)=10/［s(s+1)(s+2)］</code>（P=0）：前面求得与负实轴交点 <code>(−K/6, j0)</code>，K=10 时交点实部 −10/6≈−1.67&lt;−1，Nyquist 曲线包围 (−1,j0)（有两次穿越？在 (−∞,−1) 段上由下向上穿过一次），N=−1 → Z=0−2(−1)=2 → 有 2 个右半平面闭环极点 → 不稳定，与劳斯表（K&lt;6 稳定）一致。</li>
+<li><code>G(s)=(s+3)/［s(s−1)］</code> 类（P=1）：按 Z=P−2N 计算，若 N=0.5 → Z=0 → 闭环稳定，说明开环不稳定≠闭环不稳定。</li>
+<li>判断最小相位：<code>G₁=(s+2)/(s+1)</code> 是；<code>G₂=(2−s)/(s+1)</code> 不是（右零点）；<code>G₃=e^(−0.5s)/(s+1)</code> 不是（右半平面无零极点，但含有纯延迟 <code>e^(−0.5s)</code>，属于非最小相位环节）。</li>
+</ol>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>P 是<b>开环</b>右半平面极点数，不是闭环；Z 才是闭环右半平面极点数。</li>
+<li>半穿越要按题目约定计 0.5；曲线过 (−1,j0) 是临界，不能算稳定。</li>
+<li>“传递函数在右半平面有零点”属于非最小相位系统，相位滞后比同幅频的最小相位系统大。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（2 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-28" title="奈奎斯特稳定判据，Z=P−2N，Z=0代表（）">01</a> <a href="#q-L1-37" title="最小相位系统指（）">02</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（2）</option><option value="单选题">单选题（2）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">2 题</span></div>
+<article class="q-card" id="q-L1-28" data-qid="L1-28" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第28题" data-href="advanced/kp/a5-5.html#q-L1-28">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第28题</span></div>
+<div class="q-stem">奈奎斯特稳定判据，<span class="m">Z=P−2N</span>，<span class="m">Z=0</span>代表（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">闭环系统稳定</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">闭环系统不稳定</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">临界稳定</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">无法判断</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．闭环系统稳定</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>Nyquist 判据 <code>Z=P−2N</code> 中 Z 是闭环系统在 s 右半平面的极点数。<b>Z=0 表示闭环没有右半平面极点，闭环系统稳定</b>，A 正确。Z&gt;0 才是不稳定；临界稳定对应曲线过 (−1,j0) 的边界情形。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Z=P−2N</code>：P 开环右极点个数，N 正负穿越次数之差；Z=0 ⇔ 闭环稳定。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-37" data-qid="L1-37" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第37题" data-href="advanced/kp/a5-5.html#q-L1-37">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第37题</span></div>
+<div class="q-stem">最小相位系统指（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">所有开环零点、极点都在s左半平面</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">所有闭环零点极点在左半平面</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统相角最小</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">稳态误差为0的系统</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．所有开环零点、极点都在s左半平面</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>最小相位系统是指传递函数在 s 右半平面既无零点也无极点（所有开环零极点都在左半平面或原点，且无纯延迟）的系统，A 正确。B 说的是闭环；C“相角最小”是它的性质（同幅频下相角滞后最小），不是定义；D 稳态误差为 0 与最小相位无关。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>最小相位：右半平面无零点、无极点，无延迟；幅频与相频一一对应。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a5-5" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a5-4.html"><span class="dir">← 上一个知识点</span><span class="title">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="pager-link next" href="a5-6.html"><span class="dir">下一个知识点 →</span><span class="title">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

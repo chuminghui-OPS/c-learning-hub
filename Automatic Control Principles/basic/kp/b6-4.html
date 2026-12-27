@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b6-4 PID 控制器的比例、积分、微分作用 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link active" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b6-4 PID 控制器的比例、积分、微分作用">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第6章 · 线性系统的校正方法 / 知识点 24</div>
+<h1>b6-4 · PID 控制器的比例、积分、微分作用</h1>
+<div class="meta-row"><span class="tag">第6章 · 线性系统的校正方法</span><span class="tag">13 题</span><span class="tag">单选 7 · 多选 3 · 判断 3</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">P、I、D 各代表什么？比例、积分、微分作用分别对稳态误差和动态性能有什么影响？Kp、Ti 改变时有什么效果？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">PID 是工程上使用最广的控制器，模拟卷几乎每年都考“P/I/D 的作用与含义”，把三条作用和三条副作用记牢。</p>
+<h3>1. PID 控制器的表达式与字母含义</h3>
+<div class="formula-card"><div class="fc-title">连续形式（偏差 e=r−c）</div><ul>
+<li><code>u(t) = K_p e(t) + K_p/T_i ∫e(t)dt + K_p T_d · de(t)/dt</code>，传递函数 <code>G_c(s)=K_p［1+1/(T_i s)+T_d s］</code>。</li>
+<li><b>P</b>：比例（Proportional），<code>K_p</code> 比例增益；<b>I</b>：积分（Integral），<code>T_i</code> 积分时间常数；<b>D</b>：微分（Derivative），<code>T_d</code> 微分时间常数。</li>
+<li>单独作用：P 控制器 <code>K_p</code>；I 控制器 <code>K_p/(T_i s)</code>（等同于积分环节）；PI 控制器相当于滞后校正；PD 控制器相当于超前校正（提供超前相位、改善动态）。</li>
+</ul></div>
+<h3>2. 各作用对性能的影响（核心结论）</h3>
+<div class="formula-card"><div class="fc-title">P / I / D 的作用清单</div><ul>
+<li><b>比例作用 P</b>：输出与偏差成比例，偏差一出现立即响应。增大 <code>K_p</code>：响应加快、减小稳态误差（<b>但不能完全消除</b>，0 型系统阶跃误差由 1/(1+Kp) 变小而不为 0）；同时使超调增大、稳定性下降，<code>K_p</code> 过大会导致振荡甚至不稳定。降低 <code>K_p</code> 则稳态误差增大、系统迟钝。</li>
+<li><b>积分作用 I</b>：对偏差进行累积（积分），只要偏差不为 0 积分就继续变化，直到偏差为 0。作用：<b>消除稳态误差</b>（把系统型别提高 1 阶）；副作用：引入 −90° 相位滞后，<b>使超调增大、稳定性变差、调节时间变长</b>（积分作用会使系统更易振荡）。</li>
+<li><b>微分作用 D</b>：输出与偏差的变化率（导数）成正比，能反映偏差变化的趋势（“预测”偏差），在偏差还没变得很大之前就给出纠正作用。作用：提供超前相位与阻尼，<b>改善动态特性</b>（减小超调、抑制振荡、缩短调节时间、提高稳定裕度）；缺点：放大高频噪声，对稳态无作用，不能单独使用。</li>
+<li><b>积分时间 Ti 的影响</b>：<code>T_i</code> 越大 → 积分时间越长、积分速度越慢 → <b>积分作用越弱</b>；<code>T_i</code> 越小 → 积分作用越强（但超调与振荡加剧）。比例作用强弱只由 Kp 决定，微分强弱由 Td 决定，Ti 不改变它们。</li>
+<li><b>增大 Kp 的效果</b>：减小稳态误差，但可能降低稳定性；它不能改善相位裕度，也不能消除稳态误差（只能减小）。</li>
+</ul></div>
+<h3>3. 组合规律一句话总结</h3>
+<ul>
+<li>“比例减小误差，积分消除误差，微分改善动态”。</li>
+<li>积分作用能减小/消除稳态误差，但会<b>增大超调</b>，降低相对稳定性。</li>
+<li>微分作用能预测误差变化趋势、提供阻尼，用于改善动态性能；但会放大高频干扰。</li>
+<li>PID 三作用配合：P 保证响应速度，I 保证稳态精度，D 保证平稳性。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>“积分环节会增大系统稳态误差”是<b>错误</b>的（积分减小/消除稳态误差，代价是动态变差）。</li>
+<li>“增大 Kp 能消除稳态误差”“增大 Kp 能改善相位裕度”都错误。</li>
+<li>Ti 越大积分作用越<b>弱</b>，不是越强。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（13 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-07" title="PI控制器相当于（ ）校正。">01</a> <a href="#q-S1-09" title="PID控制器中，I代表（ ）。">02</a> <a href="#q-S1-33" title="PID控制器的作用包括（ ）。">03</a> <a href="#q-S2-02" title="积分控制（I）的作用是（ ）。">04</a> <a href="#q-S2-10" title="PID控制器中，D代表（ ）。">05</a> <a href="#q-S2-18" title="PID控制器中增大积分时间Ti的效果是（ ）。">06</a> <a href="#q-S2-20" title="PID控制器中，P代表（ ）。">07</a> <a href="#q-S2-34" title="PID控制器的作用包括（ ）。">08</a> <a href="#q-S2-43" title="PID控制器中微分项能预测误差变化趋势，改善动态性能。（ ）">09</a> <a href="#q-S3-28" title="增大比例增益Kp的效果是（ ）。">10</a> <a href="#q-S3-34" title="PID控制器的作用包括（ ）。">11</a> <a href="#q-S3-43" title="PID控制器中积分环节会增大系统稳态误差。（ ）">12</a> <a href="#q-S3-50" title="积分控制器（I）可以消除系统稳态误差。（ ）">13</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（13）</option><option value="单选题">单选题（7）</option><option value="多选题">多选题（3）</option><option value="判断题">判断题（3）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">13 题</span></div>
+<article class="q-card" id="q-S1-07" data-qid="S1-07" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第1套）· 第7题" data-href="basic/kp/b6-4.html#q-S1-07">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第7题</span></div>
+<div class="q-stem">PI控制器相当于（  ）校正。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">比例</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">超前</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">滞后</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">超前滞后</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．滞后</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>PI 控制器 <code>G<sub>c</sub>(s)=Kp(1+1/(Ti s))=Kp(Ti s+1)/(Ti s)</code>，含一个积分环节和一个零点，相频呈滞后特性，相当于<b>滞后校正</b>，C 正确。PD 控制器才相当于超前校正（B 错）；比例校正是纯增益（A 错）；PI 不是滞后-超前校正（D 错）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>PI: Kp(1+1/(Ti s))</code> ≈ 滞后校正；<code>PD: Kp(1+Td s)</code> ≈ 超前校正。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-09" data-qid="S1-09" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第1套）· 第9题" data-href="basic/kp/b6-4.html#q-S1-09">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第9题</span></div>
+<div class="q-stem">PID控制器中，I代表（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">微分</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">比例</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">积分</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">预测</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．积分</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>PID 中 P=Proportional 比例、I=Integral 积分、D=Derivative 微分，所以 I 代表积分，C 正确。微分是 D（A 错）；比例是 P（B 错）；“预测”是微分作用具有的物理意义，不是字母 I 的含义（D 错）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G<sub>c</sub>(s)=Kp(1+1/(Ti s)+Td s)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-33" data-qid="S1-33" data-type="多选题" data-answer="ABCD" data-col="basic" data-src="模拟试卷（第1套）· 第33题" data-href="basic/kp/b6-4.html#q-S1-33">
+<div class="q-head"><span class="q-no">03</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第33题</span></div>
+<div class="q-stem">PID控制器的作用包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">比例作用减小稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">积分作用消除稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">微分作用改善动态特性</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">积分作用增大超调</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．比例作用减小稳态误差；B．积分作用消除稳态误差；C．微分作用改善动态特性；D．积分作用增大超调</span></div>
+<div class="q-note">原卷答案 ABC。积分作用在消除稳态误差的同时会引入滞后、增大超调，这是教材与 PID 参数整定的基本结论，D 也正确，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>A：比例作用增大 Kp 能减小（但不消除）稳态误差，正确；B：积分作用积累偏差直到偏差为零，<b>能消除稳态误差</b>（把系统型别提高一阶），正确；C：微分作用反映偏差变化趋势，提供超前与阻尼，<b>改善动态特性</b>，正确；D：积分作用引入 −90° 相移，使相位滞后，<b>会使超调增大</b>、调节时间变长，正确。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G<sub>c</sub>(s)=Kp(1+1/(Ti s)+Td s)</code>：P 减小误差、I 消除误差、D 改善动态。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-02" data-qid="S2-02" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第2套）· 第2题" data-href="basic/kp/b6-4.html#q-S2-02">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第2题</span></div>
+<div class="q-stem">积分控制（I）的作用是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">加快响应速度</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">增大超调量</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">减小系统阶次</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">消除稳态误差</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．消除稳态误差</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>积分控制 I 对偏差进行累积，只要偏差不为零积分就继续变化，直到偏差被压到零，所以其核心作用是<b>消除稳态误差</b>（将系统型别提高一阶），D 正确。A 加快响应主要是比例/微分；B 增大超调是积分的副作用而不是“作用”；C 积分不会减小系统阶次。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G<sub>I</sub>(s)=Kp/(Ti s)</code>；I 使型别 v 加 1，误差消除，但带来 −90° 相移、超调增大。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-10" data-qid="S2-10" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第10题" data-href="basic/kp/b6-4.html#q-S2-10">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第10题</span></div>
+<div class="q-stem">PID控制器中，D代表（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">微分</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">预测</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">积分</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">比例</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．微分</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>PID 中 D=Derivative，代表<b>微分</b>作用，它按偏差的变化率（导数）产生控制作用，能预测偏差趋势、改善动态特性，A 正确。B “预测”是其作用描述而不是字母含义；C 积分是 I；D 比例是 P。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Gc(s)=Kp(1+1/(Ti s)+Td s)</code>，微分项为 <code>Kp·Td·s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-18" data-qid="S2-18" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第18题" data-href="basic/kp/b6-4.html#q-S2-18">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第18题</span></div>
+<div class="q-stem">PID控制器中增大积分时间T<sub>i</sub>的效果是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">积分作用减弱</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">比例作用增强</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">积分作用增强</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">微分作用增强</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．积分作用减弱</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>PI 中积分项为 <code>Kp/(Ti s)</code>，<code>Ti</code> 是积分时间常数：<code>Ti</code> 越大，积分速度越慢、累积越慢，<b>积分作用越弱</b>，A 正确。比例作用强弱由 Kp 决定，不随 Ti 变（B 错）；C、D 与 Ti 越大相反/无关。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>u(t)=Kp[e(t)+(1/Ti)∫e dt]</code>：Ti↑ → 积分弱；Ti↓ → 积分强、超调大。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-20" data-qid="S2-20" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第20题" data-href="basic/kp/b6-4.html#q-S2-20">
+<div class="q-head"><span class="q-no">07</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第20题</span></div>
+<div class="q-stem">PID控制器中，P代表（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">比例</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">微分</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">预测</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">积分</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．比例</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>PID 中 P=Proportional，代表<b>比例</b>作用：控制作用与偏差成正比 <code>u=Kp·e(t)</code>，A 正确。微分是 D，积分是 I，“预测”是微分作用的物理意义。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>P: u(t)=Kp e(t)</code>，传递函数 <code>Kp</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-34" data-qid="S2-34" data-type="多选题" data-answer="ABCD" data-col="basic" data-src="模拟试卷（第2套）· 第34题" data-href="basic/kp/b6-4.html#q-S2-34">
+<div class="q-head"><span class="q-no">08</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第34题</span></div>
+<div class="q-stem">PID控制器的作用包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">比例作用减小稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">积分作用消除稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">微分作用改善动态特性</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">积分作用增大超调</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．比例作用减小稳态误差；B．积分作用消除稳态误差；C．微分作用改善动态特性；D．积分作用增大超调</span></div>
+<div class="q-note">原卷答案 ABC。积分作用在消除稳态误差的同时会引入滞后、使超调增大，D 也是 PID 各作用的正确描述，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>A：比例作用减小稳态误差（不能消除），正确；B：积分作用累积偏差、消除稳态误差（提高型别），正确；C：微分作用按变化率给出超前校正、改善动态特性，正确；D：积分作用引入 −90° 相移，使相位裕度下降、超调增大，正确。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>P 减小误差；I 消除误差、增大超调；D 改善动态、放大噪声。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-43" data-qid="S2-43" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第43题" data-href="basic/kp/b6-4.html#q-S2-43">
+<div class="q-head"><span class="q-no">09</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第43题</span></div>
+<div class="q-stem">PID控制器中微分项能预测误差变化趋势，改善动态性能。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。微分作用输出与偏差的变化率成正比，能反映偏差变化的趋势（提前“预测”），相当于给系统加入阻尼与超前相移，可减小超调、抑制振荡、<b>改善动态性能</b>。但微分放大高频噪声且对稳态无作用。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>D: u=Kp·Td·de(t)/dt</code>，传递函数 <code>Kp·Td·s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-28" data-qid="S3-28" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第28题" data-href="basic/kp/b6-4.html#q-S3-28">
+<div class="q-head"><span class="q-no">10</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第28题</span></div>
+<div class="q-stem">增大比例增益K<sub>p</sub>的效果是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">增大稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">减小稳态误差，但可能降低稳定性</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">改善相位裕量</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">消除稳态误差</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．减小稳态误差，但可能降低稳定性</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>增大比例增益 Kp 能减小（但不能消除）稳态误差，同时会使超调增大、稳定裕度下降，<b>可能降低稳定性</b>，B 正确。A 方向相反（应减小）；C 增大 Kp 一般使相角裕度减小而非改善；D 比例作用不能“消除”稳态误差，只有积分才能消除。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：<code>e<sub>ss</sub>=1/(1+Kp)</code> → Kp↑ 误差↓ 但不为 0；Kp 过大会使系统振荡甚至不稳定。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-34" data-qid="S3-34" data-type="多选题" data-answer="ABCD" data-col="basic" data-src="模拟试卷（第3套）· 第34题" data-href="basic/kp/b6-4.html#q-S3-34">
+<div class="q-head"><span class="q-no">11</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第34题</span></div>
+<div class="q-stem">PID控制器的作用包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">比例作用减小稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">积分作用消除稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">微分作用改善动态特性</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">积分作用增大超调</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．比例作用减小稳态误差；B．积分作用消除稳态误差；C．微分作用改善动态特性；D．积分作用增大超调</span></div>
+<div class="q-note">原卷答案 ABC。积分作用消除稳态误差的同时会使超调增大，D 也是正确描述，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>P 比例减小稳态误差（不消除）（A 对）；I 积分消除稳态误差（B 对）；D 微分改善动态特性（C 对）；I 积分引入滞后、使超调增大、调节时间变长（D 对）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>PID 三作用：P 快、I 准、D 稳；积分使超调增大。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-43" data-qid="S3-43" data-type="判断题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第43题" data-href="basic/kp/b6-4.html#q-S3-43">
+<div class="q-head"><span class="q-no">12</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第43题</span></div>
+<div class="q-stem">PID控制器中积分环节会增大系统稳态误差。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．错误</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>错误。积分作用对偏差累积，直到偏差为零，作用是<b>消除（减小）稳态误差</b>、提高系统型别；它的副作用是增大超调、降低稳定性，而不是增大稳态误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I：<code>Kp/(Ti s)</code>，型别 v 加 1，<code>e<sub>ss</sub></code> 减小或为 0；代价是相位滞后、超调增大。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-50" data-qid="S3-50" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第3套）· 第50题" data-href="basic/kp/b6-4.html#q-S3-50">
+<div class="q-head"><span class="q-no">13</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第50题</span></div>
+<div class="q-stem">积分控制器（I）可以消除系统稳态误差。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。积分控制 I 对偏差持续累积，只要偏差不为零积分作用就继续增大控制量，直到偏差为零，因此能<b>消除系统稳态误差</b>（把系统型别提高一阶）。代价是相位滞后、超调增大、可能降低稳定性。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G<sub>I</sub>(s)=Kp/(Ti s)</code>；I 作用：型别 +1 → 消除对应输入的稳态误差。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b6-4" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b6-3.html"><span class="dir">← 上一个知识点</span><span class="title">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="pager-link next" href="b6-5.html"><span class="dir">下一个知识点 →</span><span class="title">b6-5 反馈校正与复合控制</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

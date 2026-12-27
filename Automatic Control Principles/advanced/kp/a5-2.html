@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a5-2 典型环节的频率特性与计算 · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link active" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a5-2 典型环节的频率特性与计算">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第5章 · 频域分析法 / 知识点 12</div>
+<h1>a5-2 · 典型环节的频率特性与计算</h1>
+<div class="meta-row"><span class="tag">第5章 · 频域分析法</span><span class="tag">11 题</span><span class="tag">单选 7 · 多选 4</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">比例、积分、惯性、振荡、微分、延迟各环节的 A(ω)、φ(ω)、L(ω)、斜率、转折频率？由对数幅频图的折线怎样反推传递函数？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">这一节是频域题的计算零件库：给出传递函数求某频率下的幅值/分贝/相角，或给 Bode 图反求环节与参数。</p>
+<h3>1. 典型环节频域特性表（必背）</h3>
+<div class="formula-card"><div class="fc-title">A(ω)、φ(ω)、对数幅频 L(ω)</div><ul>
+<li><b>比例 K</b>：<code>A=K</code>，<code>φ=0°</code>，<code>L=20lgK</code>（水平线）。</li>
+<li><b>积分 1/s（或 K/s）</b>：<code>A=1/ω</code>（<code>K/ω</code>），<code>φ=−90°</code>，<code>L=−20lgω</code>（<code>20lgK−20lgω</code>），过 ω=1（或 ω=K）0 dB，<b>−20 dB/dec</b>。</li>
+<li><b>惯性 1/(Ts+1)</b>：<code>A=1/√(1+ω²T²)</code>，<code>φ=−arctan(ωT)</code>；转折频率 <code>ω=1/T</code>；低频 0 dB，高频 <b>−20 dB/dec</b>；转折处 −3 dB、−45°；实际曲线在转折处比渐近线低 3 dB。</li>
+<li><b>振荡 ωn²/(s²+2ζωn s+ωn²)</b>：<code>A=1/√［(1−ω²/ωn²)²+(2ζω/ωn)²］</code>，<code>φ=−arctan［(2ζω/ωn)/(1−ω²/ωn²)］</code>（ω&gt;ωn 时在 −90°~−180°）；转折频率 <code>ωn</code>；高频 <b>−40 dB/dec</b>；<code>A(ωn)=1/(2ζ)</code>，<code>φ(ωn)=−90°</code>；<code>ζ&lt;0.707</code> 有谐振峰。</li>
+<li><b>理想微分 s</b>：<code>A=ω</code>，<code>φ=+90°</code>，<b>+20 dB/dec</b>；<b>一阶微分 Ts+1</b>：<code>A=√(1+ω²T²)</code>，<code>φ=+arctan(ωT)</code>，转折 1/T，高频 +20 dB/dec。</li>
+<li><b>纯延迟 e^(−τs)</b>：<code>A=1</code>，<code>L=0 dB</code>，<code>φ=−ωτ</code>（rad）=−57.3ωτ（度），随 ω 线性下降；不影响幅频只影响相频。</li>
+</ul></div>
+<h3>2. 由 Bode 图（渐近线）反求传递函数</h3>
+<ol class="step-list">
+<li>看低频段斜率：<code>0 dB/dec → v=0</code>；−20 → v=1；−40 → v=2；−60 → v=3。</li>
+<li>求 K：把低频段直线延长至 <code>ω=1</code>，读高度 <code>L₁=20lgK</code>，<code>K=10^(L₁/20)</code>；或利用直线过某点 <code>(ω₀, L₀)</code>：<code>20lgK=L₀+20v·lgω₀</code>。</li>
+<li>从低频向高频找每个转折频率，看斜率“变化量”：变 −20 说明有一个惯性环节 <code>1/(T s+1)</code>（<code>T=1/ω_c</code>）；变 −40 说明振荡环节或两个同频惯性；变 +20 说明一阶微分 <code>Ts+1</code>；变 +40 说明二阶微分。</li>
+<li>若某转折处斜率变化 −40 且附近有尖峰（ζ&lt;0.5 时），则是振荡环节，再按峰高求 ζ。</li>
+<li>检验：把各环节相乘得到 <code>G(s)</code>，核对高频段总斜率 = <code>−20(n−m) dB/dec</code>。</li>
+</ol>
+<div class="formula-card"><div class="fc-title">反求示例</div><ul>
+<li>低频段水平，高度 <code>20lgK=20 dB</code> → K=10；第一个转折 <code>ω=2</code> 后斜率 −20 → 惯性 <code>T=0.5</code>；第二个转折 <code>ω=10</code> 后斜率 −40 → 再一个惯性 <code>T=0.1</code>。→ <code>G(s)=10/［(0.5s+1)(0.1s+1)］</code>。</li>
+<li>低频段斜率 −20 dB/dec，延长线过 <code>ω=1</code> 时 20 dB → K=10，v=1；转折 <code>ω=4</code> 后斜率 −40 → <code>G(s)=10/［s(0.25s+1)］</code>。</li>
+<li>惯性环节转折频率：<code>1/(4s+1)</code> → 0.25 rad/s；<code>1/(0.25s+1)</code> → 4 rad/s。</li>
+<li>转折处 <code>G=16/［s(0.5s+1)］</code>，<code>ω=2</code>：<code>|G|=16/(2×√2)=5.66</code>，<code>L=15 dB</code>；<code>ω→</code> 高频斜率 −40 dB/dec。</li>
+</ul></div>
+<h3>3. 某频率下的幅值与相角计算</h3>
+<div class="formula-card"><div class="fc-title">逐因式取模相乘、取角相加</div><ul>
+<li><code>G=6/［s(s+1)(0.5s+1)］</code>，求 ω=2：<code>|G|=6/［2×√5×√2］=6/6.32=0.949</code>，<code>L≈−0.46 dB</code>；<code>φ=−90°−atan2−atan1=−90°−63.4°−45°=−198.4°</code>。</li>
+<li><code>G=10/［s(s+1)(s+5)］</code>，求 ω=1：<code>|G|=10/(1×√2×√26)=10/7.21=1.387</code>，<code>L≈2.84 dB</code>。</li>
+<li><code>G=K/［s(s+1)(s+5)］</code>，求 <code>ω=√5</code> 时相角：<code>−90°−atan√5−atan(√5/5)=−90°−65.9°−24.1°=−180°</code>。</li>
+</ul></div>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li><code>L=20lgA</code>：A=0.707 对应 −3 dB；A=2 对应 +6 dB；A=10 对应 20 dB；不要写成 10lg。</li>
+<li>振荡环节高频斜率是 −40 dB/dec（二阶），惯性是 −20（一阶）。</li>
+<li>反求转折频率时 <code>T=1/ω</code>，不是 <code>T=ω</code>。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（11 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-24" title="惯性环节G(s)=1Ts+1，其对数幅频渐近线在ω≫1/T时斜率为（）">01</a> <a href="#q-L1-25" title="积分环节G(s)=1s，对数幅频特性斜率为（）">02</a> <a href="#q-L2-18" title="关于振荡环节G(s)=ωn2s2+2ζωns+ωn2，正确的（）">03</a> <a href="#q-M1-15" title="惯性环节 G(s)=14s+1，转折频率 ω=（）">04</a> <a href="#q-M1-16" title="惯性环节 G(s)=13s+1，ω=13 rad/s，幅值 A(ω)=（）">05</a> <a href="#q-M1-17" title="惯性环节 G(s)=13s+1，ω=13 rad/s，相角 φ(ω)=（）">06</a> <a href="#q-M1-33" title="伯德图惯性环节转折频率 ω=4 rad/s，传递函数为（）">07</a> <a href="#q-M2-06" title="惯性环节 G(s)=14s+1，ω=0.25 rad/s，频率特性计算正确（）">08</a> <a href="#q-M2-13" title="惯性环节 G(s)=1Ts+1，伯德图描述正确（）">09</a> <a href="#q-H1-40" title="G(s)=20s(0.5s+1)，ω=2 rad/s 时相角为（）">10</a> <a href="#q-H2-19" title="G(s)=25s(s+5)，ω=5 rad/s 时，正确的有（）">11</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（11）</option><option value="单选题">单选题（7）</option><option value="多选题">多选题（4）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">11 题</span></div>
+<article class="q-card" id="q-L1-24" data-qid="L1-24" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第24题" data-href="advanced/kp/a5-2.html#q-L1-24">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第24题</span></div>
+<div class="q-stem">惯性环节<span class="m">G(s)=<span class="frac"><span class="fn">1</span><span class="fd">Ts+1</span></span></span>，其对数幅频渐近线在<span class="m">ω≫1/T</span>时斜率为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">+20dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">-20dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">-40dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0dB/dec</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．-20dB/dec</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>惯性环节 <code>1/(Ts+1)</code> 的转折频率为 <code>1/T</code>：<code>ω≪1/T</code> 时 <code>L≈0 dB</code>（斜率为 0）；<code>ω≫1/T</code> 时 <code>L≈−20lg(ωT)</code>，频率每增大 10 倍，L 下降 20 dB，渐近线斜率为 <b>−20 dB/dec</b>，B 正确。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>A=1/√(1+ω²T²)</code>，<code>φ=−arctan(ωT)</code>；转折处 <code>L=−3 dB</code>、<code>φ=−45°</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-25" data-qid="L1-25" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第25题" data-href="advanced/kp/a5-2.html#q-L1-25">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第25题</span></div>
+<div class="q-stem">积分环节<span class="m">G(s)=<span class="frac"><span class="fn">1</span><span class="fd">s</span></span></span>，对数幅频特性斜率为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">-20dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">+20dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">-40dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0dB/dec</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．-20dB/dec</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>积分环节 <code>G=1/s</code>：<code>A(ω)=1/ω</code>，<code>L(ω)=−20lgω</code>，频率每增大 10 倍，L 下降 20 dB，斜率恒为 <b>−20 dB/dec</b>，A 正确。+20 dB/dec 是理想微分环节；−40 dB/dec 是二阶积分（或振荡环节高频段）；0 dB/dec 是比例环节。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>积分：<code>L=−20lgω</code>，过 <code>(1, 0 dB)</code>，<code>φ=−90°</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-18" data-qid="L2-18" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="低难度 · 多项选择 第18题" data-href="advanced/kp/a5-2.html#q-L2-18">
+<div class="q-head"><span class="q-no">03</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第18题</span></div>
+<div class="q-stem">关于振荡环节<span class="m">G(s)=<span class="frac"><span class="fn">ω<sub>n</sub><sup>2</sup></span><span class="fd">s<sup>2</sup>+2ζω<sub>n</sub>s+ω<sub>n</sub><sup>2</sup></span></span></span>，正确的（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot"><span class="m">ζ∈(0,1)</span>时存在谐振现象</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot"><span class="m">ζ≥1</span>无谐振峰值</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">对数幅频特性在谐振频率附近会凸起</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">属于一阶典型环节</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．ζ∈(0,1)时存在谐振现象；B．ζ≥1无谐振峰值；C．对数幅频特性在谐振频率附近会凸起</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>振荡环节 <code>ωn²/(s²+2ζωn s+ωn²)</code>：当 <code>0&lt;ζ&lt;1</code>（欠阻尼）时存在谐振现象（A 对）；<code>ζ≥1</code> 时幅频单调下降、无谐振峰值（B 对）；ζ 较小时谐振频率附近对数幅频曲线会凸起（C 对）。D 错误：振荡环节是<b>二阶</b>典型环节，不是一阶。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ωr=ωn√(1−2ζ²)</code>，<code>Mr=1/(2ζ√(1−ζ²))</code>（0&lt;ζ&lt;0.707）；<code>A(ωn)=1/(2ζ)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-15" data-qid="M1-15" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第15题" data-href="advanced/kp/a5-2.html#q-M1-15">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第15题</span></div>
+<div class="q-stem">惯性环节 G(s)=<span class="frac"><span class="fn">1</span><span class="fd">4s+1</span></span>，转折频率 ω=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">4 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.25 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1 rad/s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0.4 rad/s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.25 rad/s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>惯性环节 <code>G=1/(Ts+1)</code> 的转折频率 <code>ω=1/T</code>。这里 <code>4s+1</code> 的 <code>T=4</code>，所以 <code>ω=1/4=0.25 rad/s</code>，B 正确。A 4 rad/s 是 T 的数值（把 T 当成了转折频率）；C、D 是算错。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G=1/(Ts+1)</code>：转折频率 <code>ω=1/T</code>；<code>1/(4s+1)</code> → <code>ω=0.25 rad/s</code>；<code>1/(0.25s+1)</code> → <code>ω=4 rad/s</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-16" data-qid="M1-16" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第16题" data-href="advanced/kp/a5-2.html#q-M1-16">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第16题</span></div>
+<div class="q-stem">惯性环节 G(s)=<span class="frac"><span class="fn">1</span><span class="fd">3s+1</span></span>，ω=<span class="frac"><span class="fn">1</span><span class="fd">3</span></span>  rad/s，幅值 A(ω)=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1/√(2)</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">√(2)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1/2</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">2</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．1/√(2)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(jω)=1/(1+j3ω)</code>。当 <code>ω=1/3</code> 时 <code>ωT=3×(1/3)=1</code>，<code>A=1/√(1+1²)=1/√2≈0.707</code>，A 正确。B √2 是倒数；C 1/2 算错；D 2 不对。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>A(ω)=1/√(1+ω²T²)</code>；<code>ωT=1</code> → <code>A=1/√2</code>，<code>L≈−3 dB</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-17" data-qid="M1-17" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第17题" data-href="advanced/kp/a5-2.html#q-M1-17">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第17题</span></div>
+<div class="q-stem">惯性环节 G(s)=<span class="frac"><span class="fn">1</span><span class="fd">3s+1</span></span>，ω=<span class="frac"><span class="fn">1</span><span class="fd">3</span></span>  rad/s，相角 φ(ω)=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">-arctan1</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">-arctan(1/3)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">arctan1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">arctan3</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．-arctan1</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>φ(ω)=−arctan(ωT)</code>。当 <code>ω=1/3</code>、<code>T=3</code> 时 <code>ωT=1</code>，<code>φ=−arctan1=−45°</code>，A 正确。B 是 <code>−arctan(ωT)</code> 少乘了 T；C 符号错（惯性环节是相位滞后，应为负）；D 是 arctan(ωT) 的倒数形式，不对。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φ(ω)=−arctan(ωT)</code>；转折频率处 <code>φ=−45°</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-33" data-qid="M1-33" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第33题" data-href="advanced/kp/a5-2.html#q-M1-33">
+<div class="q-head"><span class="q-no">07</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第33题</span></div>
+<div class="q-stem">伯德图惯性环节转折频率 ω=4  rad/s，传递函数为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">G(s)=<span class="frac"><span class="fn">1</span><span class="fd">0.25s+1</span></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">G(s)=<span class="frac"><span class="fn">1</span><span class="fd">4s+1</span></span></span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">G(s)=<span class="frac"><span class="fn">1</span><span class="fd">s+4</span></span></span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">G(s)=<span class="frac"><span class="fn">1</span><span class="fd">s+0.25</span></span></span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．G(s)=10.25s+1</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>惯性环节 <code>G=1/(Ts+1)</code> 的转折频率 <code>ω=1/T</code>。已知转折频率 4 rad/s，则 <code>T=1/4=0.25</code>，故 <code>G(s)=1/(0.25s+1)</code>，A 正确。B 把 T 当作 4（其转折频率为 0.25）；C、D 不是标准尾 1 形式（且含增益变化）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>由转折频率求 T：<code>T=1/ω=1/4=0.25</code> → <code>G(s)=1/(0.25s+1)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-06" data-qid="M2-06" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第6题" data-href="advanced/kp/a5-2.html#q-M2-06">
+<div class="q-head"><span class="q-no">08</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第6题</span></div>
+<div class="q-stem">惯性环节 G(s)=<span class="frac"><span class="fn">1</span><span class="fd">4s+1</span></span>，ω=0.25  rad/s，频率特性计算正确（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">A(ω)=<span class="frac"><span class="fn">1</span><span class="fd">√(2)</span></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">φ(ω)=-arctan1</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">L(ω)≈-3  dB</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">属于振荡环节</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．A(ω)=1√(2)；B．φ(ω)=-arctan1；C．L(ω)≈-3  dB</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=1/(4s+1)</code>，<code>T=4</code>，<code>ω=0.25=1/T</code> 恰为转折频率：<code>ωT=1</code>，<code>A=1/√(1+1)=1/√2</code>（A 对）；<code>φ=−arctan(ωT)=−arctan1=−45°</code>（B 对）；<code>L=20lg(1/√2)≈−3 dB</code>（C 对）；它是<b>惯性环节</b>不是振荡环节（D 错）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>转折频率处：<code>A=1/√2</code>，<code>L=−3 dB</code>，<code>φ=−45°</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-13" data-qid="M2-13" data-type="多选题" data-answer="ABCD" data-col="advanced" data-src="中等难度 · 多项选择 第13题" data-href="advanced/kp/a5-2.html#q-M2-13">
+<div class="q-head"><span class="q-no">09</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第13题</span></div>
+<div class="q-stem">惯性环节 G(s)=<span class="frac"><span class="fn">1</span><span class="fd">Ts+1</span></span>，伯德图描述正确（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">转折频率ω=1/T</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">ω≫1/T渐近线斜率-20 dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">ω=1/T，幅值A=1/√(2)</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">ω=1/T，相角-45°</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．转折频率ω=1/T；B．ω≫1/T渐近线斜率-20 dB/dec；C．ω=1/T，幅值A=1/√(2)；D．ω=1/T，相角-45°</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>惯性环节 <code>1/(Ts+1)</code>：转折频率 <code>ω=1/T</code>（A 对）；<code>ω≫1/T</code> 高频渐近线斜率 −20 dB/dec（B 对）；<code>ω=1/T</code> 处 <code>ωT=1</code>，<code>A=1/√2</code>、<code>L=−3 dB</code>（C 对），<code>φ=−arctan1=−45°</code>（D 对）。答案 ABCD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>A=1/√(1+ω²T²)</code>，<code>φ=−arctan(ωT)</code>；低频 0 dB，高频 −20 dB/dec。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-40" data-qid="H1-40" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第40题" data-href="advanced/kp/a5-2.html#q-H1-40">
+<div class="q-head"><span class="q-no">10</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第40题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">20</span><span class="fd">s(0.5s+1)</span></span>，ω=2  rad/s 时相角为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">-90°</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">-135°</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">-180°</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">-45°</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．-135°</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=20/[s(0.5s+1)]</code> 由一个积分环节和一个惯性环节组成：<code>φ(ω)=−90°−arctan(0.5ω)</code>。ω=2 时 <code>0.5×2=1</code>，<code>arctan1=45°</code>，所以 <code>φ=−90°−45°=−135°</code>，B 正确。A −90° 是积分环节单独的相角；C −180° 是 0.5ω→∞ 时的极限；D −45° 只是惯性环节部分的滞后。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φ(2)=−90°−arctan(1)=−135°</code>；<code>A(2)=20/(2×√2)=7.07</code>，<code>L≈17 dB</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-19" data-qid="H2-19" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="高难度 · 多项选择 第19题" data-href="advanced/kp/a5-2.html#q-H2-19">
+<div class="q-head"><span class="q-no">11</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第19题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">25</span><span class="fd">s(s+5)</span></span>，ω=5  rad/s 时，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">|G(jω)|=0.707</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">L(ω)=-3  dB</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">φ(ω)=-135°</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">|G(jω)|=1</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．|G(jω)|=0.707；B．L(ω)=-3  dB；C．φ(ω)=-135°</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(jω)=25/[jω(jω+5)]</code>。ω=5：<code>|G|=25/(5×√(25+25))=25/(5×7.071)=0.707</code>（A 对、D 错）；<code>L=20lg0.707≈−3 dB</code>（B 对）；<code>φ=−90°−arctan(ω/5)=−90°−arctan1=−135°</code>（C 对）。注意 ω=5 恰是惯性环节时间常数 1/5=0.2 的转折频率。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G=5/[s(0.2s+1)]</code>；转折频率 <code>ω=5</code>；此处 <code>A=1/√2</code>，<code>L=−3 dB</code>，<code>φ=−135°</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a5-2" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a5-1.html"><span class="dir">← 上一个知识点</span><span class="title">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="pager-link next" href="a5-3.html"><span class="dir">下一个知识点 →</span><span class="title">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b6-2 相位超前校正 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link active" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b6-2 相位超前校正">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第6章 · 线性系统的校正方法 / 知识点 22</div>
+<h1>b6-2 · 相位超前校正</h1>
+<div class="meta-row"><span class="tag">第6章 · 线性系统的校正方法</span><span class="tag">4 题</span><span class="tag">单选 3 · 判断 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">超前校正网络的传递函数有什么特征？最大超前角 φm、频率 ωm 与分度系数 a、时间常数 T 之间怎样互求？它为什么能提高相角裕度？有什么代价？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">超前校正用零点“提前”给系统补上正相角，是提高相角裕度、改善动态性能最直接的手段。公式只有三组，务必记准。</p>
+<h3>1. 传递函数与零极点位置</h3>
+<div class="formula-card"><div class="fc-title">无源/有源超前网络（本课程采用形式）</div><ul>
+<li><code>G_c(s) = (1 + aTs)/(1 + Ts)</code>，其中 <code>a&gt;1</code>，<code>T&gt;0</code>。</li>
+<li><b>零点</b> <code>−1/(aT)</code>，<b>极点</b> <code>−1/T</code>。因为 <code>a&gt;1</code>，所以 <code>1/(aT)&lt;1/T</code>，即<b>零点在极点的左侧</b>（更靠近负实轴无穷远处）——这是超前网络的结构特征。</li>
+<li>低频增益为 1（0 dB）；高频增益为 <code>a</code>（<code>20lg a</code> dB），即高频段增益是低频段的 a 倍。</li>
+</ul></div>
+<h3>2. 三个核心公式</h3>
+<div class="formula-card"><div class="fc-title">φm、ωm、T 的互求</div><ul>
+<li><b>最大超前角</b>：<code>φ_m = arcsin［(a−1)/(a+1)］</code>，等价于 <code>sin φ_m=(a−1)/(a+1)</code>，反解 <code>a=(1+sin φ_m)/(1−sin φ_m)</code>。</li>
+<li><b>最大超前角频率</b>：<code>ω_m = 1/(T√a)</code>，即两个转折频率 <code>1/(aT)</code> 与 <code>1/T</code> 的几何中点；反解 <code>T = 1/(ω_m√a)</code>。</li>
+<li>在 <code>ω_m</code> 处，超前网络提供的对数幅值为 <code>10 lg a</code> dB（幅值为 √a）。</li>
+</ul></div>
+<h3>3. 数值示例（背下来更快）</h3>
+<ul>
+<li><code>a=2</code>：<code>φ_m=arcsin(1/3)≈19.5°</code>。<code>a=4</code>：<code>φ_m=arcsin(3/5)=36.9°</code>。</li>
+<li><code>φ_m=40°</code>：<code>a=(1+sin40°)/(1−sin40°)=(1.643)/(0.357)≈4.6</code>。</li>
+<li><code>a=4, T=0.1</code>：<code>ω_m=1/(0.1×2)=5 rad/s</code>。</li>
+<li><code>a=4, ω_m=10</code>：<code>T=1/(10×2)=0.05 s</code>。</li>
+</ul>
+<h3>4. 超前校正的作用与特点</h3>
+<ul>
+<li><b>作用</b>：提供正相移（相位超前），在截止频率附近提高相角，从而<b>提高相角裕度</b>、提高截止频率与带宽、加快响应，改善系统动态性能（减小超调、缩短调节时间）。</li>
+<li><b>适用场合</b>：系统稳定但相角裕度不足、响应偏慢；或系统不稳定希望先把它校正稳定（优先选超前校正）。</li>
+<li><b>缺点</b>：高频增益被放大 a 倍，<b>对高频噪声有放大作用</b>（抗高频干扰能力变差）；若原系统在截止频率附近相角滞后已经很大（如含多个大惯性环节），单靠超前校正提供的最大超前角有限（一般 <code>φ_m</code> 不超过 60° 左右），效果受限。</li>
+<li><b>不适用</b>：想要大幅提高稳态精度（它对低频增益和系统型别没有改善，需靠滞后校正或滞后-超前校正）。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>超前网络是“零点在极点左边”；“极点在零点左边”是滞后网络。</li>
+<li>超前校正放大的是<b>高频</b>增益 a 倍，不是低频增益；低频增益仍为 1。</li>
+<li>超前校正不适合用来“大幅减小稳态误差”。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（4 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-06" title="超前校正能改善（ ）。">01</a> <a href="#q-S1-50" title="超前校正能提高系统的相位裕量，改善动态特性。（ ）">02</a> <a href="#q-S2-03" title="串联超前校正网络的主要作用是（ ）。">03</a> <a href="#q-S3-05" title="超前校正网络的传递函数特征是（ ）。">04</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（4）</option><option value="单选题">单选题（3）</option><option value="判断题">判断题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">4 题</span></div>
+<article class="q-card" id="q-S1-06" data-qid="S1-06" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第1套）· 第6题" data-href="basic/kp/b6-2.html#q-S1-06">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第6题</span></div>
+<div class="q-stem">超前校正能改善（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统类型</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统动态性能（相位裕量）</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">低频增益</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">稳态误差</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．系统动态性能（相位裕量）</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前校正在截止频率附近提供正相移，提高相角裕度，从而减小超调、加快响应，改善<b>系统动态性能</b>，B 正确。它的高频增益放大 a 倍、低频增益不变，所以不改变系统型别（A 错）、不提高低频增益（C 错）、对稳态误差改善很小（D 错）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G<sub>c</sub>(s)=(1+aTs)/(1+Ts)</code>，<code>a&gt;1</code>；<code>sinφm=(a−1)/(a+1)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-50" data-qid="S1-50" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第1套）· 第50题" data-href="basic/kp/b6-2.html#q-S1-50">
+<div class="q-head"><span class="q-no">02</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第50题</span></div>
+<div class="q-stem">超前校正能提高系统的相位裕量，改善动态特性。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。超前网络提供正相移（相位超前），在截止频率附近提高相角，从而提高<b>相位裕量</b>、减小超调、提高截止频率与带宽，改善系统动态特性。其代价是放大高频增益。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φm=arcsin[(a−1)/(a+1)]</code>；<code>ωm=1/(T√a)</code>；<code>a=(1+sinφm)/(1−sinφm)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-03" data-qid="S2-03" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第2套）· 第3题" data-href="basic/kp/b6-2.html#q-S2-03">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第3题</span></div>
+<div class="q-stem">串联超前校正网络的主要作用是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">提供相位滞后</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">增加增益</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">提供相位超前，提高相位裕量</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">降低截止频率</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．提供相位超前，提高相位裕量</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>串联超前校正网络 <code>Gc=(1+aTs)/(1+Ts)（a&gt;1）</code> 的相频特性为正（超前），在截止频率附近<b>提供相位超前、提高相位裕量</b>，从而减小超调、改善动态性能，C 正确。A 提供的是相位超前不是滞后（滞后网络才滞后）；B 增大的是高频增益 a 倍，这不是它的“主要作用”；D 它提高而不是降低截止频率。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φm=arcsin[(a−1)/(a+1)]</code>，<code>ωm=1/(T√a)</code>，<code>γ=180°+φ(ωc)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-05" data-qid="S3-05" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第3套）· 第5题" data-href="basic/kp/b6-2.html#q-S3-05">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第5题</span></div>
+<div class="q-stem">超前校正网络的传递函数特征是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">零点在极点左侧</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">极点在零点左侧</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">只有极点</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">只有零点</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．零点在极点左侧</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前网络 <code>Gc=(1+aTs)/(1+Ts)（a&gt;1）</code>：零点 <code>−1/(aT)</code>，极点 <code>−1/T</code>，因 a&gt;1 有 <code>1/(aT)&lt;1/T</code>，即<b>零点在极点左侧</b>，A 正确。极点在零点左侧是滞后网络的结构特征（B 错）；C、D 说只有极点或只有零点都不对，超前网络同时有一个零点和一个极点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>超前：零点 <code>−1/(aT)</code> ＜ 极点 <code>−1/T</code>；滞后：极点 <code>−1/(βT)</code> ＜ 零点 <code>−1/T</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b6-2" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b6-1.html"><span class="dir">← 上一个知识点</span><span class="title">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="pager-link next" href="b6-3.html"><span class="dir">下一个知识点 →</span><span class="title">b6-3 相位滞后校正与 PI 控制</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

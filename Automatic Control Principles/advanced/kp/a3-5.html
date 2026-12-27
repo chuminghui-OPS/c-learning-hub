@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a3-5 稳态误差与静态误差系数（拔高） · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link active" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a3-5 稳态误差与静态误差系数（拔高）">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第3章 · 时域分析与稳态误差 / 知识点 08</div>
+<h1>a3-5 · 稳态误差与静态误差系数（拔高）</h1>
+<div class="meta-row"><span class="tag">第3章 · 时域分析与稳态误差</span><span class="tag">22 题</span><span class="tag">单选 13 · 多选 9</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">0 型、I 型、II 型系统的 Kp、Kv、Ka 怎么算？非单位反馈、扰动作用下、与阶跃+斜坡组合输入时稳态误差怎样叠加？怎样通过提高 K 或增加积分环节减小误差？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">拔高题在稳态误差上会出“组合输入”“扰动输入”“参数变化后重新计算”三类题，但内核仍是：先判稳定，再定型别 v、求相应静态误差系数、套表、叠加。</p>
+<h3>1. 误差定义与终值定理</h3>
+<ul>
+<li>误差 <code>e(t)=r(t)−b(t)</code>（<code>b</code> 为主反馈量，<code>b=Hc</code>）；单位负反馈时 <code>e=r−c</code>。</li>
+<li><b>误差传递函数</b>：按误差取在比较点处 <code>e=r−b</code>（<code>b=Hc</code>）定义时，<code>E(s)=R(s)−H(s)C(s)</code>，可得 <code>Φ_e(s)=E(s)/R(s)=1/(1+G(s)H(s))</code>；单位负反馈 <code>H=1</code> 时退化为 <code>Φ_e=1/(1+G)</code>，即 <code>e=r−c</code>。若题目按输出端定义误差 <code>e=r−c</code> 而 <code>H≠1</code>，则 <code>Φ_e=1−Φ(s)</code>。做题时以题目指定为准。</li>
+<li><code>e_ss=lim(s→0) sΦ_e(s)R(s)</code>，<b>前提是闭环系统稳定</b>。</li>
+</ul>
+<h3>2. 静态误差系数与查表</h3>
+<div class="formula-card"><div class="fc-title">开环传递函数尾 1 标准形 G(s)H(s)=K∏(τs+1)/［s^v∏(Ts+1)］</div><ul>
+<li><code>K_p=lim(s→0) GH</code>；<code>K_v=lim(s→0) sGH</code>；<code>K_a=lim(s→0) s²GH</code>。</li>
+<li><b>0 型</b>：<code>K_p=K</code>，<code>K_v=K_a=0</code>；<code>e_ss(阶跃)=R₀/(1+K)</code>，<code>e_ss(斜坡)=∞</code>，<code>e_ss(抛物线)=∞</code>。</li>
+<li><b>I 型</b>：<code>K_p=∞</code>，<code>K_v=K</code>，<code>K_a=0</code>；<code>e_ss(阶跃)=0</code>，<code>e_ss(斜坡)=v₀/K</code>（对 <code>r=v₀t</code>），<code>e_ss(抛物线)=∞</code>。</li>
+<li><b>II 型</b>：<code>K_p=K_v=∞</code>，<code>K_a=K</code>；<code>e_ss(阶跃)=0</code>，<code>e_ss(斜坡)=0</code>，<code>e_ss(抛物线)=a₀/K</code>（对 <code>r=a₀t²/2</code>）。</li>
+<li>常用三句话：0 型看阶跃，I 型看斜坡，II 型看抛物线；其它∞或0。</li>
+</ul></div>
+<h3>3. 组合输入：叠加原理</h3>
+<div class="formula-card"><div class="fc-title">r(t)=R₀·1(t)+v₀ t+… 的稳态误差 = 各项误差之和</div><ul>
+<li>单位负反馈开环 <code>G=K/[s(Ts+1)]</code>（I 型，K_v=K）：输入 <code>r(t)=1+t</code> → 阶跃误差 0，斜坡误差 <code>1/K</code>，总 <code>e_ss=1/K</code>。若 <code>r(t)=2+3t</code> → <code>e_ss=0+3/K=3/K</code>。</li>
+<li>0 型系统 <code>G=K/[(T₁s+1)(T₂s+1)]</code>，<code>r(t)=R₀</code>：<code>e_ss=R₀/(1+K)</code>；若同时含斜坡项则总误差 ∞。</li>
+<li>II 型系统 <code>G=K/[s²(Ts+1)]</code>，<code>r(t)=1+t+2t²/2</code>：阶跃、斜坡误差为 0，抛物线误差 <code>2/K_a=2/K</code>。</li>
+</ul></div>
+<h3>4. 扰动作用下的稳态误差</h3>
+<ul>
+<li>扰动 <code>n(t)</code> 作用于系统某点，令给定 <code>r=0</code>，求 <code>e_n(∞)=lim(s→0) s·Φ_en(s)·N(s)</code>，其中 <code>Φ_en(s)</code> 为扰动到误差的传递函数（由结构图列写）。</li>
+<li>例：扰动作用于积分环节之后（如对象输入端）<code>G₁=K₁</code> 在扰动前、<code>G₂=1/[s(Ts+1)]</code> 在扰动后，单位负反馈：<code>E(s)=−G₂N/(1+G₁G₂)</code>，阶跃扰动 <code>N=1/s</code>：<code>e_ss=lim s·［−G₂/(1+G₁G₂)］·1/s</code>。当 <code>G₂</code> 含积分环节时 <code>G₁G₂→∞</code>，<code>e_ss=−1/G₁</code>（能否为 0 取决于扰动前环节是否含积分）。</li>
+<li>规律：扰动作用点<b>之前</b>的前向环节含积分环节 → 扰动稳态误差为 0；反馈通道内部的扰动可被抑制；扰动若在反馈之外则无法抑制。</li>
+<li>减小扰动静态误差：增大扰动点之前的增益/积分环节。</li>
+</ul>
+<h3>5. 减小稳态误差的措施与权衡</h3>
+<ul>
+<li>增大开环增益 K：减小 <code>e_ss</code>（与 K 成反比），但会降低相角裕度、使超调增大、甚至不稳定 → 校正时常用滞后校正兼顾。</li>
+<li>增加积分环节（提高型别 v）：消除对应阶次输入的误差，但引入 −90° 相移，稳定性变差，故型别一般不超过 II 型。</li>
+<li>采用前馈（复合）控制：在不改变稳定性的前提下补偿给定/扰动，进一步减小甚至消除误差。</li>
+<li>稳态误差与阻尼比 ζ、超调量 σ%、调节时间 t_s 无关；静态误差系数越大稳态误差越小。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>先化尾 1 标准形再读 K：<code>G=10/[s(s+5)]</code> → <code>K_v=10/5=2</code>，单位斜坡 <code>e_ss=0.5</code>，不是 0.1。</li>
+<li>只有稳定系统才谈稳态误差；不稳定时终值定理不能随便用。</li>
+<li>扰动稳态误差公式中若 <code>Φ_en</code> 的分子含 s 零点，阶跃扰动也可为 0；按公式算，不要凭印象。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（22 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-12" title="单位阶跃输入下，0型系统的稳态误差为（）">01</a> <a href="#q-L1-13" title="单位斜坡输入下，I型系统的稳态误差为（）">02</a> <a href="#q-L2-05" title="计算稳态误差时，常用典型输入信号包括（）">03</a> <a href="#q-L2-17" title="下列哪些情况会增大系统稳态误差（）">04</a> <a href="#q-M1-07" title="单位负反馈系统开环 G(s)=K(s+1)(s+3)，系统型别 v=（）">05</a> <a href="#q-M1-08" title="0型单位负反馈系统 G(s)=9(s+2)(s+3)，静态位置误差系数 Kp=（">06</a> <a href="#q-M1-09" title="I型单位负反馈系统 G(s)=6s(s+3)，单位斜坡输入稳态误差 ess=（）">07</a> <a href="#q-M1-21" title="单位负反馈开环 G(s)=3s(s+1)，求静态速度误差系数 Kv=（）">08</a> <a href="#q-M1-31" title="单位负反馈系统 G(s)=12s+3，单位阶跃输入稳态误差 ess=（）">09</a> <a href="#q-M1-34" title="II型系统，单位抛物线输入，稳态误差 ess=（）">10</a> <a href="#q-M1-40" title="开环传递函数 G(s)=Ks2(s+3)，系统型别v=（）">11</a> <a href="#q-M2-02" title="单位负反馈 G(s)=6s(s+3)，计算结果正确的是（）">12</a> <a href="#q-M2-10" title="开环 G(s)=Ks2(s+4)，说法正确（）">13</a> <a href="#q-M2-16" title="单位负反馈 G(s)=6s(s+3)，计算正确（）">14</a> <a href="#q-H1-08" title="0型系统 G(s)=20(s+1)(s+5) 单位负反馈，输入单位阶跃，稳态误差">15</a> <a href="#q-H1-09" title="I型系统 G(s)=12s(s+3)，输入单位斜坡，稳态误差 ess=（）">16</a> <a href="#q-H1-10" title="II型系统 G(s)=8s2(s+2)，输入 12t2，稳态误差 ess=（）">17</a> <a href="#q-H1-35" title="G(s)=50s2(s+2)(s+5)，静态加速度误差系数与抛物线输入稳态误差为">18</a> <a href="#q-H2-02" title="G(s)=12s(s+3) 单位负反馈，正确的有（）">19</a> <a href="#q-H2-03" title="G(s)=8s2(s+2) 单位负反馈，正确的有（）">20</a> <a href="#q-H2-12" title="G(s)=10s(s+2) 单位负反馈，输入 r(t)=1+t，正确的有（）">21</a> <a href="#q-H2-18" title="G(s)=20s(s+1)(s+4) 单位负反馈，正确的有（）">22</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（22）</option><option value="单选题">单选题（13）</option><option value="多选题">多选题（9）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">22 题</span></div>
+<article class="q-card" id="q-L1-12" data-qid="L1-12" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第12题" data-href="advanced/kp/a3-5.html#q-L1-12">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第12题</span></div>
+<div class="q-stem">单位阶跃输入下，0型系统的稳态误差为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">常数</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">无穷大</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">与时间成正比</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．常数</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>0 型系统开环没有积分环节，<code>Kp=K</code>，对单位阶跃输入的稳态误差 <code>ess=1/(1+Kp)</code> 是一个<b>非零常数</b>，B 正确。A“0”是 I 型及以上系统对阶跃的误差；C“无穷大”是 0 型对斜坡的误差；D 与时间成正比不是阶跃响应的稳态误差形式。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：<code>ess(阶跃)=1/(1+K)</code>（常数）；<code>ess(斜坡)=∞</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-13" data-qid="L1-13" data-type="单选题" data-answer="B" data-col="advanced" data-src="低难度 · 单项选择 第13题" data-href="advanced/kp/a3-5.html#q-L1-13">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第13题</span></div>
+<div class="q-stem">单位斜坡输入下，I型系统的稳态误差为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">常数</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">无穷大</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">随时间增大</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．常数</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>I 型系统含一个积分环节，<code>Kv=K</code>，对单位斜坡输入 <code>r(t)=t</code> 的稳态误差 <code>ess=1/Kv=1/K</code>，是<b>常数</b>，B 正确。A “0”是 I 型对阶跃的误差；C “无穷大”是 I 型对抛物线或 0 型对斜坡的误差；D 稳态误差是常数而非随时间增大。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：阶跃 0；单位斜坡 <code>1/K</code>；抛物线 ∞。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-05" data-qid="L2-05" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="低难度 · 多项选择 第5题" data-href="advanced/kp/a3-5.html#q-L2-05">
+<div class="q-head"><span class="q-no">03</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第5题</span></div>
+<div class="q-stem">计算稳态误差时，常用典型输入信号包括（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">单位阶跃</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">单位斜坡</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">单位抛物线（加速度）</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">正弦信号</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．单位阶跃；B．单位斜坡；C．单位抛物线（加速度）</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>计算稳态误差用的典型输入是<b>阶跃、斜坡、抛物线（加速度）</b>信号，分别对应静态位置、速度、加速度误差系数 Kp、Kv、Ka，A、B、C 正确。D 正弦信号用于频率特性分析，稳态误差计算中不使用（对正弦输入是稳态响应幅值/相位问题）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ess=R₀/(1+Kp)</code>（阶跃）；<code>v₀/Kv</code>（斜坡）；<code>a₀/Ka</code>（抛物线）。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-17" data-qid="L2-17" data-type="多选题" data-answer="AB" data-col="advanced" data-src="低难度 · 多项选择 第17题" data-href="advanced/kp/a3-5.html#q-L2-17">
+<div class="q-head"><span class="q-no">04</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第17题</span></div>
+<div class="q-stem">下列哪些情况会增大系统稳态误差（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">减小静态误差系数</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">提高输入信号的阶次</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">增大开环增益（一定范围）</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">增加积分环节</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．减小静态误差系数；B．提高输入信号的阶次</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>稳态误差与静态误差系数成反比：静态误差系数减小 → 误差增大（A 对）；输入信号阶次越高（阶跃→斜坡→抛物线）→ 误差越大甚至变为 ∞（B 对）。C 错误：增大开环增益会减小稳态误差（虽可能影响稳定性）；D 错误：增加积分环节提高型别，减小或消除对应输入的误差。答案 AB。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ess∝1/Kp、1/Kv、1/Ka</code>；v 越大可消除越高阶输入的稳态误差。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-07" data-qid="M1-07" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第7题" data-href="advanced/kp/a3-5.html#q-M1-07">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第7题</span></div>
+<div class="q-stem">单位负反馈系统开环 G(s)=<span class="frac"><span class="fn">K</span><span class="fd">(s+1)(s+3)</span></span>，系统型别 v=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0型</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">I型</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">II型</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">III型</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0型</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>系统型别 v 是开环传递函数中<b>积分环节（s 因子）的个数</b>。这里 <code>G=K/[(s+1)(s+3)]</code> 没有单独的 s 因子，故 <code>v=0</code>，是 <b>0 型系统</b>，A 正确。若分母为 <code>s(s+1)(s+3)</code> 才是 I 型；含 <code>s²</code> 才是 II 型。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G=K∏(τs+1)/[s^v∏(Ts+1)]</code>，v 即型别；本例 v=0。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-08" data-qid="M1-08" data-type="单选题" data-answer="C" data-col="advanced" data-src="中等难度 · 单项选择 第8题" data-href="advanced/kp/a3-5.html#q-M1-08">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第8题</span></div>
+<div class="q-stem">0型单位负反馈系统 G(s)=<span class="frac"><span class="fn">9</span><span class="fd">(s+2)(s+3)</span></span>，静态位置误差系数 K<sub>p</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1.5</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">9</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．1.5</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>0 型系统 <code>Kp=lim(s→0)G(s)=G(0)=9/[(0+2)(0+3)]=9/6=1.5</code>，C 正确。A 0 是 I 型及以上系统的 Kp 之外的说法；B 0.5 不是；D 9 是没有除以分母常数项的分子值。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Kp=lim(s→0)G(s)=9/(2×3)=1.5</code>；单位阶跃 <code>ess=1/(1+Kp)=1/2.5=0.4</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-09" data-qid="M1-09" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第9题" data-href="advanced/kp/a3-5.html#q-M1-09">
+<div class="q-head"><span class="q-no">07</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第9题</span></div>
+<div class="q-stem">I型单位负反馈系统 G(s)=<span class="frac"><span class="fn">6</span><span class="fd">s(s+3)</span></span>，单位斜坡输入稳态误差 e<sub>ss</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">2</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">∞</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.5</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>I 型系统 <code>G=6/[s(s+3)]</code>：<code>Kv=lim(s→0)sG=6/3=2</code>，单位斜坡稳态误差 <code>ess=1/Kv=0.5</code>，B 正确。A 0 是 I 型对阶跃的误差；C 2 是 Kv 本身；D ∞ 是 0 型对斜坡的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Kv=lim(s→0)sG(s)=6/3=2</code>；<code>ess(斜坡)=1/Kv=0.5</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-21" data-qid="M1-21" data-type="单选题" data-answer="C" data-col="advanced" data-src="中等难度 · 单项选择 第21题" data-href="advanced/kp/a3-5.html#q-M1-21">
+<div class="q-head"><span class="q-no">08</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第21题</span></div>
+<div class="q-stem">单位负反馈开环 G(s)=<span class="frac"><span class="fn">3</span><span class="fd">s(s+1)</span></span>，求静态速度误差系数 K<sub>v</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">3</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">∞</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．3</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>I 型系统 <code>G=3/[s(s+1)]</code>：<code>Kv=lim(s→0)sG(s)=lim 3/(s+1)=3</code>，C 正确。A 0 是 0 型系统的 Kv；B 1 不是；D ∞ 是 II 型及以上系统的 Kv。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Kv=lim(s→0)sG(s)=3/1=3</code>；单位斜坡 <code>ess=1/3</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-31" data-qid="M1-31" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第31题" data-href="advanced/kp/a3-5.html#q-M1-31">
+<div class="q-head"><span class="q-no">09</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第31题</span></div>
+<div class="q-stem">单位负反馈系统 G(s)=<span class="frac"><span class="fn">12</span><span class="fd">s+3</span></span>，单位阶跃输入稳态误差 e<sub>ss</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.2</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.25</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">∞</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.2</span></div>
+<div class="q-note">原卷答案 C。0 型系统 G=12/(s+3) 的 Kp=12/3=4，单位阶跃稳态误差 ess=1/(1+4)=0.2；0.25 是把分母误当作 s+4 所致，原卷答案有误，故本站订正为 B。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(s)=12/(s+3)</code> 无积分环节，是 0 型系统；<code>Kp=G(0)=12/3=4</code>；单位负反馈单位阶跃稳态误差 <code>ess=1/(1+Kp)=1/5=0.2</code>，B 正确。A 0 是 I 型系统阶跃误差；C 0.25=1/4 是把 Kp 当 4 后错写成 1/Kp；D ∞ 是 0 型对斜坡的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：<code>Kp=G(0)=12/3=4</code>，<code>ess=1/(1+Kp)=1/5=0.2</code>；也可直接 <code>ess=lim(s→0)[1−Φ(s)]=1−12/15=0.2</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-34" data-qid="M1-34" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第34题" data-href="advanced/kp/a3-5.html#q-M1-34">
+<div class="q-head"><span class="q-no">10</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第34题</span></div>
+<div class="q-stem">II型系统，单位抛物线输入，稳态误差 e<sub>ss</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">常数</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">∞</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">随时间线性增长</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．常数</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>II 型系统含两个积分环节，<code>Ka=K</code>（有限常数），对单位抛物线（加速度）输入 <code>r=t²/2</code> 的稳态误差 <code>ess=1/Ka</code> 为非零<b>常数</b>，B 正确。A 0 是 II 型对阶跃和斜坡的误差；C ∞ 是 0 型或 I 型对抛物线的误差；D “随时间线性增长”不是稳态误差的结论（若误差不断增大就是 ∞）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>II 型：阶跃 0；斜坡 0；单位抛物线 <code>ess=1/Ka</code>（常数）。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-40" data-qid="M1-40" data-type="单选题" data-answer="C" data-col="advanced" data-src="中等难度 · 单项选择 第40题" data-href="advanced/kp/a3-5.html#q-M1-40">
+<div class="q-head"><span class="q-no">11</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第40题</span></div>
+<div class="q-stem">开环传递函数 G(s)=<span class="frac"><span class="fn">K</span><span class="fd">s<sup>2</sup>(s+3)</span></span>，系统型别v=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">I</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">II</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">III</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．II</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=K/[s²(s+3)]</code> 的分母中 <code>s²</code> 表示有 <b>2 个积分环节</b>，所以是 <b>II 型系统</b>（v=2），C 正确。A 0 型无积分；B I 型 1 个；D III 型 3 个。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>型别 v = 开环传递函数中 s=0 处极点的重数；<code>s²</code> → v=2，<code>Ka=K/3</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-02" data-qid="M2-02" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第2题" data-href="advanced/kp/a3-5.html#q-M2-02">
+<div class="q-head"><span class="q-no">12</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第2题</span></div>
+<div class="q-stem">单位负反馈 G(s)=<span class="frac"><span class="fn">6</span><span class="fd">s(s+3)</span></span>，计算结果正确的是（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">K<sub>v</sub>=2</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">单位斜坡输入e<sub>ss</sub>=0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统型别v=1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">单位阶跃稳态误差不为0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．Kv=2；B．单位斜坡输入ess=0.5；C．系统型别v=1</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=6/[s(s+3)]</code>：含一个积分环节，v=1（C 对）；<code>Kv=lim sG=6/3=2</code>（A 对）；单位斜坡 <code>ess=1/Kv=0.5</code>（B 对）；I 型系统对单位阶跃稳态误差为 0，D“不为0”错误。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：<code>Kv=2</code>；阶跃 <code>ess=0</code>；斜坡 <code>ess=0.5</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-10" data-qid="M2-10" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第10题" data-href="advanced/kp/a3-5.html#q-M2-10">
+<div class="q-head"><span class="q-no">13</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第10题</span></div>
+<div class="q-stem">开环 G(s)=<span class="frac"><span class="fn">K</span><span class="fd">s<sup>2</sup>(s+4)</span></span>，说法正确（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统型别v=2</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">K<sub>a</sub>=lims→0s<sup>2</sup>G(s)=K/4</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">抛物线输入e<sub>ss</sub>=4/K</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">阶跃输入稳态误差不为0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．系统型别v=2；B．Ka=lims→0s2G(s)=K/4；C．抛物线输入ess=4/K</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=K/[s²(s+4)]</code>：分母含 <code>s²</code>，v=2（A 对）；<code>Ka=lim(s→0)s²G=K/4</code>（B 对）；单位抛物线 <code>ess=1/Ka=4/K</code>（C 对）；II 型系统对阶跃输入的稳态误差为 <b>0</b>，D“不为0”错。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>II 型：<code>Ka=K/4</code>；阶跃、斜坡 <code>ess=0</code>；抛物线 <code>ess=4/K</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-M2-16" data-qid="M2-16" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="中等难度 · 多项选择 第16题" data-href="advanced/kp/a3-5.html#q-M2-16">
+<div class="q-head"><span class="q-no">14</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：中等难度 · 多项选择 第16题</span></div>
+<div class="q-stem">单位负反馈 G(s)=<span class="frac"><span class="fn">6</span><span class="fd">s(s+3)</span></span>，计算正确（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">K<sub>v</sub>=2</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">单位斜坡e<sub>ss</sub>=0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">单位阶跃e<sub>ss</sub>=0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0型系统</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．Kv=2；B．单位斜坡ess=0.5；C．单位阶跃ess=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=6/[s(s+3)]</code>：v=1（I 型，不是 0 型，D 错）；<code>Kv=lim sG=6/3=2</code>（A 对）；单位斜坡 <code>ess=1/Kv=0.5</code>（B 对）；I 型系统对单位阶跃 <code>ess=0</code>（C 对）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：阶跃 0；斜坡 <code>1/Kv=0.5</code>；抛物线 ∞。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-08" data-qid="H1-08" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第8题" data-href="advanced/kp/a3-5.html#q-H1-08">
+<div class="q-head"><span class="q-no">15</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第8题</span></div>
+<div class="q-stem">0型系统 G(s)=<span class="frac"><span class="fn">20</span><span class="fd">(s+1)(s+5)</span></span> 单位负反馈，输入单位阶跃，稳态误差 e<sub>ss</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.2</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.25</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.05</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0.2</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=20/[(s+1)(s+5)]</code> 无积分环节，v=0（0 型）。<code>Kp=lim(s→0)G(s)=20/(1×5)=4</code>。单位阶跃稳态误差 <code>ess=1/(1+Kp)=1/5=0.2</code>，A 正确。B 0.25 是 1/Kp；C 0.05 与 D 1 不对。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：<code>Kp=G(0)=4</code>，<code>ess=1/(1+Kp)=0.2</code>；校核 <code>Φ(0)=20/25=0.8</code>，<code>ess=1−0.8=0.2</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-09" data-qid="H1-09" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第9题" data-href="advanced/kp/a3-5.html#q-H1-09">
+<div class="q-head"><span class="q-no">16</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第9题</span></div>
+<div class="q-stem">I型系统 G(s)=<span class="frac"><span class="fn">12</span><span class="fd">s(s+3)</span></span>，输入单位斜坡，稳态误差 e<sub>ss</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.25</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.083</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0.25</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=12/[s(s+3)]</code> 含 1 个积分环节，v=1（I 型）。<code>Kv=lim(s→0)sG(s)=12/3=4</code>。单位斜坡稳态误差 <code>ess=1/Kv=0.25</code>，A 正确。B 0.5 是 1/2；C 0.083 是 1/12；D 0 是阶跃的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：<code>Kv=4</code>；<code>ess(斜坡)=1/Kv=0.25</code>；阶跃、加速度输入误差分别为 0 和 ∞。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-10" data-qid="H1-10" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第10题" data-href="advanced/kp/a3-5.html#q-H1-10">
+<div class="q-head"><span class="q-no">17</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第10题</span></div>
+<div class="q-stem">II型系统 G(s)=<span class="frac"><span class="fn">8</span><span class="fd">s<sup>2</sup>(s+2)</span></span>，输入 <span class="frac"><span class="fn">1</span><span class="fd">2</span></span>t<sup>2</sup>，稳态误差 e<sub>ss</sub>=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0.125</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">0.25</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">0.5</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．0.25</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=8/[s²(s+2)]</code> 有 2 个积分环节，v=2（II 型）。<code>Ka=lim(s→0)s²G(s)=8/2=4</code>。输入 <code>r=t²/2</code>（单位抛物线）时 <code>ess=1/Ka=1/4=0.25</code>，B 正确。A 0.125 是 1/8；C 0.5 是 1/2；D 0 是阶跃/斜坡的误差。注意斜率输入写法 <code>(1/2)t²</code> 就是标准加速度输入 <code>t²/2</code>，对应拉氏变换 <code>1/s³</code>。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>II 型：<code>Ka=4</code>；<code>ess=1/Ka=0.25</code>；<code>ess=lim(s→0) s·E(s)=lim s·(1/s³)/(1+G)</code> 或直接 <code>1/Ka</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-35" data-qid="H1-35" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第35题" data-href="advanced/kp/a3-5.html#q-H1-35">
+<div class="q-head"><span class="q-no">18</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第35题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">50</span><span class="fd">s<sup>2</sup>(s+2)(s+5)</span></span>，静态加速度误差系数与抛物线输入稳态误差为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">K<sub>a</sub>=5, e<sub>ss</sub>=0.2</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">K<sub>a</sub>=5, e<sub>ss</sub>=0.5</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">K<sub>a</sub>=10, e<sub>ss</sub>=0.1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">K<sub>a</sub>=0, e<sub>ss</sub>=∞</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．Ka=5, ess=0.2</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=50/[s²(s+2)(s+5)]</code> 有两个积分环节（v=2，II 型）。<code>Ka=lim(s→0)s²G(s)=50/(2×5)=5</code>。单位抛物线输入 <code>t²/2</code> 的稳态误差 <code>ess=1/Ka=0.2</code>。所以 <b>Ka=5，ess=0.2</b>，A 正确。B ess=0.5 是错把 1/2 当结果；C Ka=10 漏掉了 s+5 的常数项；D Ka=0 是误判型别。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>II 型：<code>Ka=lim(s→0)s²G(s)=50/10=5</code>；<code>ess=1/Ka=0.2</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-02" data-qid="H2-02" data-type="多选题" data-answer="ABD" data-col="advanced" data-src="高难度 · 多项选择 第2题" data-href="advanced/kp/a3-5.html#q-H2-02">
+<div class="q-head"><span class="q-no">19</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第2题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">12</span><span class="fd">s(s+3)</span></span> 单位负反馈，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统型别 v=1</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">K<sub>v</sub>=4</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">单位斜坡 e<sub>ss</sub>=0.5</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">单位阶跃 e<sub>ss</sub>=0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．系统型别 v=1；B．Kv=4；D．单位阶跃 ess=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=12/[s(s+3)]</code>：含 1 个积分环节，v=1（A 对）；<code>Kv=lim(s→0)sG=12/3=4</code>（B 对）；单位斜坡 <code>ess=1/Kv=0.25</code>，C 说 0.5 错；I 型系统单位阶跃 <code>ess=0</code>（D 对）。答案 ABD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>v=1；<code>Kv=4</code>；阶跃 <code>ess=0</code>；斜坡 <code>ess=0.25</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-03" data-qid="H2-03" data-type="多选题" data-answer="BCD" data-col="advanced" data-src="高难度 · 多项选择 第3题" data-href="advanced/kp/a3-5.html#q-H2-03">
+<div class="q-head"><span class="q-no">20</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第3题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">8</span><span class="fd">s<sup>2</sup>(s+2)</span></span> 单位负反馈，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统型别 v=3</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">K<sub>a</sub>=4</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">抛物线输入 e<sub>ss</sub>=0.25</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">斜坡输入 e<sub>ss</sub>=0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．Ka=4；C．抛物线输入 ess=0.25；D．斜坡输入 ess=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=8/[s²(s+2)]</code>：分母含 <code>s²</code> → v=2（II 型），A 说 v=3 错；<code>Ka=lim(s→0)s²G=8/2=4</code>（B 对）；单位抛物线输入 <code>ess=1/Ka=0.25</code>（C 对）；II 型对斜坡输入 <code>ess=0</code>（D 对）。答案 BCD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>v=2；<code>Ka=4</code>；阶跃、斜坡 0；抛物线 <code>0.25</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-12" data-qid="H2-12" data-type="多选题" data-answer="BCD" data-col="advanced" data-src="高难度 · 多项选择 第12题" data-href="advanced/kp/a3-5.html#q-H2-12">
+<div class="q-head"><span class="q-no">21</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第12题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">10</span><span class="fd">s(s+2)</span></span> 单位负反馈，输入 r(t)=1+t，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">K<sub>v</sub>=2</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">e<sub>ss</sub>=0.2</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">K<sub>p</sub>=∞</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">单位阶跃输入 e<sub>ss</sub>=0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．ess=0.2；C．Kp=∞；D．单位阶跃输入 ess=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=10/[s(s+2)]</code> 为 I 型系统：<code>Kp=lim G(s)=∞</code>（C 对），单位阶跃误差为 0（D 对）；<code>Kv=lim sG(s)=10/2=5</code>，A 的 2 错；输入 <code>r=1+t</code> 由单位阶跃 + 单位斜坡叠加（线性系统误差可叠加）：阶跃误差 0，斜坡误差 <code>1/Kv=1/5=0.2</code>，总 <code>ess=0.2</code>（B 对）。答案 BCD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：<code>Kp=∞</code>，<code>Kv=5</code>；<code>r=1+t → ess=0+1/5=0.2</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-18" data-qid="H2-18" data-type="多选题" data-answer="ABD" data-col="advanced" data-src="高难度 · 多项选择 第18题" data-href="advanced/kp/a3-5.html#q-H2-18">
+<div class="q-head"><span class="q-no">22</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第18题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">20</span><span class="fd">s(s+1)(s+4)</span></span> 单位负反馈，正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">K<sub>v</sub>=5</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">单位斜坡 e<sub>ss</sub>=0.2</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">K<sub>a</sub>=5</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">单位阶跃 e<sub>ss</sub>=0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．Kv=5；B．单位斜坡 ess=0.2；D．单位阶跃 ess=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=20/[s(s+1)(s+4)]</code> 是 I 型系统（v=1）：<code>Kv=lim(s→0)sG=20/(1×4)=5</code>（A 对）；单位斜坡 <code>ess=1/5=0.2</code>（B 对）；<code>Ka=lim(s→0)s²G=0</code>，C 的 Ka=5 错（把 Kv 写成了 Ka）；单位阶跃对 I 型系统 <code>ess=0</code>（D 对）。答案 ABD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：<code>Kv=5</code>，<code>Ka=0</code>；阶跃 0；斜坡 0.2；抛物线 ∞。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a3-5" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a3-4.html"><span class="dir">← 上一个知识点</span><span class="title">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="pager-link next" href="a4-1.html"><span class="dir">下一个知识点 →</span><span class="title">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

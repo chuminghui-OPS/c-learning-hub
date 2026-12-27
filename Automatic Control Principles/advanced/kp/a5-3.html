@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>a5-3 Bode 图与开环频率特性计算（拔高） · 拔高专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-adv">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/18 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">拔高专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">低难度 60 题</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">中等难度 60 题</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">高难度 60 题</span></a>
+<div class="side-label">第1章 · 绪论与基本概念</div>
+<a class="side-link ch-link" data-lesson="a1-1" href="a1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">a1-1 开环控制系统与闭环控制系统</span></a>
+<div class="side-label">第2章 · 数学模型</div>
+<a class="side-link ch-link" data-lesson="a2-1" href="a2-1.html"><span class="dot"></span><span class="num">02</span><span class="t">a2-1 微分方程与传递函数（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a2-2" href="a2-2.html"><span class="dot"></span><span class="num">03</span><span class="t">a2-2 典型环节与方框图化简（拔高）</span></a>
+<div class="side-label">第3章 · 时域分析与稳态误差</div>
+<a class="side-link ch-link" data-lesson="a3-1" href="a3-1.html"><span class="dot"></span><span class="num">04</span><span class="t">a3-1 一阶系统的时域响应与参数</span></a>
+<a class="side-link ch-link" data-lesson="a3-2" href="a3-2.html"><span class="dot"></span><span class="num">05</span><span class="t">a3-2 二阶系统的数学模型与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="a3-3" href="a3-3.html"><span class="dot"></span><span class="num">06</span><span class="t">a3-3 二阶系统动态性能指标的计算</span></a>
+<a class="side-link ch-link" data-lesson="a3-4" href="a3-4.html"><span class="dot"></span><span class="num">07</span><span class="t">a3-4 稳定性与劳斯判据（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a3-5" href="a3-5.html"><span class="dot"></span><span class="num">08</span><span class="t">a3-5 稳态误差与静态误差系数（拔高）</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="a4-1" href="a4-1.html"><span class="dot"></span><span class="num">09</span><span class="t">a4-1 根轨迹的基本概念与根轨迹方程</span></a>
+<a class="side-link ch-link" data-lesson="a4-2" href="a4-2.html"><span class="dot"></span><span class="num">10</span><span class="t">a4-2 根轨迹绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 频域分析法</div>
+<a class="side-link ch-link" data-lesson="a5-1" href="a5-1.html"><span class="dot"></span><span class="num">11</span><span class="t">a5-1 频率特性与 Nyquist 图（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-2" href="a5-2.html"><span class="dot"></span><span class="num">12</span><span class="t">a5-2 典型环节的频率特性与计算</span></a>
+<a class="side-link ch-link active" data-lesson="a5-3" href="a5-3.html"><span class="dot"></span><span class="num">13</span><span class="t">a5-3 Bode 图与开环频率特性计算（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-4" href="a5-4.html"><span class="dot"></span><span class="num">14</span><span class="t">a5-4 截止频率、稳定裕度与参数计算</span></a>
+<a class="side-link ch-link" data-lesson="a5-5" href="a5-5.html"><span class="dot"></span><span class="num">15</span><span class="t">a5-5 Nyquist 稳定判据与最小相位系统（拔高）</span></a>
+<a class="side-link ch-link" data-lesson="a5-6" href="a5-6.html"><span class="dot"></span><span class="num">16</span><span class="t">a5-6 谐振峰值、带宽与频域性能指标（拔高）</span></a>
+<div class="side-label">第6章 · 线性系统的校正</div>
+<a class="side-link ch-link" data-lesson="a6-1" href="a6-1.html"><span class="dot"></span><span class="num">17</span><span class="t">a6-1 校正的基本概念与相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="a6-2" href="a6-2.html"><span class="dot"></span><span class="num">18</span><span class="t">a6-2 相位滞后校正与校正装置参数</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="a5-3 Bode 图与开环频率特性计算（拔高）">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">拔高专栏</a> / 第5章 · 频域分析法 / 知识点 13</div>
+<h1>a5-3 · Bode 图与开环频率特性计算（拔高）</h1>
+<div class="meta-row"><span class="tag">第5章 · 频域分析法</span><span class="tag">12 题</span><span class="tag">单选 9 · 多选 3</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">开环对数幅频曲线的低频段、中频段、高频段各说明什么？怎样画折线？怎样按折线写出传递函数并求截止频率处的频率特性？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">把典型环节的折线叠加成开环 Bode 图，并反过来从图中读出型别、增益、转折频率与环节；再结合稳态误差、相角裕度考查。</p>
+<h3>1. 低频段、中频段与高频段各管什么</h3>
+<div class="formula-card"><div class="fc-title">最小相位系统的三段论</div><ul>
+<li><b>低频段</b>（ω→0）：斜率 <code>−20v dB/dec</code> 由积分环节个数（型别）决定；高度（延长到 ω=1 处的分贝值 <code>20lgK</code>）决定开环增益 K；两者共同决定<b>静态误差系数与稳态误差</b>。</li>
+<li><b>中频段</b>（0 dB 附近）：决定<b>动态性能与稳定裕度</b>。截止频率 ω_c 处 <code>L=0 dB</code>，中频段斜率越陡（如 −40 dB/dec）相角裕度越小；通常希望 ω_c 附近斜率为 −20 dB/dec。</li>
+<li><b>高频段</b>（ω→∞）：斜率由阶数差 <code>−(n−m)×20 dB/dec</code> 决定，反映对高频噪声的抑制能力；高频幅值越小抗噪声越好。</li>
+<li>低频段的<b>斜率</b>由积分环节个数决定，与谐振峰值无关；低频段的<b>高度</b>决定静态误差系数。</li>
+</ul></div>
+<h3>2. 画开环 Bode 图的步骤</h3>
+<ol class="step-list">
+<li>写成尾 1 标准形：<code>G(s)H(s)=K·∏(τs+1)/［s^v·∏(Ts+1)·∏(s²/ωn²+2ζs/ωn+1)］</code>。</li>
+<li>标出起点：<code>ω=1</code>，<code>L=20lgK</code>；低频段斜率 <code>−20v dB/dec</code> 画到第一个转折频率。</li>
+<li>列出所有转折频率从小到大；每过一个转折频率，按对应环节改变斜率（惯性 −20、振荡 −40、一阶微分 +20、二阶微分 +40）。</li>
+<li>若两个转折频率重合，斜率变化相加（如两个惯性同频 → −40）。</li>
+<li>相频曲线按各环节相角相加；渐近线在转折处有误差（惯性处 −3 dB，振荡处按 ζ 修正）。</li>
+</ol>
+<div class="formula-card"><div class="fc-title">画图示例：G(s)=100/[s(0.1s+1)(0.01s+1)]</div><ul>
+<li>K=100 → <code>20lg100=40 dB</code>；v=1 → 起始斜率 −20 dB/dec。</li>
+<li>转折 <code>ω₁=10</code>（T=0.1），斜率 −20→−40；转折 <code>ω₂=100</code>（T=0.01），斜率 −40→−60。</li>
+<li>求 ω_c：在 10~100 段，直线过 (10, 20 dB) 斜率 −40：<code>L=20−40(lgω−1)=0 → lgω=1.5 → ω_c≈31.6 rad/s</code>（这是渐近线估算）。精确解 <code>100/[ω√(1+0.01ω²)√(1+0.0001ω²)]=1</code>：试 <code>ω=30.2</code>，分母 <code>=30.2×√10.12×√1.091=30.2×3.181×1.045≈100.4</code>，故真实 <code>ω_c≈30.2 rad/s</code>；此时 <code>φ(30.2)=−90°−atan3.02−atan0.302≈−90°−71.7°−16.8°=−178.5°</code>，<code>γ≈1.5°</code>，已非常接近临界稳定（该开环系统相位穿越频率 <code>ω_g=√1000≈31.6</code>，<code>|G(jω_g)|≈0.91</code>，<code>h≈1.1</code>）。</li>
+<li>例：<code>G=10/[s(0.1s+1)(0.01s+1)]</code>：精确求 <code>ω_c</code> 须解 <code>10/[ω√(1+0.01ω²)√(1+0.0001ω²)]=1</code>。试算 <code>ω=7.85</code>：分母 <code>=7.85×√1.616×√1.006=7.85×1.271×1.003≈10.0</code>，故 <code>ω_c≈7.85 rad/s</code>（注意：渐近线在 ω=10 处才穿过 0 dB，但转折频率附近实际曲线比渐近线低约 3 dB，所以真实 ωc 略小于 10）。<code>φ(ω_c)=−90°−arctan(0.785)−arctan(0.0785)=−90°−38.1°−4.5°=−132.6°</code> → <code>γ≈47.4°</code>。</li>
+</ul></div>
+<h3>3. 低频段与稳态误差、高频段与噪声</h3>
+<ul>
+<li>低频段斜率 −20 dB/dec（I 型）→ 对阶跃稳态误差为 0，对斜坡误差 1/K_v；低频段延长线在 ω=1 处 40 dB → K=100。</li>
+<li>低频段水平（0 型）→ 对阶跃有差；水平线高度 <code>20lgK</code>。</li>
+<li>高频段斜率越负、幅值越低 → 高频衰减越大 → 抗高频干扰越好（带宽窄）；带宽大则高频通过多。</li>
+<li>由 Bode 图求 <code>ω_c</code>、<code>ω_g</code>、<code>γ</code>、<code>h</code>：<code>ω_c</code> 是 L 曲线与 0 dB 线交点；<code>φ(ω_g)=−180°</code> 求 ω_g，再用 L(ω_g) 读（或算）<code>h=−L(ω_g) dB</code>。</li>
+</ul>
+<h3>4. 由 Bode 图反求传递函数（综合示例）</h3>
+<div class="formula-card"><div class="fc-title">折线特征 → 环节</div><ul>
+<li>低频段 −20 dB/dec，过 <code>ω=1</code> 时 26 dB（<code>K≈20</code>）；在 <code>ω=2</code> 处折为 −40 dB/dec（惯性，T=0.5）；在 <code>ω=20</code> 处折为 −60（惯性，T=0.05）。→ <code>G(s)=20/［s(0.5s+1)(0.05s+1)］</code>。</li>
+<li>低频水平 0 dB 段到 <code>ω=0.5</code>，高度 12 dB（K≈4）；之后 −20 dB/dec 到 <code>ω=4</code>，斜率再减 20（T=0.25）；<code>ω=4</code> 处 <code>L=12−20lg(4/0.5)=12−18.06≈−6.1 dB</code>。G(s)=4/［(2s+1)(0.25s+1)］。</li>
+</ul></div>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>低频段斜率看的是<b>渐近线/对数幅频曲线</b>的低频部分，不是相频；斜率由积分环节（型别）决定，不由阻尼比决定。</li>
+<li>求 ω_c 时注意所在斜率段，分几段列直线方程别算错。</li>
+<li>“各转折频率处渐近线与实际曲线重合”错误：惯性转折处实际低 3 dB，振荡处更低。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（12 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-L1-23" title="对数幅频特性L(ω)=20lgA(ω)，单位是（）">01</a> <a href="#q-L1-39" title="对于最小相位系统，对数幅频特性低频段斜率反映（）">02</a> <a href="#q-L2-09" title="关于对数频率特性（伯德图），说法正确的是（）">03</a> <a href="#q-L2-15" title="最小相位系统伯德图低频段特性，说法正确的（）">04</a> <a href="#q-M1-18" title="积分环节 G(s)=5s，ω=5，对数幅频值 L(ω)=20lg|G(jω)|=">05</a> <a href="#q-M1-19" title="振荡环节 G(s)=ωn2s2+2ζωns+ωn2，ζ=0.4，正确的（ ）">06</a> <a href="#q-M1-20" title="最小相位系统伯德图低频段斜率为-20 dB/dec，说明积分环节数量为（）">07</a> <a href="#q-M1-22" title="开环 G(s)=9s(s+3)，在截止频率 ωc 处，相角表达式 ∠G(jωc)">08</a> <a href="#q-H1-18" title="G(s)=10s(s+2)，ω=2 rad/s 时 |G(jω)|=（）">09</a> <a href="#q-H1-23" title="G(s)=100s(s+10)，ω=10 rad/s 时 L(ω)=（）">10</a> <a href="#q-H1-24" title="G(s)=100s(0.1s+1)，ω=100 rad/s 时 L(ω)≈（）">11</a> <a href="#q-H2-13" title="G(s)=100s(0.1s+1)，伯德图分析正确的有（）">12</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（12）</option><option value="单选题">单选题（9）</option><option value="多选题">多选题（3）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">12 题</span></div>
+<article class="q-card" id="q-L1-23" data-qid="L1-23" data-type="单选题" data-answer="C" data-col="advanced" data-src="低难度 · 单项选择 第23题" data-href="advanced/kp/a5-3.html#q-L1-23">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第23题</span></div>
+<div class="q-stem">对数幅频特性<span class="m">L(ω)=20lgA(ω)</span>，单位是（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">rad/s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">度</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">dB</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">无量纲</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．dB</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>对数幅频特性 <code>L(ω)=20lgA(ω)</code> 的单位是<b>分贝（dB）</b>，C 正确。rad/s 是频率 ω 的单位；度（°）是相角的单位；A(ω) 本身无量纲，但 L(ω) 取对数后以 dB 计。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>L(ω)=20lg|G(jω)|</code> dB；A=10 → 20 dB；A=0.1 → −20 dB。</div>
+</div></details></article>
+<article class="q-card" id="q-L1-39" data-qid="L1-39" data-type="单选题" data-answer="A" data-col="advanced" data-src="低难度 · 单项选择 第39题" data-href="advanced/kp/a5-3.html#q-L1-39">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：低难度 · 单项选择 第39题</span></div>
+<div class="q-stem">对于最小相位系统，对数幅频特性低频段斜率反映（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统型别（积分环节个数）</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">阻尼比</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">谐振峰值</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">截止频率</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．系统型别（积分环节个数）</span></div>
+<div class="q-note">原卷答案 B。最小相位系统低频段（渐近线）的斜率 = −20v dB/dec，反映的是<b>积分环节个数，即系统型别</b>，与阻尼比无关，故本站订正为 A。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>最小相位系统对数幅频曲线低频段（ω→0）的斜率由开环传递函数中积分环节的个数 v 决定：斜率 <code>−20v dB/dec</code>，因此它<b>反映系统型别</b>（v=0 水平，v=1 为 −20 dB/dec，v=2 为 −40 dB/dec），A 正确。阻尼比影响中频段谐振峰，谐振峰值由 ζ 决定，截止频率由中频段与 0 dB 线交点决定，都不是低频段斜率所反映的。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>低频段斜率 <code>=−20v dB/dec</code>；延长到 ω=1 的高度 <code>=20lgK</code>（决定静态误差系数）。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-09" data-qid="L2-09" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="低难度 · 多项选择 第9题" data-href="advanced/kp/a5-3.html#q-L2-09">
+<div class="q-head"><span class="q-no">03</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第9题</span></div>
+<div class="q-stem">关于对数频率特性（伯德图），说法正确的是（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">分为对数幅频图和对数相频图</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">横坐标为<span class="m">lgω</span>（对数刻度）</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">惯性环节转折频率<span class="m">ω=1/T</span></span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">可以直接画出时域阶跃响应曲线</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．分为对数幅频图和对数相频图；B．横坐标为lgω（对数刻度）；C．惯性环节转折频率ω=1/T</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>Bode 图由对数幅频图和对数相频图组成（A 对）；横坐标为对数频率 lgω（B 对）；惯性环节转折频率 ω=1/T（C 对）。D 不能直接画出时域阶跃响应曲线（Bode 图是频域特性）。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>L(ω)=20lgA(ω)</code> dB；惯性环节转折处 −3 dB、−45°。</div>
+</div></details></article>
+<article class="q-card" id="q-L2-15" data-qid="L2-15" data-type="多选题" data-answer="ABD" data-col="advanced" data-src="低难度 · 多项选择 第15题" data-href="advanced/kp/a5-3.html#q-L2-15">
+<div class="q-head"><span class="q-no">04</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：低难度 · 多项选择 第15题</span></div>
+<div class="q-stem">最小相位系统伯德图低频段特性，说法正确的（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">斜率由积分环节数目决定（系统型别v）</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">低频段高度决定静态误差系数</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">低频段斜率与谐振峰值直接相关</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">低频段和截止频率无关</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．斜率由积分环节数目决定（系统型别v）；B．低频段高度决定静态误差系数；D．低频段和截止频率无关</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>最小相位系统 Bode 图低频段：斜率由积分环节个数（型别 v）决定，<code>−20v dB/dec</code>（A 对）；低频段高度（延长至 ω=1 的 dB 值 20lgK）决定静态误差系数（B 对）；低频段与截止频率无直接关系（D 对，截止频率由中频段与 0 dB 线交点决定）。C 错误：低频段斜率与谐振峰值无直接关系（谐振峰值由中频段 ζ 决定）。答案 ABD。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>低频段：斜率 <code>−20v dB/dec</code>，高度 <code>20lgK</code>；中频段决定 γ 与 ωc。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-18" data-qid="M1-18" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第18题" data-href="advanced/kp/a5-3.html#q-M1-18">
+<div class="q-head"><span class="q-no">05</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第18题</span></div>
+<div class="q-stem">积分环节 G(s)=<span class="frac"><span class="fn">5</span><span class="fd">s</span></span>，ω=5，对数幅频值 L(ω)=20lg|G(jω)|=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0 dB</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">10 dB</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">20 dB</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">40 Db</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0 dB</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(s)=5/s</code>，<code>|G(jω)|=5/ω</code>。当 <code>ω=5</code> 时 <code>|G|=5/5=1</code>，<code>L=20lg1=0 dB</code>，A 正确。B 10 dB、C 20 dB 是算了别的值；D 40 Db 单位写法也不规范。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>积分环节（K/s）：<code>L=20lgK−20lgω</code>；K=5，ω=5 → <code>L=0 dB</code>（ω=K 处过 0 dB 线）。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-19" data-qid="M1-19" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第19题" data-href="advanced/kp/a5-3.html#q-M1-19">
+<div class="q-head"><span class="q-no">06</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第19题</span></div>
+<div class="q-stem">振荡环节 G(s)=<span class="frac"><span class="fn">ω<sub>n</sub><sup>2</sup></span><span class="fd">s<sup>2</sup>+2ζω<sub>n</sub>s+ω<sub>n</sub><sup>2</sup></span></span>，ζ=0.4，正确的（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0 dB</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">20 dB</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">40 dB</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">-20 dB</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．0 dB</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(s)=16/s²</code>：（II 型，−40 dB/dec）<code>|G(jω)|=16/ω²</code>。当 <code>ω=4</code> 时 <code>|G|=16/16=1</code>，<code>L=20lg1=0 dB</code>，A 正确。B、C、D 都不对：例如 20 dB 需要 |G|=10。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>|16/(jω)²|=16/ω²</code>；ω=4 → 1 → 0 dB。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-20" data-qid="M1-20" data-type="单选题" data-answer="B" data-col="advanced" data-src="中等难度 · 单项选择 第20题" data-href="advanced/kp/a5-3.html#q-M1-20">
+<div class="q-head"><span class="q-no">07</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第20题</span></div>
+<div class="q-stem">最小相位系统伯德图低频段斜率为-20 dB/dec，说明积分环节数量为（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">2</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">3</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．1</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>最小相位系统低频段渐近线斜率为 <code>−20v dB/dec</code>（v 为积分环节个数）。斜率为 −20 dB/dec，则 <code>v=1</code>，说明有 <b>1 个积分环节</b>（I 型系统），B 正确。0 个则水平 0 dB/dec；2 个为 −40 dB/dec；3 个为 −60 dB/dec。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>低频段斜率 <code>=−20v dB/dec</code>；−20 → v=1；−40 → v=2。</div>
+</div></details></article>
+<article class="q-card" id="q-M1-22" data-qid="M1-22" data-type="单选题" data-answer="A" data-col="advanced" data-src="中等难度 · 单项选择 第22题" data-href="advanced/kp/a5-3.html#q-M1-22">
+<div class="q-head"><span class="q-no">08</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：中等难度 · 单项选择 第22题</span></div>
+<div class="q-stem">开环 G(s)=<span class="frac"><span class="fn">9</span><span class="fd">s(s+3)</span></span>，在截止频率 ω<sub>c</sub> 处，相角表达式 ∠G(jω<sub>c</sub>)=（ ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">-90°-arctan<span class="frac"><span class="fn">ω<sub>c</sub></span><span class="fd">3</span></span></span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">-180°</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">-90°+arctan<span class="frac"><span class="fn">ω<sub>c</sub></span><span class="fd">3</span></span></span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">-arctan<span class="frac"><span class="fn">ω<sub>c</sub></span><span class="fd">3</span></span></span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．-90°-arctanωc3</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(jω)=9/[jω(jω+3)]</code>，相角等于分子相角减各分母因式的相角：<code>φ(ω)=0°−90°−arctan(ω/3)=−90°−arctan(ω/3)</code>，在 <code>ωc</code> 处即 <code>−90°−arctan(ωc/3)</code>，A 正确。B、C、D 或漏掉积分环节的 −90°、或把符号写反。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>∠G(jω)=−90°−arctan(ω/3)</code>；<code>γ=180°+∠G(jωc)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-18" data-qid="H1-18" data-type="单选题" data-answer="A" data-col="advanced" data-src="高难度 · 单项选择 第18题" data-href="advanced/kp/a5-3.html#q-H1-18">
+<div class="q-head"><span class="q-no">09</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第18题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">10</span><span class="fd">s(s+2)</span></span>，ω=2  rad/s 时 |G(jω)|=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1.77</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">2.24</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1.00</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">3.16</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．1.77</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(jω)=10/[jω(jω+2)]</code>，<code>|G(jω)|=10/(ω√(ω²+4))</code>。ω=2 时：<code>|G|=10/(2×√(4+4))=10/(2×2.828)=10/5.657≈1.77</code>，A 正确。B 2.24 是把分母错算为 4.47；C 1.00 是误以为刚好截止；D 3.16 是 10/√10。另外 <code>|G(j2)|=1.77&gt;1</code>，说明截止频率大于 2 rad/s。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>|G(j2)|=10/(2√8)=1.768≈1.77</code>；<code>L≈20lg1.77≈4.95 dB</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-23" data-qid="H1-23" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第23题" data-href="advanced/kp/a5-3.html#q-H1-23">
+<div class="q-head"><span class="q-no">10</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第23题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">100</span><span class="fd">s(s+10)</span></span>，ω=10  rad/s 时 L(ω)=（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0 dB</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">−3 dB</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">−20 dB</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">3 dB</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．−3 dB</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G(j10)=100/[j10(j10+10)]</code>，模 <code>|G|=100/(10×√(10²+10²))=100/(10×14.14)=0.707</code>。所以 <code>L=20lg0.707≈−3 dB</code>，B 正确。A 0 dB 是 |G|=1；C −20 dB 是 |G|=0.1；D +3 dB 符号反了。其实 ω=10 是 <code>G=10/[s(0.1s+1)]</code> 的转折频率，恰在转折频率处 L 比低频渐近线低 3 dB。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>|G(j10)|=100/(10×10√2)=1/√2</code> → <code>L=−3 dB</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H1-24" data-qid="H1-24" data-type="单选题" data-answer="B" data-col="advanced" data-src="高难度 · 单项选择 第24题" data-href="advanced/kp/a5-3.html#q-H1-24">
+<div class="q-head"><span class="q-no">11</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：高难度 · 单项选择 第24题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">100</span><span class="fd">s(0.1s+1)</span></span>，ω=100  rad/s 时 L(ω)≈（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0 dB</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">−20 dB</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">−40 dB</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">−3 dB</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．−20 dB</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=100/[s(0.1s+1)]</code>，<code>|G(jω)|=100/[ω√(1+(0.1ω)²)]</code>。ω=100 时：<code>|G|=100/(100×√(1+100))=1/10.05≈0.0995</code>，<code>L=20lg0.0995≈−20 dB</code>，B 正确。也可用渐近线看：低频段（ω&lt;10）L 是 20lg(100/ω)，过转折频率 ω=10 后以 −40 dB/dec 下降，ω=100 比 10 大 10 倍（一个十倍频程）→ 从 −20 dB 再降 40 dB → 约 −60 dB？注意：渐近线在 ω=10 处 L≈20lg(100/10)=20 dB，过 10 后 −40 dB/dec，到 100 降 40 dB → −20 dB。与精确值吻合。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>|G(j100)|≈0.1</code>；<code>L=20lg0.1=−20 dB</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-H2-13" data-qid="H2-13" data-type="多选题" data-answer="ABC" data-col="advanced" data-src="高难度 · 多项选择 第13题" data-href="advanced/kp/a5-3.html#q-H2-13">
+<div class="q-head"><span class="q-no">12</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：高难度 · 多项选择 第13题</span></div>
+<div class="q-stem">G(s)=<span class="frac"><span class="fn">100</span><span class="fd">s(0.1s+1)</span></span>，伯德图分析正确的有（）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">转折频率为 10  rad/s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">低频段斜率 −20 dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">高频段斜率 −40 dB/dec</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">L(100)=0  dB</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．转折频率为 10  rad/s；B．低频段斜率 −20 dB/dec；C．高频段斜率 −40 dB/dec</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span><code>G=100/[s(0.1s+1)]</code>：惯性环节转折频率 <code>ω=1/0.1=10 rad/s</code>（A 对）；是 I 型系统，低频段由 100/s 决定，斜率 −20 dB/dec（B 对）；过转折频率后叠加惯性环节的 −20 dB/dec，总斜率 −40 dB/dec（C 对）；<code>L(100)=20lg[100/(100×√(1+10²))]=20lg0.0995≈−20 dB</code>，D 说 0 错。答案 ABC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>低频 <code>L=20lg(100/ω)=40−20lgω</code>；ω=10 → 20 dB；ω=100 → 约 −20 dB。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="a5-3" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="a5-2.html"><span class="dir">← 上一个知识点</span><span class="title">a5-2 典型环节的频率特性与计算</span></a>
+<a class="pager-link next" href="a5-4.html"><span class="dir">下一个知识点 →</span><span class="title">a5-4 截止频率、稳定裕度与参数计算</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

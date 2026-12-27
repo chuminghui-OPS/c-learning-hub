@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b5-4 截止频率、相角裕度与幅值裕度 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link active" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b5-4 截止频率、相角裕度与幅值裕度">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第5章 · 线性系统的频域分析法 / 知识点 18</div>
+<h1>b5-4 · 截止频率、相角裕度与幅值裕度</h1>
+<div class="meta-row"><span class="tag">第5章 · 线性系统的频域分析法</span><span class="tag">5 题</span><span class="tag">单选 4 · 判断 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">截止频率与相位穿越频率分别怎么定义？相角裕度和幅值裕度的公式是什么？裕度多大算稳定？工程上常用范围是多少？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">稳定裕度是频域里衡量“离不稳定还有多远”的尺子，模拟卷与拔高题都高频考查定义与计算。</p>
+<h3>1. 两个特征频率</h3>
+<ul>
+<li><b>截止频率（剪切频率）<code>ω_c</code></b>：开环幅频特性 <code>|G(jω_c)|=1</code>（即 <code>L(ω_c)=0 dB</code>）对应的频率。它近似对应闭环带宽，决定响应速度。</li>
+<li><b>相位穿越频率（相角交界频率）<code>ω_g</code></b>：开环相频特性 <code>φ(ω_g)=−180°</code> 对应的频率。</li>
+</ul>
+<h3>2. 相角裕度与幅值裕度</h3>
+<div class="formula-card"><div class="fc-title">定义式（负反馈开环频率特性）</div><ul>
+<li><b>相角裕度</b> <code>γ = 180° + φ(ω_c) = 180° + ∠G(jω_c)H(jω_c)</code>。即截止频率处的相角距离 −180° 还有多少度。</li>
+<li><b>幅值裕度</b>（幅值裕量、增益裕度）<code>h</code>（或记 <code>K_g、G_m</code>）：相位穿越频率处幅频特性模的<b>倒数</b>，<code>h = 1/|G(jω_g)H(jω_g)|</code>；用分贝表示为 <code>20lg h = −20lg|G(jω_g)H(jω_g)|</code>（dB）。</li>
+<li>几何意义：Nyquist 图上，<code>γ</code> 是曲线在单位圆交点处离负实轴的角度余量；<code>h</code> 是曲线与负实轴交点到原点的距离的倒数。</li>
+</ul></div>
+<h3>3. 稳定判定与工程取值范围</h3>
+<ul>
+<li>对于闭环稳定的最小相位系统（开环也无右半平面极点）：<code>γ&gt;0°</code> 且 <code>h&gt;1</code>（<code>20lg h&gt;0 dB</code>）。</li>
+<li><code>γ=0°</code> 或 <code>h=1</code>（0 dB）→ 系统<b>临界稳定</b>；<code>γ&lt;0°</code> 或 <code>h&lt;1</code> → 不稳定。</li>
+<li>工程上通常要求 <b>γ=30°～60°</b>，<code>h≥6 dB</code>（或 <code>h≥2</code>）。</li>
+<li><b>稳定裕量越大</b>，系统相对稳定性越好、超调越小，但响应可能越慢、带宽越窄。裕量不是越大越好，要兼顾快速性。</li>
+<li>相角裕度 <code>γ</code> 与阻尼比 <code>ζ</code> 近似成正比（<code>ζ≈γ/100</code>，γ 以度计），与超调量成反比关系。</li>
+</ul>
+<h3>4. 计算示例</h3>
+<div class="formula-card"><div class="fc-title">按定义一步步来</div><ul>
+<li><b>例题</b> <code>G=4/[s(s+1)]</code>：令 <code>4/(ω√(ω²+1))=1</code> → <code>ω²(ω²+1)=16</code> → <code>ω²=(−1+√65)/2≈3.53</code> → <code>ω_c≈1.88 rad/s</code>；<code>γ=180°−90°−arctan1.88=90°−62°≈28°</code>。</li>
+<li><b>例题</b> <code>G=10/[s(s+1)(s+5)]</code>：由 <code>atanω+atan(ω/5)=90°</code> 得 <code>ω_g=√5≈2.24</code>；<code>|G(jω_g)|=10/(2.236×2.449×5.477)≈0.333</code> → <code>h=3</code> → <code>20lg3≈9.5 dB</code>；解 <code>10/(ω√(ω²+1)√(ω²+25))=1</code> 得 <code>ω_c≈1.23</code>，<code>γ≈180°−90°−50.9°−13.8°≈25.4°</code>。</li>
+<li>已知 <code>φ(ω_c)=−140°</code>：<code>γ=180°−140°=40°</code>。</li>
+<li><b>判据应用</b>：最小相位系统 <code>ω=ω_c</code> 时必有 <code>|G(jω_c)|=1</code>、<code>L(ω_c)=0 dB</code>，<code>γ=180°+∠G(jω_c)</code>。</li>
+</ul></div>
+<h3>5. 增益 K 与稳定裕度的关系</h3>
+<ul>
+<li>增大开环增益 K：幅频曲线整体上移，<code>ω_c</code> 右移；对于一般系统 <code>φ(ω)</code> 随 ω 增大越来越负，所以 <code>γ</code> 通常会减小、<code>h</code> 减小 → 降低相对稳定性。<b>增大开环增益并不总能改善相角裕度</b>，往往相反。</li>
+<li>减小 K → <code>ω_c</code> 左移、<code>γ</code> 增大（利用低频处较大的相角），但响应变慢、稳态精度变差；滞后校正正是利用这一思路。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>幅值裕度定义是相位穿越频率处 <code>|G(jω_g)|</code> 的<b>倒数</b>，不是截止频率处的幅值。</li>
+<li>相角裕度定义是截止频率处相角与 <code>−180°</code> 的差，不是相位穿越频率处的相角。</li>
+<li>“<code>γ&gt;0</code> 是任意系统稳定的充要条件”错误：它只对开环稳定的最小相位系统成立（否定前件：不稳定系统）。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（5 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S2-04" title="工程上常用的相位裕量范围是（ ）。">01</a> <a href="#q-S2-25" title="相位裕量γ的定义是（ ）。">02</a> <a href="#q-S2-27" title="系统稳定要求幅值裕量Gm（ ）。">03</a> <a href="#q-S3-03" title="截止频率ωc是指（ ）。">04</a> <a href="#q-S3-48" title="增大开环增益总能改善系统的相位裕量。（ ）">05</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（5）</option><option value="单选题">单选题（4）</option><option value="判断题">判断题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">5 题</span></div>
+<article class="q-card" id="q-S2-04" data-qid="S2-04" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第2套）· 第4题" data-href="basic/kp/b5-4.html#q-S2-04">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第4题</span></div>
+<div class="q-stem">工程上常用的相位裕量范围是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">0°~10°</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">30°~60°</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">80°~90°</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">10°~20°</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．30°~60°</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>工程上通常要求相角裕量 <code>γ=30°～60°</code>，幅值裕量 <code>h≥6 dB</code>：γ 太小超调大、振荡强，γ 太大则响应慢、带宽窄，B 正确。A（0°～10°）接近临界不稳定；C（80°～90°）过大；D（10°～20°）偏小、相对稳定性不足。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>γ=180°+φ(ωc)</code>；常用取值 30°～60°；<code>h≥2（6 dB）</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-25" data-qid="S2-25" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第2套）· 第25题" data-href="basic/kp/b5-4.html#q-S2-25">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第25题</span></div>
+<div class="q-stem">相位裕量γ的定义是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">截止频率处的相位</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">幅值裕量的倒数</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">穿越频率ω<sub>c</sub>时幅频特性的值</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">穿越频率ω<sub>c</sub>时相频特性与-180°的差</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．穿越频率ωc时相频特性与-180°的差</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>相位裕量 <code>γ=180°+φ(ωc)</code>，即<b>截止频率 ωc 处开环相频特性与 −180° 的差</b>，D 正确。A 只说“相位”缺少与 −180° 的差；B 幅值裕量是 ωg 处幅值倒数，不是 γ；C 截止频率处幅频值为 1（0 dB），不是 γ。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>γ=180°+∠G(jωc)</code>，<code>|G(jωc)|=1</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-27" data-qid="S2-27" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第2套）· 第27题" data-href="basic/kp/b5-4.html#q-S2-27">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第27题</span></div>
+<div class="q-stem">系统稳定要求幅值裕量Gm（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">&gt;1（即&gt;0dB）</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">=1</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">=0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">&lt;1（即&lt;0dB）</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．&amp;gt;1（即&amp;gt;0dB）</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>对开环稳定的最小相位系统，闭环稳定要求幅值裕量 <code>h=1/|G(jωg)|&gt;1</code>，即 <code>20lg h&gt;0 dB</code>，A 正确。h=1（0 dB）为临界稳定；h&lt;1 不稳定；h=0 无意义（0 dB 是 h=1，不是 h=0）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>h=1/|G(jωg)|</code>；<code>20lg h=−20lg|G(jωg)|&gt;0 dB</code> ⇔ 稳定。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-03" data-qid="S3-03" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第3套）· 第3题" data-href="basic/kp/b5-4.html#q-S3-03">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第3题</span></div>
+<div class="q-stem">截止频率ω<sub>c</sub>是指（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统谐振频率</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统带宽</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">幅频特性|G(jω)|=1（0dB）时的频率</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">相频特性=-180°时的频率</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．幅频特性|G(jω)|=1（0dB）时的频率</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>截止频率（剪切频率）<code>ωc</code> 是开环幅频特性 <code>|G(jωc)|=1</code>（<code>L(ωc)=0 dB</code>）对应的频率，C 正确。A 谐振频率是闭环幅频峰值对应频率；B 带宽是闭环幅频降到 0.707 的频率；D 相频等于 −180° 对应的是相位穿越频率 ωg，不是 ωc。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>|G(jωc)|=1</code> ⇔ <code>L(ωc)=0 dB</code>；<code>γ=180°+φ(ωc)</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-48" data-qid="S3-48" data-type="判断题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第48题" data-href="basic/kp/b5-4.html#q-S3-48">
+<div class="q-head"><span class="q-no">05</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第48题</span></div>
+<div class="q-stem">增大开环增益总能改善系统的相位裕量。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．错误</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>错误。增大开环增益 K 使幅频曲线整体上移、截止频率 ωc 右移，而一般相频特性随 ω 增大滞后越多，因此相角裕量 γ 通常会<b>减小</b>（幅值裕量也减小），稳定性变差，而不是“总能改善”。“总能改善相位裕量”的说法不成立；超前校正才能直接提高相位裕量。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>γ=180°+φ(ωc)</code>；K↑ → ωc↑ → φ(ωc) 更负 → γ↓。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b5-4" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b5-3.html"><span class="dir">← 上一个知识点</span><span class="title">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="pager-link next" href="b5-5.html"><span class="dir">下一个知识点 →</span><span class="title">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

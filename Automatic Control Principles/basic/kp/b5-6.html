@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b5-6 谐振峰值、带宽与频域性能指标 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link active" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b5-6 谐振峰值、带宽与频域性能指标">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第5章 · 线性系统的频域分析法 / 知识点 20</div>
+<h1>b5-6 · 谐振峰值、带宽与频域性能指标</h1>
+<div class="meta-row"><span class="tag">第5章 · 线性系统的频域分析法</span><span class="tag">1 题</span><span class="tag">判断 1</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">谐振频率、谐振峰值怎样计算与判断有无？带宽是什么、它和响应速度及抗噪能力有什么关系？频域指标怎样反映时域指标？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">频域指标用来“不开方程”地估动态性能：谐振峰值 <code>M_r</code> 看平稳性（对应超调），带宽 <code>ω_b</code> 看快速性（对应调节时间）。</p>
+<h3>1. 振荡（二阶）环节的谐振现象</h3>
+<div class="formula-card"><div class="fc-title">谐振峰值 Mr 与谐振频率 ωr（闭环/振荡环节 G=ωn²/(s²+2ζωn s+ωn²)）</div><ul>
+<li><b>谐振峰值</b>：幅频特性 <code>|G(jω)|</code> 的最大值 <code>M_r</code>。只有当 <code>0&lt;ζ&lt;√2/2≈0.707</code> 时才存在谐振峰（<code>ζ≥0.707</code> 时无谐振峰）。</li>
+<li><b>谐振频率</b>：<code>ω_r = ω_n√(1−2ζ²)</code>（<code>0&lt;ζ&lt;0.707</code>）。<code>ζ</code> 越接近 0，<code>ω_r</code> 越接近 <code>ω_n</code>。</li>
+<li><b>谐振峰值公式</b>：<code>M_r = 1/(2ζ√(1−ζ²))</code>；在 <code>ω_r</code> 处达到。ζ 越小，<code>M_r</code> 越大，谐振峰越尖。</li>
+<li>例：<code>ζ=0.4</code>：<code>ω_r=ω_n√(1−0.32)=0.825ω_n</code>，<code>M_r=1/(2×0.4×√0.84)=1.364</code>；<code>ζ=0.3</code>：<code>ω_r=0.906ω_n</code>，<code>M_r≈1.75</code>；<code>ζ=0.5</code>：<code>ω_r=0.707ω_n</code>，<code>M_r=1.155</code>。</li>
+</ul></div>
+<h3>2. Mr 与超调量 σ% 的关系</h3>
+<ul>
+<li>二阶系统中 <code>M_r</code> 越大 ↔ <code>ζ</code> 越小 ↔ <b>超调量 σ% 越大</b>，系统振荡越剧烈，相对稳定性越差。</li>
+<li>因此 <code>M_r</code> 是频域里衡量<b>相对稳定性（平稳性）</b>的指标，与相角裕度 γ 作用相同（γ 越小，<code>M_r</code> 越大）。</li>
+<li><code>σ% = e^(−ζπ/√(1−ζ²)) × 100%</code> 只与 ζ 有关；<code>ω_r=ω_n√(1−2ζ²)</code>、<code>M_r=1/(2ζ√(1−ζ²))</code> 都是 ζ 的函数（ω_r 还与 ω_n 有关）。</li>
+</ul>
+<h3>3. 带宽（频宽）<code>ω_b</code></h3>
+<div class="formula-card"><div class="fc-title">定义与结论</div><ul>
+<li><b>定义</b>：闭环幅频特性 <code>|Φ(jω)|</code> 下降到低频值的 <code>1/√2</code>（约 0.707，即 −3 dB）时对应的频率，称为带宽频率 <code>ω_b</code>；<code>(0, ω_b)</code> 为系统的频带宽度。</li>
+<li><b>一阶系统</b> <code>Φ(s)=1/(Ts+1)</code>：<code>ω_b=1/T</code>。例 <code>1/(0.05s+1)</code> → <code>ω_b=20 rad/s</code>。</li>
+<li><b>工程意义</b>：① 带宽越宽 → 响应速度越快（<code>t_s</code> 越小），带宽与调节时间近似成反比；② 带宽越宽 → 越容易通过高频噪声，<b>抗高频噪声能力变差</b>；③ 带宽太窄响应迟钝，但并不是“带宽越小越容易振荡”（振荡由阻尼比决定）；④ 带宽只反映快速性与抗噪性，不决定稳态误差。</li>
+</ul></div>
+<h3>4. 频域指标与时域指标的对应</h3>
+<div class="formula-card"><div class="fc-title">一张对应表（定性）</div><ul>
+<li><b>平稳性</b>：相角裕度 <code>γ</code> ↑ → <code>M_r</code> ↓ → <code>ζ</code> ↑ → <code>σ%</code> ↓（相对稳定性变好）。</li>
+<li><b>快速性</b>：截止频率 <code>ω_c</code> ↑、带宽 <code>ω_b</code> ↑ → <code>t_p、t_r、t_s</code> ↓（响应变快）。</li>
+<li><b>稳态精度</b>：由低频段高度（开环增益 K）与型别 v 决定，与 <code>M_r</code>、<code>ω_b</code> 无直接关系。</li>
+<li>谐振峰值越大，二阶系统的<b>超调量越大</b>；带宽越大，响应越快但抗高频噪声能力越差。</li>
+</ul></div>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li><code>ζ≥0.707</code> 时无谐振峰值（振荡环节幅频曲线单调下降），不要对所有 ζ 都套用 Mr 公式。</li>
+<li>“带宽越大，超调量一定越小”错误：超调由 ζ 决定，带宽主要由 ωn 决定。</li>
+<li>带宽越小不等于越容易振荡；振荡看阻尼比。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（1 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S3-42" title="系统带宽越宽，响应速度越快。（ ）">01</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（1）</option><option value="判断题">判断题（1）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">1 题</span></div>
+<article class="q-card" id="q-S3-42" data-qid="S3-42" data-type="判断题" data-answer="A" data-col="basic" data-src="模拟试卷（第3套）· 第42题" data-href="basic/kp/b5-6.html#q-S3-42">
+<div class="q-head"><span class="q-no">01</span><span class="q-type judge">判断题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第42题</span></div>
+<div class="q-stem">系统带宽越宽，响应速度越快。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。带宽 <code>ωb</code> 是闭环幅频降到低频值 0.707（−3 dB）的频率，带宽越宽说明系统能通过更高频率的信号，响应速度越快（调节时间越短）；代价是高频噪声更容易通过，抗高频干扰能力变差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>一阶：<code>ωb=1/T</code>，<code>ts(2%)=4T=4/ωb</code>；带宽与响应速度近似成正比，与 ts 近似成反比。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b5-6" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b5-5.html"><span class="dir">← 上一个知识点</span><span class="title">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="pager-link next" href="b6-1.html"><span class="dir">下一个知识点 →</span><span class="title">b6-1 校正的基本概念与串联校正类型</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>模拟试卷（第 3 套）· 在线测试 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../index.html">学习首页</a><a href="../basic/index.html">基础专栏</a><a href="../advanced/index.html">拔高专栏</a><a href="review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link active" href="test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="kp/b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="kp/b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="kp/b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="kp/b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="kp/b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="kp/b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="kp/b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="kp/b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="kp/b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="kp/b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="kp/b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="kp/b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="kp/b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="kp/b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="kp/b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="kp/b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="kp/b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="kp/b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="kp/b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="kp/b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="kp/b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="kp/b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="kp/b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="kp/b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="kp/b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="kp/b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="kp/b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="kp/b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" id="test-root" data-col="basic" data-test="3" data-time="90">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 在线测试</div>
+<h1>模拟试卷（第 3 套）· 在线测试</h1>
+<p class="lead">《自动控制原理模拟试卷（第3套）》原卷 50 题，满分 100 分：单项选择 30 题×2 分，多项选择 10 题×2 分，判断 10 题×2 分。建议先完成学习题库相应知识点，再整套限时模考。</p>
+<div class="t-top"><span class="t-clock" id="t-clock">90:00</span><span class="t-stat" id="t-done">已答 <b>0</b> / 50</span><span class="spacer"></span><button type="button" class="btn small primary" id="btn-submit">交卷并查看解析</button><button type="button" class="btn small" id="btn-reset" hidden>重做本卷</button><div class="t-progress"><i id="t-bar"></i></div></div>
+<div class="t-sheet" id="t-sheet" aria-label="答题卡"></div>
+<div class="note-box"><div class="box-title">答题说明</div><ul><li>共 50 题，满分 100 分：单项选择 30 题、多项选择 10 题、判断 10 题，均为 2 分/题。</li><li>单选与判断只能选一项，点击选项即可改选；多项选择可勾选多项，全部选对才得分。</li><li>建议用时 90 分钟，倒计时结束会自动交卷；作答草稿自动保存在本机浏览器。</li><li>交卷后显示得分、逐题对错与完整解析，答错或未作答的题自动进入「错题复习」。</li></ul></div>
+<div class="result-panel" id="result-panel" hidden><h2>交卷结果</h2><div class="result-head"><div class="score-big" id="r-score">0<small>/ 100 分</small></div><div class="result-meta"><span>答对 <b id="r-right">0</b> 题</span><span>答错 <b id="r-wrong">0</b> 题</span><span>未答 <b id="r-miss">0</b> 题</span><span>用时 <b id="r-time">00:00</b></span><span>评级 <b id="r-grade">—</b></span></div></div><p class="result-tips" id="r-tip"></p></div>
+<article class="t-q" id="tq-1" data-qid="S3-01" data-type="单选题" data-answer="D" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第1题" data-kp-title="">
+<div class="q-head"><span class="q-no">1</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第1题</span></div>
+<div class="q-stem">在恒值控制系统中，给定量是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">随机量</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">周期量</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">时变量</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">常量</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．常量</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>恒值控制系统的<b>给定量是常量（不变）</b>，控制任务是在扰动下把被控量维持在给定值，如恒温、恒压、恒速，D 正确。随动系统的给定才是任意变化的时变量；随机量、周期量都不是恒值系统给定量的特征。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>恒值：给定为常量（如恒温箱）；随动：给定任意变化（如雷达跟踪）；程序：给定按程序变化（如数控）。</div>
+</div></details></article>
+<article class="t-q" id="tq-2" data-qid="S3-02" data-type="单选题" data-answer="C" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第2题" data-kp-title="">
+<div class="q-head"><span class="q-no">2</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第2题</span></div>
+<div class="q-stem">复合校正（前馈+反馈）的优点是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">无稳态误差且响应快</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">减少元件数量</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">既能提高精度又能保证稳定性</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">结构简单</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．既能提高精度又能保证稳定性</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>复合校正 = 前馈（开环）+ 反馈（闭环）：前馈按给定或扰动及时补偿，提高跟踪与抗扰精度；反馈保证系统稳定与鲁棒性，所以它<b>既能提高精度又能保证稳定性</b>，C 正确。A “无稳态误差”太绝对（取决于前馈是否可测与设计）；B、D 说减少元件、结构简单，实际复合控制结构更复杂、元件更多。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>复合控制：前馈通道 + 反馈回路；按扰动前馈的理想设计不改变闭环特征方程。</div>
+</div></details></article>
+<article class="t-q" id="tq-3" data-qid="S3-03" data-type="单选题" data-answer="C" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第3题" data-kp-title="">
+<div class="q-head"><span class="q-no">3</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第3题</span></div>
+<div class="q-stem">截止频率ω<sub>c</sub>是指（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统谐振频率</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统带宽</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">幅频特性|G(jω)|=1（0dB）时的频率</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">相频特性=-180°时的频率</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．幅频特性|G(jω)|=1（0dB）时的频率</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>截止频率（剪切频率）<code>ωc</code> 是开环幅频特性 <code>|G(jωc)|=1</code>（<code>L(ωc)=0 dB</code>）对应的频率，C 正确。A 谐振频率是闭环幅频峰值对应频率；B 带宽是闭环幅频降到 0.707 的频率；D 相频等于 −180° 对应的是相位穿越频率 ωg，不是 ωc。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>|G(jωc)|=1</code> ⇔ <code>L(ωc)=0 dB</code>；<code>γ=180°+φ(ωc)</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-4" data-qid="S3-04" data-type="单选题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第4题" data-kp-title="">
+<div class="q-head"><span class="q-no">4</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第4题</span></div>
+<div class="q-stem">信号流图中，节点表示（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统变量（信号）</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">误差信号</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">传递函数</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">反馈通道</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．系统变量（信号）</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>信号流图中<b>节点表示系统变量（信号）</b>，支路表示信号间的传递函数（增益），箭头表示传递方向，A 正确。B 误差信号只是诸多变量之一，不是节点的定义；C 传递函数标在支路上；D 反馈通道是结构概念，不是节点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>信号流图：节点=变量，支路=传递函数；梅森公式 <code>P=(1/Δ)ΣP<sub>k</sub>Δ<sub>k</sub></code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-5" data-qid="S3-05" data-type="单选题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第5题" data-kp-title="">
+<div class="q-head"><span class="q-no">5</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第5题</span></div>
+<div class="q-stem">超前校正网络的传递函数特征是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">零点在极点左侧</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">极点在零点左侧</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">只有极点</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">只有零点</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．零点在极点左侧</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前网络 <code>Gc=(1+aTs)/(1+Ts)（a&gt;1）</code>：零点 <code>−1/(aT)</code>，极点 <code>−1/T</code>，因 a&gt;1 有 <code>1/(aT)&lt;1/T</code>，即<b>零点在极点左侧</b>，A 正确。极点在零点左侧是滞后网络的结构特征（B 错）；C、D 说只有极点或只有零点都不对，超前网络同时有一个零点和一个极点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>超前：零点 <code>−1/(aT)</code> ＜ 极点 <code>−1/T</code>；滞后：极点 <code>−1/(βT)</code> ＜ 零点 <code>−1/T</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-6" data-qid="S3-06" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第6题" data-kp-title="">
+<div class="q-head"><span class="q-no">6</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第6题</span></div>
+<div class="q-stem">拉普拉斯变换将微分方程转化为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">状态方程</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">代数方程</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">差分方程</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">积分方程</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．代数方程</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>拉普拉斯变换的核心作用是在零初始条件下把<b>微分方程</b>转化为以 s 为变量的<b>代数方程</b>（微分→乘 s），从而可用代数方法求解再反变换，B 正确。A 状态方程是现代控制理论的时域一阶方程组；C 差分方程对应离散系统（Z 变换）；D 不是积分方程。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>零初始：<code>L{c′(t)}=sC(s)</code>，<code>L{c″(t)}=s²C(s)</code>；微分方程 → 代数方程 → C(s)。</div>
+</div></details></article>
+<article class="t-q" id="tq-7" data-qid="S3-07" data-type="单选题" data-answer="C" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第7题" data-kp-title="">
+<div class="q-head"><span class="q-no">7</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第7题</span></div>
+<div class="q-stem">幅频特性|G(jω)|表示输出与输入正弦信号的（  ）之比。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">频率比</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">功率比</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">幅值比</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">相位差</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．幅值比</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>幅频特性 <code>|G(jω)|</code> 表示稳态输出正弦量与输入正弦量的<b>幅值之比</b>；相频特性 φ 才表示相位差，C 正确。A 频率比、B 功率比都不是其含义；D 相位差对应相频特性。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G(jω)=|G(jω)|e^(jφ(ω))</code>：<code>|G(jω)|=A(ω)</code> 幅值比，<code>φ(ω)</code> 相位差。</div>
+</div></details></article>
+<article class="t-q" id="tq-8" data-qid="S3-08" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第8题" data-kp-title="">
+<div class="q-head"><span class="q-no">8</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第8题</span></div>
+<div class="q-stem">纯延迟环节的传递函数为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1/(τs+1)</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">e^(-τs)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">τs+1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">e^(τs)</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．e^(-τs)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>纯延迟环节输出 <code>c(t)=r(t−τ)</code>，由延迟定理其传递函数为 <code>e^(−τs)</code>，B 正确。A <code>1/(τs+1)</code> 是惯性环节；C <code>τs+1</code> 是一阶微分环节；D <code>e^(τs)</code> 是超前（非因果）函数，不是延迟环节。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>纯延迟：<code>G(s)=e^(−τs)</code>；频率特性 <code>A=1（0 dB）</code>，<code>φ=−ωτ</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-9" data-qid="S3-09" data-type="单选题" data-answer="C" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第9题" data-kp-title="">
+<div class="q-head"><span class="q-no">9</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第9题</span></div>
+<div class="q-stem">分离点的求法是令（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">K=0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">d²K/ds²=0</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">dK/ds=0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">特征方程=0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．dK/ds=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>分离点/会合点是 <code>K*</code> 取极值的点，应令 <code>dK*/ds=0</code>（等价于 <code>Σ1/(d−p<sub>i</sub>)=Σ1/(d−z<sub>j</sub>)</code>），C 正确。A K=0 对应根轨迹起点（开环极点）；B 二阶导数为 0 不是条件；D 特征方程=0 对轨迹上所有点都成立，无法确定分离点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>由特征方程 <code>K*=−D(s)/N(s)</code>，令 <code>dK*/ds=0</code>；结果需检验在根轨迹实轴段上。</div>
+</div></details></article>
+<article class="t-q" id="tq-10" data-qid="S3-10" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第10题" data-kp-title="">
+<div class="q-head"><span class="q-no">10</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第10题</span></div>
+<div class="q-stem">根轨迹上的点满足（  ）条件。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">模值条件</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">模值和相角条件</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">相角条件</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">只满足相角条件</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．模值和相角条件</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹方程 <code>G(s)H(s)=−1</code> 等价于<b>相角条件</b> <code>∠GH=(2k+1)π</code> 与<b>模值条件</b> <code>|GH|=1</code>：相角条件决定点在不在根轨迹上（充要），模值条件确定该点对应的 K*。根轨迹上的点（在对应 K* 下）<b>同时满足模值条件和相角条件</b>，B 正确。A、C、D 都只说了一方面。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>相角条件 <code>Σ∠(s−z)−Σ∠(s−p)=(2k+1)π</code>；模值条件 <code>K*=∏|s−p|/∏|s−z|</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-11" data-qid="S3-11" data-type="单选题" data-answer="C" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第11题" data-kp-title="">
+<div class="q-head"><span class="q-no">11</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第11题</span></div>
+<div class="q-stem">复合控制系统是（  ）的组合。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正反馈与负反馈</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">线性与非线性控制</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">开环与闭环控制</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">连续与离散控制</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．开环与闭环控制</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>复合控制系统是<b>开环控制（前馈）与闭环控制（反馈）相结合</b>的控制方式，C 正确。正反馈/负反馈是按反馈极性分，线性/非线性是按系统特性分，连续/离散是按信号形式分，都不是复合控制的定义。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>复合控制 = 前馈（开环）+ 反馈（闭环）；用于同时提高精度与稳定性。</div>
+</div></details></article>
+<article class="t-q" id="tq-12" data-qid="S3-12" data-type="单选题" data-answer="D" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第12题" data-kp-title="">
+<div class="q-head"><span class="q-no">12</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第12题</span></div>
+<div class="q-stem">开环控制系统的特点是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">抗干扰能力强</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">精度高</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">有反馈通道</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">无反馈通道</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．无反馈通道</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>开环控制系统的本质特点是<b>没有反馈通道</b>，输出量不反馈回来参与控制，控制作用是单向的，D 正确。正因为没有反馈，它抗干扰能力弱、精度较低，A、B 错误；C 与开环定义相反。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>开环：无反馈通道、按预定规律控制；闭环：有反馈、按偏差控制。</div>
+</div></details></article>
+<article class="t-q" id="tq-13" data-qid="S3-13" data-type="单选题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第13题" data-kp-title="">
+<div class="q-head"><span class="q-no">13</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第13题</span></div>
+<div class="q-stem">劳斯表第一列出现负数，则（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统不稳定，负数个数为正实部根数</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统稳定</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统临界稳定</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">无法判断</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．系统不稳定，负数个数为正实部根数</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>劳斯表第一列出现负数，说明第一列不全为正，<b>系统不稳定</b>；第一列元素符号改变的次数等于特征方程在右半 s 平面的根的个数（正实部根数），A 正确。B 稳定、C 临界稳定都不对；D 无法判断错误。注意准确表述是“变号次数”，选项表述为“负数个数”按劳斯判据本意理解即可。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>第一列全正 → 稳定；出现负数 → 不稳定，符号改变次数 = 右半平面根数。</div>
+</div></details></article>
+<article class="t-q" id="tq-14" data-qid="S3-14" data-type="单选题" data-answer="C" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第14题" data-kp-title="">
+<div class="q-head"><span class="q-no">14</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第14题</span></div>
+<div class="q-stem">根轨迹方程为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">H(s)=0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">G(s)=0</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">1+G(s)H(s)=0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">G(s)H(s)=1</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．1+G(s)H(s)=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹方程由闭环特征方程 <code>1+G(s)H(s)=0</code> 得到，即 <code>G(s)H(s)=−1</code>，C 正确。A、B 只写单个环节为零不是特征方程；D <code>G(s)H(s)=1</code> 是错误的（应为 −1，负反馈）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>1+G(s)H(s)=0</code> ⇔ <code>G(s)H(s)=−1</code> ⇔ 模值条件 1 且相角条件 (2k+1)π。</div>
+</div></details></article>
+<article class="t-q" id="tq-15" data-qid="S3-15" data-type="单选题" data-answer="D" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第15题" data-kp-title="">
+<div class="q-head"><span class="q-no">15</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第15题</span></div>
+<div class="q-stem">传递函数只与系统（  ）有关。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">初始条件</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">输入信号</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">输出信号</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">本身的结构和参数</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．本身的结构和参数</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>传递函数是在零初始条件下定义的，<b>只与系统本身的结构和参数有关</b>，与输入信号形式无关，也与初始条件无关，D 正确。A 初始条件被“零初始条件”排除；B 输入信号、C 输出信号的变化不改变传递函数本身。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G(s)=C(s)/R(s)</code>，由微分方程系数（结构、参数）唯一确定。</div>
+</div></details></article>
+<article class="t-q" id="tq-16" data-qid="S3-16" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第16题" data-kp-title="">
+<div class="q-head"><span class="q-no">16</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第16题</span></div>
+<div class="q-stem">控制系统的稳定性是指（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统无稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统受扰后能回到平衡状态</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统输出精确跟踪输入</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统响应速度快</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．系统受扰后能回到平衡状态</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>稳定性是指系统受到扰动偏离平衡状态后，当扰动消失，系统能<b>自行回到原来的平衡状态</b>的能力，B 正确。A 无稳态误差是准确性；C 精确跟踪是跟踪性能；D 响应快是快速性；“稳、准、快”是三个不同要求。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>线性定常系统稳定 ⇔ 闭环极点全在 s 左半平面；临界稳定：有纯虚根且其余在左半平面。</div>
+</div></details></article>
+<article class="t-q" id="tq-17" data-qid="S3-17" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第17题" data-kp-title="">
+<div class="q-head"><span class="q-no">17</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第17题</span></div>
+<div class="q-stem">传递函数是（  ）的比值。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">输出频谱与输入频谱</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">输出信号的拉氏变换与输入信号的拉氏变换（零初始条件）</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">输入信号与输出信号</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">输出的时域函数与输入的时域函数</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．输出信号的拉氏变换与输入信号的拉氏变换（零初始条件）</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>传递函数定义为：线性定常系统在<b>零初始条件</b>下，<b>输出量的拉氏变换与输入量的拉氏变换之比</b>，B 正确。A 是频率特性的频域比；C 分子分母说反；D 时域函数之比不是传递函数定义。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G(s)=C(s)/R(s)=L[c(t)]/L[r(t)]</code>（零初始条件）。</div>
+</div></details></article>
+<article class="t-q" id="tq-18" data-qid="S3-18" data-type="单选题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第18题" data-kp-title="">
+<div class="q-head"><span class="q-no">18</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第18题</span></div>
+<div class="q-stem">控制系统中，比较元件的功能是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">比较给定与反馈信号</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">产生给定信号</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">驱动被控对象</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">放大信号</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．比较给定与反馈信号</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>比较元件（比较点）的功能是<b>比较给定信号与反馈信号，求出偏差信号</b> <code>e=r−b</code>，A 正确。B 产生给定信号是给定元件；C 驱动被控对象是执行元件；D 放大信号是放大元件。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>e(t)=r(t)−b(t)</code>（负反馈比较点取“−”）。</div>
+</div></details></article>
+<article class="t-q" id="tq-19" data-qid="S3-19" data-type="单选题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第19题" data-kp-title="">
+<div class="q-head"><span class="q-no">19</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第19题</span></div>
+<div class="q-stem">系统调节时间t<sub>s</sub>反映（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统响应的快慢</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统阻尼比</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统超调量</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．系统响应的快慢</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>调节时间 <code>ts</code> 是响应进入并保持在稳态值 ±5%（或 ±2%）误差带内所需的时间，反映<b>系统响应的快慢（快速性）</b>，A 正确。B 阻尼比 ζ 影响超调与平稳性；C 稳态误差是稳态性能；D 超调量是平稳性指标。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>ts(5%)≈3/(ζωn)</code>，<code>ts(2%)≈4/(ζωn)</code>；tp、tr 也反映快速性。</div>
+</div></details></article>
+<article class="t-q" id="tq-20" data-qid="S3-20" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第20题" data-kp-title="">
+<div class="q-head"><span class="q-no">20</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第20题</span></div>
+<div class="q-stem">0型系统对单位阶跃输入的稳态误差为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">零</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">1/(1+K)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">无穷大</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1/K</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．1/(1+K)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>0 型系统 <code>Kp=lim(s→0)G(s)=K</code>，对单位阶跃输入的稳态误差 <code>e<sub>ss</sub>=1/(1+Kp)=1/(1+K)</code>，B 正确。A 零是 I 型及以上系统对阶跃的误差；C 无穷大是 0 型对斜坡的误差；D <code>1/K</code> 是 I 型对斜坡的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：<code>e<sub>ss</sub>(阶跃)=1/(1+K)</code>；0 型：<code>e<sub>ss</sub>(斜坡)=∞</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-21" data-qid="S3-21" data-type="单选题" data-answer="C" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第21题" data-kp-title="">
+<div class="q-head"><span class="q-no">21</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第21题</span></div>
+<div class="q-stem">传递函数的极点是指（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">分子分母公共根</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">分子多项式的根</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">分母多项式的根</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">增益值</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．分母多项式的根</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>传递函数的<b>极点</b>是使<b>分母多项式等于零</b>的 s 值（即使传递函数趋于无穷的点），C 正确。A 分子分母公共根对消后不构成零极点；B 分子多项式的根是零点；D 增益值不是极点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G(s)=N(s)/D(s)</code>：零点 <code>N(s)=0</code>，极点 <code>D(s)=0</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-22" data-qid="S3-22" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第22题" data-kp-title="">
+<div class="q-head"><span class="q-no">22</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第22题</span></div>
+<div class="q-stem">系统阻尼比ζ=0时，阶跃响应为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">发散振荡</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">等幅振荡</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">衰减振荡</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">单调上升</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．等幅振荡</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>ζ=0 为<b>无阻尼</b>，闭环极点为一对纯虚根 <code>±jωn</code>，单位阶跃响应为频率 ωn 的<b>等幅振荡</b>（不衰减），B 正确。A 发散振荡对应 ζ&lt;0；C 衰减振荡对应 0&lt;ζ&lt;1（欠阻尼）；D 单调上升对应 ζ≥1（临界/过阻尼）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0：<code>c(t)=1−cos(ωn t)</code>，等幅振荡，超调量 100%。</div>
+</div></details></article>
+<article class="t-q" id="tq-23" data-qid="S3-23" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第23题" data-kp-title="">
+<div class="q-head"><span class="q-no">23</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第23题</span></div>
+<div class="q-stem">根轨迹的渐近线条数等于（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">开环零点数n</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">开环极点数与零点数之差(n-m)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">开环极点数m</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">开环极点数与零点数之和</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．开环极点数与零点数之差(n-m)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹渐近线的条数等于<b>开环极点数与零点数之差 n−m</b>，B 正确。A、C 只写单个数或把极点数、零点数写反；D n+m 不是渐近线条数。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>渐近线条数 <code>n−m</code>；交点 <code>σa=(Σp−Σz)/(n−m)</code>；倾角 <code>(2k+1)·180°/(n−m)</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-24" data-qid="S3-24" data-type="单选题" data-answer="D" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第24题" data-kp-title="">
+<div class="q-head"><span class="q-no">24</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第24题</span></div>
+<div class="q-stem">一阶系统s+a+K=0，K从0→∞时，根从（  ）移动到（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">s=a 移到 -∞</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">s=-a 移到 +∞</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">s=0 移到 -a</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">s=-a 移到 -∞</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．s=-a 移到 -∞</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>特征方程 <code>s+a+K=0</code> 的根为 <code>s=−a−K</code>。K 从 0 增大到 ∞ 时，根从开环极点 <code>s=−a</code> 沿负实轴<b>向左移到 −∞</b>，D 正确。A 起点写成了 +a 且终点对但起点错；B 向右到 +∞ 方向错；C 从 0 到 −a 不对。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>一阶系统根轨迹：起点 <code>−a</code>（K=0）→ 终点 <code>−∞</code>（K→∞），全程在左半平面，恒稳定。</div>
+</div></details></article>
+<article class="t-q" id="tq-25" data-qid="S3-25" data-type="单选题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第25题" data-kp-title="">
+<div class="q-head"><span class="q-no">25</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第25题</span></div>
+<div class="q-stem">串联滞后校正网络的主要作用是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">低频提升增益，改善稳态精度</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">提高截止频率</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">提高相位裕量</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">增大带宽</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．低频提升增益，改善稳态精度</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>串联滞后校正网络（带增益 β 形式）<b>提高低频增益</b>，使静态误差系数扩大 β 倍，从而<b>改善稳态精度</b>，A 正确。它压低中高频、使截止频率降低、带宽变窄、响应变慢，所以 B 提高截止频率、D 增大带宽都错；它本身提供负相移，只是通过降低 ωc 来保持/提高相角裕度，不是“直接提高相位裕量”（C 表述不当）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>βGc(s)=β(1+Ts)/(1+βTs)</code>：低频增益 β 倍，高频增益 1；<code>ω₁=1/(βT)</code>，<code>ω₂=1/T</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-26" data-qid="S3-26" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第26题" data-kp-title="">
+<div class="q-head"><span class="q-no">26</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第26题</span></div>
+<div class="q-stem">终值定理可用于求（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">系统频率特性</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">系统稳态值</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">系统暂态响应</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">系统初始值</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．系统稳态值</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>终值定理 <code>lim(t→∞)f(t)=lim(s→0)sF(s)</code>（要求 sF(s) 极点均在左半平面）用于由拉氏变换直接求<b>系统的稳态值</b>，B 正确。A 频率特性由 s=jω 得到；C 暂态响应需反变换或留数法；D 初始值用初值定理 <code>f(0⁺)=lim(s→∞)sF(s)</code>。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>终值：<code>f(∞)=lim(s→0)sF(s)</code>；初值：<code>f(0⁺)=lim(s→∞)sF(s)</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-27" data-qid="S3-27" data-type="单选题" data-answer="C" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第27题" data-kp-title="">
+<div class="q-head"><span class="q-no">27</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第27题</span></div>
+<div class="q-stem">根轨迹的起始点（K=0）位于（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">原点</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">虚轴上</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">开环极点</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">开环零点</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．开环极点</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>根轨迹的起始点（<code>K*=0</code>）位于<b>开环极点</b>：K*→0 时特征方程趋于 <code>∏(s−p<sub>i</sub>)=0</code>，闭环根等于开环极点，C 正确。终点（K*→∞）才是开环零点；原点、虚轴只是某些特殊极点的位置。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>起点 K*=0：开环极点 p<sub>i</sub>；终点 K*→∞：开环零点 z<sub>j</sub> 与 n−m 个无穷远零点。</div>
+</div></details></article>
+<article class="t-q" id="tq-28" data-qid="S3-28" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第28题" data-kp-title="">
+<div class="q-head"><span class="q-no">28</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第28题</span></div>
+<div class="q-stem">增大比例增益K<sub>p</sub>的效果是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">增大稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">减小稳态误差，但可能降低稳定性</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">改善相位裕量</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">消除稳态误差</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．减小稳态误差，但可能降低稳定性</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>增大比例增益 Kp 能减小（但不能消除）稳态误差，同时会使超调增大、稳定裕度下降，<b>可能降低稳定性</b>，B 正确。A 方向相反（应减小）；C 增大 Kp 一般使相角裕度减小而非改善；D 比例作用不能“消除”稳态误差，只有积分才能消除。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>0 型：<code>e<sub>ss</sub>=1/(1+Kp)</code> → Kp↑ 误差↓ 但不为 0；Kp 过大会使系统振荡甚至不稳定。</div>
+</div></details></article>
+<article class="t-q" id="tq-29" data-qid="S3-29" data-type="单选题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第29题" data-kp-title="">
+<div class="q-head"><span class="q-no">29</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第29题</span></div>
+<div class="q-stem">闭环系统的特征方程是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1+G(s)H(s)=0</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">开环传递函数分子=0</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">G(s)H(s)=0</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">G(s)=0</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．1+G(s)H(s)=0</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>闭环特征方程是闭环传递函数的分母等于零：<code>1+G(s)H(s)=0</code>（负反馈），A 正确。B 开环传递函数分子=0 得开环零点；C <code>G(s)H(s)=0</code> 得开环极点；D <code>G(s)=0</code> 也不是闭环特征方程。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>Φ(s)=G/(1+GH)</code> → 特征方程 <code>1+G(s)H(s)=0</code>，其根为闭环极点。</div>
+</div></details></article>
+<article class="t-q" id="tq-30" data-qid="S3-30" data-type="单选题" data-answer="D" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第30题" data-kp-title="">
+<div class="q-head"><span class="q-no">30</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第30题</span></div>
+<div class="q-stem">I型系统对单位阶跃输入的稳态误差为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">常数1/K</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">常数K</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">无穷大</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">零</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．零</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>I 型系统含一个积分环节，<code>Kp=∞</code>，对单位阶跃输入的稳态误差为 <code>1/(1+Kp)=0</code>，D 正确。A 常数 1/K 是 I 型对单位斜坡的误差；B 常数 K 不是误差；C 无穷大是 0 型对斜坡或 I 型对抛物线的误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I 型：阶跃 0；斜坡 <code>1/Kv=1/K</code>；抛物线 ∞。</div>
+</div></details></article>
+<article class="t-q" id="tq-31" data-qid="S3-31" data-type="多选题" data-answer="AB" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第31题" data-kp-title="">
+<div class="q-head"><span class="q-no">31</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第31题</span></div>
+<div class="q-stem">传递函数的特点有（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">只与系统结构参数有关</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">是复变量s的有理分式</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">与输入有关</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">与初始条件有关</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．只与系统结构参数有关；B．是复变量s的有理分式</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>传递函数的特点：只与系统结构、参数有关（A 对）；是复变量 s 的有理分式（B 对）。它与输入信号无关（C 错），是零初始条件下定义的，与初始条件无关（D 错）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G(s)=N(s)/D(s)</code>；零初始条件；线性定常系统。</div>
+</div></details></article>
+<article class="t-q" id="tq-32" data-qid="S3-32" data-type="多选题" data-answer="ABC" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第32题" data-kp-title="">
+<div class="q-head"><span class="q-no">32</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第32题</span></div>
+<div class="q-stem">非线性系统分析方法包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">描述函数法</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">相平面法</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">李雅普诺夫方法</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">传递函数法</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．描述函数法；B．相平面法；C．李雅普诺夫方法</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>非线性系统分析方法：描述函数法（A）、相平面法（B）、李雅普诺夫方法（C）。D 传递函数法只适用于线性定常系统，非线性系统不能用传递函数描述。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>描述函数法（近似频域）、相平面法（一、二阶）、李雅普诺夫法（直接法/间接法）。</div>
+</div></details></article>
+<article class="t-q" id="tq-33" data-qid="S3-33" data-type="多选题" data-answer="AB" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第33题" data-kp-title="">
+<div class="q-head"><span class="q-no">33</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第33题</span></div>
+<div class="q-stem">反馈控制系统的基本性质有（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">能抑制反馈回路内扰动</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">可减小系统参数变化的影响</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">必然快于开环</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">一定能消除所有误差</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．能抑制反馈回路内扰动；B．可减小系统参数变化的影响</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>反馈控制的基本性质：能抑制反馈回路内的扰动（A 对）、减小系统参数变化对输出的影响（B 对）。闭环不一定比开环快（C 错），也不能消除所有误差（D 错）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>闭环：按偏差控制；灵敏度 <code>S=1/(1+GH)</code>；存在稳定性问题。</div>
+</div></details></article>
+<article class="t-q" id="tq-34" data-qid="S3-34" data-type="多选题" data-answer="ABCD" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第34题" data-kp-title="">
+<div class="q-head"><span class="q-no">34</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第34题</span></div>
+<div class="q-stem">PID控制器的作用包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">比例作用减小稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">积分作用消除稳态误差</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">微分作用改善动态特性</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">积分作用增大超调</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．比例作用减小稳态误差；B．积分作用消除稳态误差；C．微分作用改善动态特性；D．积分作用增大超调</span></div>
+<div class="q-note">原卷答案 ABC。积分作用消除稳态误差的同时会使超调增大，D 也是正确描述，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>P 比例减小稳态误差（不消除）（A 对）；I 积分消除稳态误差（B 对）；D 微分改善动态特性（C 对）；I 积分引入滞后、使超调增大、调节时间变长（D 对）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>PID 三作用：P 快、I 准、D 稳；积分使超调增大。</div>
+</div></details></article>
+<article class="t-q" id="tq-35" data-qid="S3-35" data-type="多选题" data-answer="ABC" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第35题" data-kp-title="">
+<div class="q-head"><span class="q-no">35</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第35题</span></div>
+<div class="q-stem">系统稳定的判断方法包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">劳斯判据</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">奈奎斯特判据</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">根轨迹法</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">描述函数法</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．劳斯判据；B．奈奎斯特判据；C．根轨迹法</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>系统稳定性的判断方法：劳斯判据（A）、奈奎斯特判据（B）、根轨迹法（C）。描述函数法用于非线性系统自激振荡的近似分析，不能判断线性系统稳定性（D 不选）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>线性定常系统：闭环特征根全在 s 左半平面。</div>
+</div></details></article>
+<article class="t-q" id="tq-36" data-qid="S3-36" data-type="多选题" data-answer="ABC" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第36题" data-kp-title="">
+<div class="q-head"><span class="q-no">36</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第36题</span></div>
+<div class="q-stem">控制系统的典型输入信号有（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">阶跃信号</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">斜坡信号</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">正弦信号</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">随机信号</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．阶跃信号；B．斜坡信号；C．正弦信号</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>典型输入信号有阶跃、斜坡、加速度（抛物线）、脉冲、正弦，A、B、C 正确。随机信号规律未知，不能作为统一的典型外作用，D 不选。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>阶跃 1/s；斜坡 1/s²；抛物线 1/s³；脉冲 1；正弦用于频率特性。</div>
+</div></details></article>
+<article class="t-q" id="tq-37" data-qid="S3-37" data-type="多选题" data-answer="AB" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第37题" data-kp-title="">
+<div class="q-head"><span class="q-no">37</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第37题</span></div>
+<div class="q-stem">离散控制系统的特点有（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">含有采样器</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">采用数字控制器</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">全部信号均为连续的</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">不需要D/A转换</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．含有采样器；B．采用数字控制器</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>离散系统的特点：含有采样器（A 对）、采用数字控制器（B 对）。它的信号在时间上离散，不是全部连续（C 错）；数字控制器输出到连续对象必须经过 D/A 转换（D 错）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>采样器 → A/D → 数字控制器 → D/A → 对象；稳定条件 |z|&lt;1。</div>
+</div></details></article>
+<article class="t-q" id="tq-38" data-qid="S3-38" data-type="多选题" data-answer="ABCD" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第38题" data-kp-title="">
+<div class="q-head"><span class="q-no">38</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第38题</span></div>
+<div class="q-stem">自动控制系统的组成要素包括（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">测量元件</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">比较元件</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">控制器</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">执行元件</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．测量元件；B．比较元件；C．控制器；D．执行元件</span></div>
+<div class="q-note">原卷答案 AB。与第1套第40题、第2套第36题为同一道题：测量元件、比较元件、控制器（放大元件）、执行元件都是自动控制系统的组成要素，故本站订正为 ABCD。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>自动控制系统由给定元件、测量元件（检测被控量转成反馈信号）、比较元件（求偏差）、控制器/放大元件（产生控制作用）、执行元件（驱动对象）、校正元件和被控对象组成。A、B、C、D 均为系统组成要素。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>测量 → 比较 → 控制 → 执行 → 对象；反馈由测量元件送到比较元件。</div>
+</div></details></article>
+<article class="t-q" id="tq-39" data-qid="S3-39" data-type="多选题" data-answer="AB" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第39题" data-kp-title="">
+<div class="q-head"><span class="q-no">39</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第39题</span></div>
+<div class="q-stem">闭环控制系统的优点有（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">能抑制扰动</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">稳态精度高</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">结构简单</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">成本低</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．能抑制扰动；B．稳态精度高</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>闭环控制系统的优点：能抑制（反馈回路内的）扰动（A 对）、稳态精度高（B 对）。闭环需要更多元件，结构复杂、成本高，C、D 是开环的优点，不选。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>闭环优点：抗扰、精度高、灵敏度低；缺点：复杂、成本高、可能不稳定。</div>
+</div></details></article>
+<article class="t-q" id="tq-40" data-qid="S3-40" data-type="多选题" data-answer="ABC" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第40题" data-kp-title="">
+<div class="q-head"><span class="q-no">40</span><span class="q-type multi">多选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第40题</span></div>
+<div class="q-stem">串联校正网络的类型有（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">超前校正</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">滞后校正</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">超前滞后校正</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">比例校正</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．超前校正；B．滞后校正；C．超前滞后校正</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>串联校正网络按作用分为：超前校正（A）、滞后校正（B）、滞后-超前校正（C）。比例校正只是增益调整，不属于串联校正网络的分类（D 不选）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>串联校正装置串联在前向通道；类型：超前、滞后、滞后-超前。</div>
+</div></details></article>
+<article class="t-q" id="tq-41" data-qid="S3-41" data-type="判断题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第41题" data-kp-title="">
+<div class="q-head"><span class="q-no">41</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第41题</span></div>
+<div class="q-stem">负反馈可以减小系统误差并改善系统性能。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。负反馈使偏差 <code>e=r−b</code> 不断减小，闭环系统按偏差自动纠正输出，可以减小稳态误差（提高精度）、抑制回路内扰动、减小参数波动影响，从而改善系统性能。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>负反馈：<code>e=r−b</code>；闭环 <code>Φ=G/(1+GH)</code>；灵敏度降低为开环的 <code>1/(1+GH)</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-42" data-qid="S3-42" data-type="判断题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第42题" data-kp-title="">
+<div class="q-head"><span class="q-no">42</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第42题</span></div>
+<div class="q-stem">系统带宽越宽，响应速度越快。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。带宽 <code>ωb</code> 是闭环幅频降到低频值 0.707（−3 dB）的频率，带宽越宽说明系统能通过更高频率的信号，响应速度越快（调节时间越短）；代价是高频噪声更容易通过，抗高频干扰能力变差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>一阶：<code>ωb=1/T</code>，<code>ts(2%)=4T=4/ωb</code>；带宽与响应速度近似成正比，与 ts 近似成反比。</div>
+</div></details></article>
+<article class="t-q" id="tq-43" data-qid="S3-43" data-type="判断题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第43题" data-kp-title="">
+<div class="q-head"><span class="q-no">43</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第43题</span></div>
+<div class="q-stem">PID控制器中积分环节会增大系统稳态误差。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．错误</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>错误。积分作用对偏差累积，直到偏差为零，作用是<b>消除（减小）稳态误差</b>、提高系统型别；它的副作用是增大超调、降低稳定性，而不是增大稳态误差。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>I：<code>Kp/(Ti s)</code>，型别 v 加 1，<code>e<sub>ss</sub></code> 减小或为 0；代价是相位滞后、超调增大。</div>
+</div></details></article>
+<article class="t-q" id="tq-44" data-qid="S3-44" data-type="判断题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第44题" data-kp-title="">
+<div class="q-head"><span class="q-no">44</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第44题</span></div>
+<div class="q-stem">二阶系统阻尼比越小，超调量越大。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。欠阻尼二阶系统 <code>σ%=e^(−ζπ/√(1−ζ²))×100%</code> 只与 ζ 有关：ζ 越小，指数绝对值越大，<code>σ%</code> 越大、振荡越剧烈；ζ 越大超调越小。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>ζ=0.2→52.7%；ζ=0.4→25.4%；ζ=0.5→16.3%；ζ=0.6→9.5%；ζ=0.707→4.3%。</div>
+</div></details></article>
+<article class="t-q" id="tq-45" data-qid="S3-45" data-type="判断题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第45题" data-kp-title="">
+<div class="q-head"><span class="q-no">45</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第45题</span></div>
+<div class="q-stem">Z变换用于离散时间（采样）系统分析。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。Z 变换把离散时间序列（采样信号）<code>x(kT)</code> 变为 z 的幂级数 <code>X(z)=Σx(kT)z^(−k)</code>，把差分方程变成代数方程，用于离散（采样）系统的分析与设计；连续系统用拉氏变换。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>X(z)=Σ<sub>k=0</sub>^∞ x(kT)z^(−k)</code>；<code>z=e^(sT)</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-46" data-qid="S3-46" data-type="判断题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第46题" data-kp-title="">
+<div class="q-head"><span class="q-no">46</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第46题</span></div>
+<div class="q-stem">前向通道传递函数与反馈通道传递函数之积是开环传递函数。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。典型负反馈结构中，前向通道传递函数 G(s) 与反馈通道传递函数 H(s) 之积 <code>G(s)H(s)</code> 称为开环传递函数（即将主反馈断开后前向通道与反馈通道串接的传递函数），它与闭环传递函数 <code>G/(1+GH)</code> 的分子 G 不同。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>开环传递函数 <code>G<sub>k</sub>(s)=G(s)H(s)</code>；闭环特征方程 <code>1+G(s)H(s)=0</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-47" data-qid="S3-47" data-type="判断题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第47题" data-kp-title="">
+<div class="q-head"><span class="q-no">47</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第47题</span></div>
+<div class="q-stem">根轨迹分离点处，多条根轨迹分支从该点分出或汇合。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。分离点（会合点）是根轨迹上多条分支相遇后分开或汇合的点，此处特征方程出现重根，满足 <code>dK*/ds=0</code>。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>分离点：<code>dK*/ds=0</code> 或 <code>Σ1/(d−p<sub>i</sub>)=Σ1/(d−z<sub>j</sub>)</code>。</div>
+</div></details></article>
+<article class="t-q" id="tq-48" data-qid="S3-48" data-type="判断题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第48题" data-kp-title="">
+<div class="q-head"><span class="q-no">48</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第48题</span></div>
+<div class="q-stem">增大开环增益总能改善系统的相位裕量。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．错误</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>错误。增大开环增益 K 使幅频曲线整体上移、截止频率 ωc 右移，而一般相频特性随 ω 增大滞后越多，因此相角裕量 γ 通常会<b>减小</b>（幅值裕量也减小），稳定性变差，而不是“总能改善”。“总能改善相位裕量”的说法不成立；超前校正才能直接提高相位裕量。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>γ=180°+φ(ωc)</code>；K↑ → ωc↑ → φ(ωc) 更负 → γ↓。</div>
+</div></details></article>
+<article class="t-q" id="tq-49" data-qid="S3-49" data-type="判断题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第49题" data-kp-title="">
+<div class="q-head"><span class="q-no">49</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第49题</span></div>
+<div class="q-stem">相平面法适合分析一阶和二阶非线性系统。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。相平面法在由状态变量 <code>x</code> 与 <code>ẋ</code> 构成的相平面上作运动轨迹，用图解法分析稳定性、极限环等，<b>适用于一阶、二阶非线性系统</b>；高阶系统相平面维数过高不便于作图。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>相平面：<code>x</code>–<code>ẋ</code> 平面；相轨迹由 <code>dẋ/dx·ẋ=f(x,ẋ)</code> 确定（二阶）。</div>
+</div></details></article>
+<article class="t-q" id="tq-50" data-qid="S3-50" data-type="判断题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第50题" data-kp-title="">
+<div class="q-head"><span class="q-no">50</span><span class="q-type judge">判断题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第50题</span></div>
+<div class="q-stem">积分控制器（I）可以消除系统稳态误差。（  ）</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正确</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">错误</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．正确</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>正确。积分控制 I 对偏差持续累积，只要偏差不为零积分作用就继续增大控制量，直到偏差为零，因此能<b>消除系统稳态误差</b>（把系统型别提高一阶）。代价是相位滞后、超调增大、可能降低稳定性。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G<sub>I</sub>(s)=Kp/(Ti s)</code>；I 作用：型别 +1 → 消除对应输入的稳态误差。</div>
+</div></details></article>
+<div class="t-actions"><span class="hint">做完后点击右侧按钮交卷；未答题目按 0 分计，正确答案会一并显示。</span><button type="button" class="btn primary" id="btn-submit-bottom">交卷并查看解析</button></div>
+</article>
+    </main>
+  </div>
+  <script src="../assets/app.js"></script>
+  <script>document.addEventListener("click",function(e){if(e.target&&e.target.id==="btn-submit-bottom"){var b=document.getElementById("btn-submit");if(b)b.click();}});</script>
+</body>
+</html>

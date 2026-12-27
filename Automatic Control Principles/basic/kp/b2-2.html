@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b2-2 典型环节及其传递函数 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link active" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b2-2 典型环节及其传递函数">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第2章 · 控制系统的数学模型 / 知识点 05</div>
+<h1>b2-2 · 典型环节及其传递函数</h1>
+<div class="meta-row"><span class="tag">第2章 · 控制系统的数学模型</span><span class="tag">4 题</span><span class="tag">单选 4</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">有哪些典型环节？比例、积分、惯性、振荡、微分、纯延迟环节的传递函数怎么写？振荡环节的分母长什么样？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">自动控制系统由若干“典型环节”组成，记住它们的传递函数是后面画 Bode 图、判断稳定性的前提。</p>
+<h3>1. 典型环节一览表</h3>
+<div class="formula-card"><div class="fc-title">六种典型环节（其余为组合）</div><ul>
+<li><b>比例环节（放大环节）</b>：<code>G(s)=K</code>，输出成比例复现输入。</li>
+<li><b>积分环节</b>：<code>G(s)=1/s</code>（带增益为 <code>K/s</code>）。</li>
+<li><b>惯性环节（一阶惯性）</b>：<code>G(s)=1/(Ts+1)</code> 或 <code>K/(Ts+1)</code>，<code>T</code> 为时间常数，极点为 <code>s=−1/T</code>。</li>
+<li><b>振荡环节（二阶振荡）</b>：<code>G(s)=ω_n²/(s²+2ζω_n s+ω_n²) = 1/(T²s²+2ζTs+1)</code>，其中 <code>ω_n=1/T</code>，阻尼比 <code>0&lt;ζ&lt;1</code>。分母多项式就是 <code>s²+2ζω_n s+ω_n²</code>。</li>
+<li><b>微分环节</b>：理想微分 <code>G(s)=s</code>；一阶微分（比例微分）<code>G(s)=Ts+1</code>；二阶微分 <code>τ²s²+2ζτs+1</code>。</li>
+<li><b>纯延迟环节（延时环节）</b>：<code>G(s)=e^(−τs)</code>，输出比输入滞后时间 <code>τ</code>。</li>
+</ul></div>
+<h3>2. 容易混淆的几个参数关系</h3>
+<ul>
+<li>惯性环节标准形式 <code>1/(Ts+1)</code>：先把常数项化为 1 才能直接读时间常数。例如 <code>G(s)=4/(0.5s+2)</code>，分子分母同除 2 得 <code>2/(0.25s+1)</code>，所以 <code>T=0.25</code>，不是 0.5，也不是 2。</li>
+<li>振荡环节里 <code>ω_n</code> 是自然振荡角频率，<code>ζ</code> 是阻尼比；标准形式分母中 <code>s²</code> 系数为 1，中间项系数为 <code>2ζω_n</code>，常数项为 <code>ω_n²</code>。</li>
+<li>比例环节传递函数是常数 <code>K</code>；积分环节是 <code>1/s</code>（<code>1/s</code> 不要写成 <code>s</code>，<code>s</code> 是理想微分）。</li>
+<li>纯延迟环节的传递函数是 <code>e^(−τs)</code>，不是 <code>e^(τs)</code>，也不是 <code>1/(τs+1)</code>（后者是惯性环节）。</li>
+</ul>
+<div class="tip-box"><div class="tb-title">易错提醒</div><ul>
+<li>“振荡环节属于一阶典型环节”错误，它是<b>二阶</b>环节（分母二次）。</li>
+<li>惯性环节与一阶微分环节互为倒数；<code>Ts+1</code>（零点 <code>−1/T</code>）不是惯性环节。</li>
+</ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（4 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-18" title="二阶振荡环节的传递函数分母多项式为（ ）。">01</a> <a href="#q-S2-14" title="积分环节的传递函数为（ ）。">02</a> <a href="#q-S2-28" title="比例环节的传递函数为（ ）。">03</a> <a href="#q-S3-08" title="纯延迟环节的传递函数为（ ）。">04</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（4）</option><option value="单选题">单选题（4）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">4 题</span></div>
+<article class="q-card" id="q-S1-18" data-qid="S1-18" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第1套）· 第18题" data-href="basic/kp/b2-2.html#q-S1-18">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第18题</span></div>
+<div class="q-stem">二阶振荡环节的传递函数分母多项式为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">s²+2ζω<sub>n</sub>s+ω<sub>n</sub>²</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">s²-2ζω<sub>n</sub>s+ω<sub>n</sub>²</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">s+1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">s²+ω<sub>n</sub>²</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．s²+2ζωns+ωn²</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>二阶振荡环节的标准形式是 <code>G(s)=ωn²/(s²+2ζωn s+ωn²)</code>，分母多项式为 <code>s²+2ζωn s+ωn²</code>，A 正确。B 中间项符号为负（会变成右半平面极点、不稳定），不是标准振荡环节；C 是一阶惯性环节的分母；D 缺少中间项，是 ζ=0 的无阻尼环节，不能作为一般振荡环节标准式。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>G(s)=ωn²/(s²+2ζωn s+ωn²)=1/(T²s²+2ζTs+1)</code>，<code>0&lt;ζ&lt;1</code>，<code>T=1/ωn</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-14" data-qid="S2-14" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第2套）· 第14题" data-href="basic/kp/b2-2.html#q-S2-14">
+<div class="q-head"><span class="q-no">02</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第14题</span></div>
+<div class="q-stem">积分环节的传递函数为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">s</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">K</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">Ts+1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">1/s</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．1/s</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>积分环节的传递函数为 <code>1/s</code>（带增益为 <code>K/s</code>），D 正确。A <code>s</code> 是理想微分环节；B <code>K</code> 是比例环节；C <code>Ts+1</code> 是一阶微分环节（比例微分）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>积分环节 <code>G(s)=1/s</code>；<code>A=1/ω</code>，<code>φ=−90°</code>，Bode 斜率 −20 dB/dec。</div>
+</div></details></article>
+<article class="q-card" id="q-S2-28" data-qid="S2-28" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第2套）· 第28题" data-href="basic/kp/b2-2.html#q-S2-28">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第2套）· 第28题</span></div>
+<div class="q-stem">比例环节的传递函数为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1/(Ts+1)</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">K</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">K/s</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">Ks</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．K</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>比例环节的传递函数是常数 <code>G(s)=K</code>，输出与输入成比例，B 正确。A 是惯性环节；C 是积分环节；D 是理想微分环节（带增益 K）。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>比例：<code>G(s)=K</code>；单位阶跃响应 <code>c(t)=K</code>。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-08" data-qid="S3-08" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第8题" data-href="basic/kp/b2-2.html#q-S3-08">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第8题</span></div>
+<div class="q-stem">纯延迟环节的传递函数为（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">1/(τs+1)</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">e^(-τs)</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">τs+1</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">e^(τs)</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．e^(-τs)</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>纯延迟环节输出 <code>c(t)=r(t−τ)</code>，由延迟定理其传递函数为 <code>e^(−τs)</code>，B 正确。A <code>1/(τs+1)</code> 是惯性环节；C <code>τs+1</code> 是一阶微分环节；D <code>e^(τs)</code> 是超前（非因果）函数，不是延迟环节。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>纯延迟：<code>G(s)=e^(−τs)</code>；频率特性 <code>A=1（0 dB）</code>，<code>φ=−ωτ</code>。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b2-2" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b2-1.html"><span class="dir">← 上一个知识点</span><span class="title">b2-1 微分方程与传递函数</span></a>
+<a class="pager-link next" href="b2-3.html"><span class="dir">下一个知识点 →</span><span class="title">b2-3 方框图化简与信号流图</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>b1-3 控制系统的分类、发展简史与性能要求 · 基础专栏 · 自动控制原理题库</title>
+  <link rel="stylesheet" href="../../assets/book.css" />
+</head>
+<body class="col-basic">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="book-header">
+    <button type="button" class="icon-btn" id="btn-menu" aria-label="目录" title="展开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="book-brand" href="../../index.html"><span class="brand-mark">自控</span><span class="bt">自动控制原理题库</span></a>
+    <div class="search-wrap">
+      <input type="search" id="search-input" aria-label="搜索知识点、题目或解析" placeholder="搜索知识点、题目、公式…（如：劳斯 / 相角裕度 / 分离点）" autocomplete="off" aria-controls="search-results" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  </header>
+  <div class="book-shell">
+    <aside class="book-sidebar" id="sidebar"><div class="side-progress" id="side-progress">0% · 0/28 知识点完成</div>
+<div class="side-home-links"><a href="../../index.html">学习首页</a><a href="../../basic/index.html">基础专栏</a><a href="../../advanced/index.html">拔高专栏</a><a href="../review.html">错题复习</a></div>
+<nav class="side-nav">
+<div class="side-label">基础专栏</div>
+<a class="side-link" href="../index.html">专栏首页与学习概览</a>
+<div class="side-label">三套题目 · 单独测试</div>
+<a class="side-link" href="../test-1.html"><span class="num">T1</span><span class="t">模拟卷第1套</span></a>
+<a class="side-link" href="../test-2.html"><span class="num">T2</span><span class="t">模拟卷第2套</span></a>
+<a class="side-link" href="../test-3.html"><span class="num">T3</span><span class="t">模拟卷第3套</span></a>
+<div class="side-label">第1章 · 自动控制的一般概念</div>
+<a class="side-link ch-link" data-lesson="b1-1" href="b1-1.html"><span class="dot"></span><span class="num">01</span><span class="t">b1-1 自动控制与反馈控制的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b1-2" href="b1-2.html"><span class="dot"></span><span class="num">02</span><span class="t">b1-2 控制系统的组成与方框图</span></a>
+<a class="side-link ch-link active" data-lesson="b1-3" href="b1-3.html"><span class="dot"></span><span class="num">03</span><span class="t">b1-3 控制系统的分类、发展简史与性能要求</span></a>
+<div class="side-label">第2章 · 控制系统的数学模型</div>
+<a class="side-link ch-link" data-lesson="b2-1" href="b2-1.html"><span class="dot"></span><span class="num">04</span><span class="t">b2-1 微分方程与传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-2" href="b2-2.html"><span class="dot"></span><span class="num">05</span><span class="t">b2-2 典型环节及其传递函数</span></a>
+<a class="side-link ch-link" data-lesson="b2-3" href="b2-3.html"><span class="dot"></span><span class="num">06</span><span class="t">b2-3 方框图化简与信号流图</span></a>
+<a class="side-link ch-link" data-lesson="b2-4" href="b2-4.html"><span class="dot"></span><span class="num">07</span><span class="t">b2-4 闭环传递函数与特征方程</span></a>
+<div class="side-label">第3章 · 线性系统的时域分析法</div>
+<a class="side-link ch-link" data-lesson="b3-1" href="b3-1.html"><span class="dot"></span><span class="num">08</span><span class="t">b3-1 一阶系统的时域响应</span></a>
+<a class="side-link ch-link" data-lesson="b3-2" href="b3-2.html"><span class="dot"></span><span class="num">09</span><span class="t">b3-2 二阶系统标准形式与阻尼状态</span></a>
+<a class="side-link ch-link" data-lesson="b3-3" href="b3-3.html"><span class="dot"></span><span class="num">10</span><span class="t">b3-3 二阶系统动态性能指标</span></a>
+<a class="side-link ch-link" data-lesson="b3-4" href="b3-4.html"><span class="dot"></span><span class="num">11</span><span class="t">b3-4 系统稳定性与劳斯判据</span></a>
+<a class="side-link ch-link" data-lesson="b3-5" href="b3-5.html"><span class="dot"></span><span class="num">12</span><span class="t">b3-5 稳态误差、系统型别与静态误差系数</span></a>
+<div class="side-label">第4章 · 根轨迹法</div>
+<a class="side-link ch-link" data-lesson="b4-1" href="b4-1.html"><span class="dot"></span><span class="num">13</span><span class="t">b4-1 根轨迹的概念与基本方程</span></a>
+<a class="side-link ch-link" data-lesson="b4-2" href="b4-2.html"><span class="dot"></span><span class="num">14</span><span class="t">b4-2 根轨迹的绘制法则与参数计算</span></a>
+<div class="side-label">第5章 · 线性系统的频域分析法</div>
+<a class="side-link ch-link" data-lesson="b5-1" href="b5-1.html"><span class="dot"></span><span class="num">15</span><span class="t">b5-1 频率特性的基本概念与 Nyquist 图</span></a>
+<a class="side-link ch-link" data-lesson="b5-2" href="b5-2.html"><span class="dot"></span><span class="num">16</span><span class="t">b5-2 典型环节的频率特性</span></a>
+<a class="side-link ch-link" data-lesson="b5-3" href="b5-3.html"><span class="dot"></span><span class="num">17</span><span class="t">b5-3 Bode 图与开环频率特性计算</span></a>
+<a class="side-link ch-link" data-lesson="b5-4" href="b5-4.html"><span class="dot"></span><span class="num">18</span><span class="t">b5-4 截止频率、相角裕度与幅值裕度</span></a>
+<a class="side-link ch-link" data-lesson="b5-5" href="b5-5.html"><span class="dot"></span><span class="num">19</span><span class="t">b5-5 Nyquist 稳定判据与最小相位系统</span></a>
+<a class="side-link ch-link" data-lesson="b5-6" href="b5-6.html"><span class="dot"></span><span class="num">20</span><span class="t">b5-6 谐振峰值、带宽与频域性能指标</span></a>
+<div class="side-label">第6章 · 线性系统的校正方法</div>
+<a class="side-link ch-link" data-lesson="b6-1" href="b6-1.html"><span class="dot"></span><span class="num">21</span><span class="t">b6-1 校正的基本概念与串联校正类型</span></a>
+<a class="side-link ch-link" data-lesson="b6-2" href="b6-2.html"><span class="dot"></span><span class="num">22</span><span class="t">b6-2 相位超前校正</span></a>
+<a class="side-link ch-link" data-lesson="b6-3" href="b6-3.html"><span class="dot"></span><span class="num">23</span><span class="t">b6-3 相位滞后校正与 PI 控制</span></a>
+<a class="side-link ch-link" data-lesson="b6-4" href="b6-4.html"><span class="dot"></span><span class="num">24</span><span class="t">b6-4 PID 控制器的比例、积分、微分作用</span></a>
+<a class="side-link ch-link" data-lesson="b6-5" href="b6-5.html"><span class="dot"></span><span class="num">25</span><span class="t">b6-5 反馈校正与复合控制</span></a>
+<div class="side-label">第7章 · 离散、非线性与现代控制初步</div>
+<a class="side-link ch-link" data-lesson="b7-1" href="b7-1.html"><span class="dot"></span><span class="num">26</span><span class="t">b7-1 离散控制系统的基本概念</span></a>
+<a class="side-link ch-link" data-lesson="b7-2" href="b7-2.html"><span class="dot"></span><span class="num">27</span><span class="t">b7-2 非线性控制系统及其分析方法</span></a>
+<a class="side-link ch-link" data-lesson="b7-3" href="b7-3.html"><span class="dot"></span><span class="num">28</span><span class="t">b7-3 现代控制理论初步：状态反馈与能控能观</span></a>
+<div class="side-label">学习工具</div>
+<a class="side-link" href="../review.html">错题复习</a>
+</nav></aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="book-main" id="main" tabindex="-1">
+<article class="chapter" data-kp-title="b1-3 控制系统的分类、发展简史与性能要求">
+<div class="crumb"><a href="../../index.html">学习首页</a> / <a href="../index.html">基础专栏</a> / 第1章 · 自动控制的一般概念 / 知识点 03</div>
+<h1>b1-3 · 控制系统的分类、发展简史与性能要求</h1>
+<div class="meta-row"><span class="tag">第1章 · 自动控制的一般概念</span><span class="tag">5 题</span><span class="tag">单选 3 · 多选 2</span><a class="tag accent" href="#questions">跳到题目</a></div>
+<p class="lead">控制系统怎样分类？自动控制理论经历了哪几个发展阶段？评价系统好坏看哪三个字？常用典型输入信号有哪些？</p>
+<section class="kp-theory" aria-label="知识点精讲">
+<div class="kp-theory-head"><span class="kp-badge">知识点精讲</span><h2>做题前先读：本页题目用到的全部知识点</h2></div>
+
+<p class="kp-intro">这一节几乎全是选择题的“送分点”：知道分类标准、发展阶段、性能要求（稳、准、快）和五种典型输入信号即可。</p>
+<h3>1. 自动控制系统的分类</h3>
+<ul>
+<li><b>按有无反馈</b>：开环控制系统、闭环控制系统、复合控制系统（开环与闭环的组合）。</li>
+<li><b>按给定信号形式</b>：恒值控制（给定为常量）、随动控制（给定任意变化）、程序控制（给定按预定程序变化）。</li>
+<li><b>按信号性质</b>：连续控制系统（模拟控制）与<b>离散控制系统</b>（含采样器、数字控制器，信号在时间上离散）。</li>
+<li><b>按系统特性</b>：线性与非线性；定常（时不变）与时变。</li>
+<li><b>按输入输出个数</b>：单输入单输出（SISO）与多输入多输出（MIMO）。</li>
+</ul>
+<h3>2. 自动控制理论发展的三个阶段</h3>
+<div class="formula-card"><div class="fc-title">发展简史（选择题常考“第一阶段”）</div><ul>
+<li><b>第一阶段——经典控制理论</b>：20 世纪 40～50 年代形成，以<b>传递函数</b>为基础，研究单输入单输出线性定常系统，方法有时域分析法、根轨迹法、频域分析法。</li>
+<li><b>第二阶段——现代控制理论</b>：20 世纪 60 年代后，以<b>状态空间法</b>为基础，能处理多变量、时变、非线性系统，包括能控性、能观性、状态反馈、最优控制等。</li>
+<li><b>第三阶段——智能控制理论</b>：模糊控制、神经网络控制、专家控制等，面向复杂、不确定系统。</li>
+</ul></div>
+<h3>3. 对控制系统的基本要求：稳、准、快</h3>
+<ul>
+<li><b>稳定性（稳）</b>：系统受扰动后能回到原来的平衡状态，是系统能正常工作的<b>前提</b>（最基本要求）。</li>
+<li><b>准确性（准）</b>：稳态时输出与给定值之间的误差（稳态误差）足够小。</li>
+<li><b>快速性（快）</b>：过渡过程时间短、响应快，由动态性能指标（上升时间、超调量、调节时间等）衡量。</li>
+</ul>
+<h3>4. 典型输入信号（典型外作用）</h3>
+<div class="formula-card"><div class="fc-title">常用的典型输入信号</div><ul>
+<li><b>阶跃信号</b>：<code>r(t)=R·1(t)</code>，单位阶跃 <code>r(t)=1(t)</code>，拉氏变换 <code>1/s</code>。用来考察稳态精度和动态性能。</li>
+<li><b>斜坡信号（速度输入）</b>：<code>r(t)=v t</code>，单位斜坡 <code>r(t)=t</code>，拉氏变换 <code>1/s²</code>。</li>
+<li><b>加速度信号（抛物线输入）</b>：<code>r(t)=a t²/2</code>，拉氏变换 <code>1/s³</code>。</li>
+<li><b>脉冲信号</b>：单位脉冲 <code>δ(t)</code>，拉氏变换 <code>1</code>。</li>
+<li><b>正弦信号</b>：<code>r(t)=A sin ωt</code>，用于频率特性分析。</li>
+<li><b>随机信号不是典型输入信号</b>：它的规律未知，不能作为统一测试系统的典型外作用。</li>
+</ul></div>
+<div class="tip-box"><div class="tb-title">易错提醒</div>
+<ul><li>“复合控制系统”是<b>开环与闭环</b>的组合，不是“正反馈与负反馈”“线性与非线性”的组合。</li>
+<li>恒值控制系统的给定量是<b>常量</b>。</li></ul></div>
+
+</section>
+<h2 id="questions">本知识点题目（5 题）</h2>
+<div class="on-page-toc"><span>本页题目</span><a href="#q-S1-25" title="自动控制理论发展的第一阶段是（ ）。">01</a> <a href="#q-S1-32" title="控制系统的典型输入信号有（ ）。">02</a> <a href="#q-S3-01" title="在恒值控制系统中，给定量是（ ）。">03</a> <a href="#q-S3-11" title="复合控制系统是（ ）的组合。">04</a> <a href="#q-S3-36" title="控制系统的典型输入信号有（ ）。">05</a></div>
+<div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（5）</option><option value="单选题">单选题（3）</option><option value="多选题">多选题（2）</option></select>
+<button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">5 题</span></div>
+<article class="q-card" id="q-S1-25" data-qid="S1-25" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第1套）· 第25题" data-href="basic/kp/b1-3.html#q-S1-25">
+<div class="q-head"><span class="q-no">01</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第25题</span></div>
+<div class="q-stem">自动控制理论发展的第一阶段是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">智能控制理论</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">现代控制理论</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">经典控制理论</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">鲁棒控制理论</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．经典控制理论</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>自动控制理论发展第一阶段是<b>经典控制理论</b>（20 世纪 40～50 年代，以传递函数为基础，研究单输入单输出线性定常系统），C 正确。A 智能控制是第三阶段；B 现代控制是第二阶段（状态空间法）；D 鲁棒控制属于现代控制理论的分支。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>经典控制（传递函数，时域/根轨迹/频域）→ 现代控制（状态空间）→ 智能控制（模糊、神经网络、专家系统）。</div>
+</div></details></article>
+<article class="q-card" id="q-S1-32" data-qid="S1-32" data-type="多选题" data-answer="ABC" data-col="basic" data-src="模拟试卷（第1套）· 第32题" data-href="basic/kp/b1-3.html#q-S1-32">
+<div class="q-head"><span class="q-no">02</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第1套）· 第32题</span></div>
+<div class="q-stem">控制系统的典型输入信号有（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">阶跃信号</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">斜坡信号</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">正弦信号</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">随机信号</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．阶跃信号；B．斜坡信号；C．正弦信号</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>常用的典型输入信号有<b>阶跃、斜坡、加速度（抛物线）、脉冲、正弦</b>信号，所以 A、B、C 正确。随机信号的规律未知、不能重复，不能作为统一的典型外作用来测试系统，D 不选。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>阶跃 <code>1(t)↔1/s</code>；斜坡 <code>t↔1/s²</code>；抛物线 <code>t²/2↔1/s³</code>；脉冲 <code>δ(t)↔1</code>；正弦 <code>sinωt</code> 用于频域分析。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-01" data-qid="S3-01" data-type="单选题" data-answer="D" data-col="basic" data-src="模拟试卷（第3套）· 第1题" data-href="basic/kp/b1-3.html#q-S3-01">
+<div class="q-head"><span class="q-no">03</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第1题</span></div>
+<div class="q-stem">在恒值控制系统中，给定量是（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">随机量</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">周期量</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">时变量</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">常量</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">D．常量</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>恒值控制系统的<b>给定量是常量（不变）</b>，控制任务是在扰动下把被控量维持在给定值，如恒温、恒压、恒速，D 正确。随动系统的给定才是任意变化的时变量；随机量、周期量都不是恒值系统给定量的特征。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>恒值：给定为常量（如恒温箱）；随动：给定任意变化（如雷达跟踪）；程序：给定按程序变化（如数控）。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-11" data-qid="S3-11" data-type="单选题" data-answer="C" data-col="basic" data-src="模拟试卷（第3套）· 第11题" data-href="basic/kp/b1-3.html#q-S3-11">
+<div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第11题</span></div>
+<div class="q-stem">复合控制系统是（  ）的组合。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">正反馈与负反馈</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">线性与非线性控制</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">开环与闭环控制</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">连续与离散控制</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">C．开环与闭环控制</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>复合控制系统是<b>开环控制（前馈）与闭环控制（反馈）相结合</b>的控制方式，C 正确。正反馈/负反馈是按反馈极性分，线性/非线性是按系统特性分，连续/离散是按信号形式分，都不是复合控制的定义。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>复合控制 = 前馈（开环）+ 反馈（闭环）；用于同时提高精度与稳定性。</div>
+</div></details></article>
+<article class="q-card" id="q-S3-36" data-qid="S3-36" data-type="多选题" data-answer="ABC" data-col="basic" data-src="模拟试卷（第3套）· 第36题" data-href="basic/kp/b1-3.html#q-S3-36">
+<div class="q-head"><span class="q-no">05</span><span class="q-type multi">多选题</span>
+<span class="q-src">出处：模拟试卷（第3套）· 第36题</span></div>
+<div class="q-stem">控制系统的典型输入信号有（  ）。</div>
+<div class="q-opts" role="group" aria-label="选项">
+<button type="button" class="q-opt" data-opt="A"><span class="ol">A.</span><span class="ot">阶跃信号</span></button>
+<button type="button" class="q-opt" data-opt="B"><span class="ol">B.</span><span class="ot">斜坡信号</span></button>
+<button type="button" class="q-opt" data-opt="C"><span class="ol">C.</span><span class="ot">正弦信号</span></button>
+<button type="button" class="q-opt" data-opt="D"><span class="ol">D.</span><span class="ot">随机信号</span></button>
+</div>
+<div class="q-foot"><span class="q-fb" role="status"></span>
+<button type="button" class="q-btn q-submit" disabled>提交答案</button>
+<button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
+<button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
+<details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．阶跃信号；B．斜坡信号；C．正弦信号</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>典型输入信号有阶跃、斜坡、加速度（抛物线）、脉冲、正弦，A、B、C 正确。随机信号规律未知，不能作为统一的典型外作用，D 不选。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>阶跃 1/s；斜坡 1/s²；抛物线 1/s³；脉冲 1；正弦用于频率特性。</div>
+</div></details></article>
+<footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b1-3" aria-pressed="false">标记为已完成</button>
+<div class="pager">
+<a class="pager-link prev" href="b1-2.html"><span class="dir">← 上一个知识点</span><span class="title">b1-2 控制系统的组成与方框图</span></a>
+<a class="pager-link next" href="b2-1.html"><span class="dir">下一个知识点 →</span><span class="title">b2-1 微分方程与传递函数</span></a>
+</div></footer></article>
+    </main>
+  </div>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>
