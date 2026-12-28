@@ -337,7 +337,7 @@ theory=r'''
 <h3>1. 传递函数与零极点位置</h3>
 <div class="formula-card"><div class="fc-title">无源/有源超前网络（本课程采用形式）</div><ul>
 <li><code>G_c(s) = (1 + aTs)/(1 + Ts)</code>，其中 <code>a&gt;1</code>，<code>T&gt;0</code>。</li>
-<li><b>零点</b> <code>−1/(aT)</code>，<b>极点</b> <code>−1/T</code>。因为 <code>a&gt;1</code>，所以 <code>1/(aT)&lt;1/T</code>，即<b>零点在极点的左侧</b>（更靠近负实轴无穷远处）——这是超前网络的结构特征。</li>
+<li><b>零点</b> <code>−1/(aT)</code>，<b>极点</b> <code>−1/T</code>。因为 <code>a&gt;1</code>，所以 <code>1/(aT)&lt;1/T</code>，即 <code>−1/T &lt; −1/(aT)</code>：<b>极点在零点左侧</b>（零点更靠近虚轴/原点，低频侧先由零点提供超前相角）——这是超前网络的结构特征，也是第 3 套第 5 题选 B 的依据。</li>
 <li>低频增益为 1（0 dB）；高频增益为 <code>a</code>（<code>20lg a</code> dB），即高频段增益是低频段的 a 倍。</li>
 </ul></div>
 <h3>2. 三个核心公式</h3>
@@ -361,7 +361,7 @@ theory=r'''
 <li><b>不适用</b>：想要大幅提高稳态精度（它对低频增益和系统型别没有改善，需靠滞后校正或滞后-超前校正）。</li>
 </ul>
 <div class="tip-box"><div class="tb-title">易错提醒</div><ul>
-<li>超前网络是“零点在极点左边”；“极点在零点左边”是滞后网络。</li>
+<li>超前网络是“<b>极点</b>在零点左边”；“零点在极点左边”是滞后网络。</li>
 <li>超前校正放大的是<b>高频</b>增益 a 倍，不是低频增益；低频增益仍为 1。</li>
 <li>超前校正不适合用来“大幅减小稳态误差”。</li>
 </ul></div>
@@ -373,7 +373,7 @@ theory=r'''
 <p class="kp-intro">滞后校正的思路与超前相反：压低中高频增益，让截止频率向左移，从而借用低频段原有的相角储备；同时相对提高低频增益、改善稳态精度。</p>
 <h3>1. 传递函数与特征</h3>
 <div class="formula-card"><div class="fc-title">滞后网络 Gc(s) = (1+Ts)/(1+βTs)，β&gt;1</div><ul>
-<li><b>零点</b> <code>−1/T</code>，<b>极点</b> <code>−1/(βT)</code>；<code>β&gt;1</code> → <code>1/(βT)&lt;1/T</code>，即<b>极点在零点左侧</b>（负实轴上更靠左）。</li>
+<li><b>零点</b> <code>−1/T</code>，<b>极点</b> <code>−1/(βT)</code>；<code>β&gt;1</code> ⇒ <code>−1/T &lt; −1/(βT)</code>，零点在极点<b>左侧</b>，极点转折频率更低。</li>
 <li><b>转折频率</b>：极点频率（第一个转折）<code>ω₁=1/(βT)</code>，零点频率（第二个转折）<code>ω₂=1/T</code>。</li>
 <li>低频增益为 1；<b>高频增益为 1/β</b>（衰减为原来的 1/β）；相对高频而言，低频增益是 β 倍。</li>
 <li><b>相角</b>：<code>φ(ω)=arctan(ωT)−arctan(ωβT)</code>，恒为负（滞后）；最大滞后角 <code>φ_m=arcsin［(β−1)/(β+1)］</code>，出现在 <code>ω_m=1/(T√β)</code>。</li>
@@ -398,7 +398,7 @@ theory=r'''
 <li>所以“PI 控制器相当于<b>滞后</b>校正”，不是超前、比例或超前滞后校正。</li>
 </ul></div>
 <div class="tip-box"><div class="tb-title">易错提醒</div><ul>
-<li>滞后网络：<b>极点</b>在零点左侧（<code>−1/(βT)</code> 在 <code>−1/T</code> 左边），转折频率是 <code>1/(βT)</code> 与 <code>1/T</code>。</li>
+<li>滞后网络：<b>零点</b>在极点左侧（<code>−1/T</code> 在 <code>−1/(βT)</code> 左边），转折频率是 <code>1/(βT)</code> 与 <code>1/T</code>。</li>
 <li>滞后校正“低频增益提高 β 倍（或高频衰减为 1/β）”，不是提高带宽。</li>
 <li>滞后校正产生负相移，设计时要避免在截止频率处相角损失过大。</li>
 </ul></div>

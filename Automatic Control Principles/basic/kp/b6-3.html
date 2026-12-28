@@ -78,7 +78,7 @@
 <p class="kp-intro">滞后校正的思路与超前相反：压低中高频增益，让截止频率向左移，从而借用低频段原有的相角储备；同时相对提高低频增益、改善稳态精度。</p>
 <h3>1. 传递函数与特征</h3>
 <div class="formula-card"><div class="fc-title">滞后网络 Gc(s) = (1+Ts)/(1+βTs)，β&gt;1</div><ul>
-<li><b>零点</b> <code>−1/T</code>，<b>极点</b> <code>−1/(βT)</code>；<code>β&gt;1</code> → <code>1/(βT)&lt;1/T</code>，即<b>极点在零点左侧</b>（负实轴上更靠左）。</li>
+<li><b>零点</b> <code>−1/T</code>，<b>极点</b> <code>−1/(βT)</code>；<code>β&gt;1</code> → <code>1/(βT)&lt;1/T</code>，即 <code>−1/T &lt; −1/(βT)</code>，<b>零点在极点左侧</b>（零点更远离原点）。</li>
 <li><b>转折频率</b>：极点频率（第一个转折）<code>ω₁=1/(βT)</code>，零点频率（第二个转折）<code>ω₂=1/T</code>。</li>
 <li>低频增益为 1；<b>高频增益为 1/β</b>（衰减为原来的 1/β）；相对高频而言，低频增益是 β 倍。</li>
 <li><b>相角</b>：<code>φ(ω)=arctan(ωT)−arctan(ωβT)</code>，恒为负（滞后）；最大滞后角 <code>φ_m=arcsin［(β−1)/(β+1)］</code>，出现在 <code>ω_m=1/(T√β)</code>。</li>
@@ -103,7 +103,7 @@
 <li>所以“PI 控制器相当于<b>滞后</b>校正”，不是超前、比例或超前滞后校正。</li>
 </ul></div>
 <div class="tip-box"><div class="tb-title">易错提醒</div><ul>
-<li>滞后网络：<b>极点</b>在零点左侧（<code>−1/(βT)</code> 在 <code>−1/T</code> 左边），转折频率是 <code>1/(βT)</code> 与 <code>1/T</code>。</li>
+<li>滞后网络：<b>零点</b>在极点左侧（<code>−1/T</code> 在 <code>−1/(βT)</code> 左边），转折频率是 <code>1/(βT)</code> 与 <code>1/T</code>。</li>
 <li>滞后校正“低频增益提高 β 倍（或高频衰减为 1/β）”，不是提高带宽。</li>
 <li>滞后校正产生负相移，设计时要避免在截止频率处相角损失过大。</li>
 </ul></div>

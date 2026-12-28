@@ -342,7 +342,7 @@ theory=r'''
 </ul></div>
 <h3>2. 相位超前网络</h3>
 <div class="formula-card"><div class="fc-title">Gc(s) = (1+aTs)/(1+Ts)，a&gt;1；或带增益形式 aGc(s)</div><ul>
-<li>零点 <code>−1/(aT)</code> 在极点 <code>−1/T</code> 的<b>左侧</b>（a&gt;1）。低频增益 1（0 dB），高频增益 a（<code>20lg a</code> dB）→ 高频噪声被放大 a 倍。</li>
+<li>零点 <code>−1/(aT)</code>、极点 <code>−1/T</code>，因 a&gt;1 有 <code>−1/T &lt; −1/(aT)</code>，<b>极点 −1/T 在零点 −1/(aT) 的左侧</b>（零点更靠近原点）。低频增益 1（0 dB），高频增益 a（<code>20lg a</code> dB）→ 高频噪声被放大 a 倍。</li>
 <li>两个转折频率：<code>ω₁=1/(aT)</code>、<code>ω₂=1/T</code>；中心频率 <code>ω_m=1/(T√a)</code>；在 <code>ω_m</code> 处提供<b>最大超前角</b> <code>φ_m</code>，同时提供 <code>10lg a</code> dB 的幅值提升。</li>
 <li><b>最大超前角</b> <code>sinφ_m=(a−1)/(a+1)</code>，<code>φ_m=arcsin［(a−1)/(a+1)］</code>；反解 <code>a=(1+sinφ_m)/(1−sinφ_m)</code>。</li>
 <li><b>参数互求</b>：<code>ω_m=1/(T√a)</code> ⇔ <code>T=1/(ω_m√a)</code>；由转折频率：<code>T=1/ω₂</code>，<code>a=ω₂/ω₁</code>。</li>
@@ -371,7 +371,7 @@ theory=r'''
 </ul>
 <div class="tip-box"><div class="tb-title">易错提醒</div><ul>
 <li>a 的公式：<code>a=(1+sinφm)/(1−sinφm)</code>，不是 <code>(1−sin)/(1+sin)</code>。</li>
-<li>超前网络是<b>零点在极点左侧</b>，高频增益大（a 倍）；转折频率小的是零点 1/(aT)。</li>
+<li>超前网络是<b>极点在零点左侧</b>，高频增益大（a 倍）；转折频率小的是零点 1/(aT)。</li>
 <li>设计时 <code>φ_m</code> 要在所需相角基础上<b>加</b> 5°～12° 的补偿量，不是减。</li>
 </ul></div>
 '''),
@@ -382,7 +382,7 @@ theory=r'''
 <p class="kp-intro">拔高题对滞后校正的要求：会认参数、会求转折频率与相角、能说清“为什么能提高稳态精度/为什么截止频率减小”，并了解与超前校正的选用区别。</p>
 <h3>1. 相位滞后网络</h3>
 <div class="formula-card"><div class="fc-title">Gc(s) = (1+Ts)/(1+βTs)，β&gt;1（常采用带增益形式 βGc(s)）</div><ul>
-<li><b>零点</b> <code>−1/T</code>，<b>极点</b> <code>−1/(βT)</code>；<code>β&gt;1</code> ⇒ 极点在零点<b>左侧</b>，极点转折频率更低。</li>
+<li><b>零点</b> <code>−1/T</code>，<b>极点</b> <code>−1/(βT)</code>；<code>β&gt;1</code> ⇒ <code>−1/T &lt; −1/(βT)</code>，零点在极点<b>左侧</b>，极点转折频率更低。</li>
 <li><b>转折频率</b>：<code>ω₁=1/(βT)</code>（极点，第一个转折），<code>ω₂=1/T</code>（零点，第二个转折）；<code>ω₂/ω₁=β</code>。</li>
 <li><b>增益</b>：低频增益 1；高频增益 <code>1/β</code>（高频被衰减 β 倍，<code>−20lgβ</code> dB）；若取 <code>βGc(s)=β(1+Ts)/(1+βTs)</code>：低频增益 β（<code>20lgβ</code> dB），高频增益 1。</li>
 <li><b>相角</b>：<code>φ(ω)=arctan(ωT)−arctan(ωβT)&lt;0</code>（滞后）；<b>最大滞后角</b> <code>φ_m=arcsin［(β−1)/(β+1)］</code>，出现在 <code>ω_m=1/(T√β)</code>。</li>

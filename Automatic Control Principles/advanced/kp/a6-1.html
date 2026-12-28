@@ -74,7 +74,7 @@
 </ul></div>
 <h3>2. 相位超前网络</h3>
 <div class="formula-card"><div class="fc-title">Gc(s) = (1+aTs)/(1+Ts)，a&gt;1；或带增益形式 aGc(s)</div><ul>
-<li>零点 <code>−1/(aT)</code> 在极点 <code>−1/T</code> 的<b>左侧</b>（a&gt;1）。低频增益 1（0 dB），高频增益 a（<code>20lg a</code> dB）→ 高频噪声被放大 a 倍。</li>
+<li>零点 <code>−1/(aT)</code>、极点 <code>−1/T</code>，因 a&gt;1 有 <code>−1/T &lt; −1/(aT)</code>，<b>极点 −1/T 在零点 −1/(aT) 的左侧</b>（零点更靠近原点）。低频增益 1（0 dB），高频增益 a（<code>20lg a</code> dB）→ 高频噪声被放大 a 倍。</li>
 <li>两个转折频率：<code>ω₁=1/(aT)</code>、<code>ω₂=1/T</code>；中心频率 <code>ω_m=1/(T√a)</code>；在 <code>ω_m</code> 处提供<b>最大超前角</b> <code>φ_m</code>，同时提供 <code>10lg a</code> dB 的幅值提升。</li>
 <li><b>最大超前角</b> <code>sinφ_m=(a−1)/(a+1)</code>，<code>φ_m=arcsin［(a−1)/(a+1)］</code>；反解 <code>a=(1+sinφ_m)/(1−sinφ_m)</code>。</li>
 <li><b>参数互求</b>：<code>ω_m=1/(T√a)</code> ⇔ <code>T=1/(ω_m√a)</code>；由转折频率：<code>T=1/ω₂</code>，<code>a=ω₂/ω₁</code>。</li>
@@ -103,7 +103,7 @@
 </ul>
 <div class="tip-box"><div class="tb-title">易错提醒</div><ul>
 <li>a 的公式：<code>a=(1+sinφm)/(1−sinφm)</code>，不是 <code>(1−sin)/(1+sin)</code>。</li>
-<li>超前网络是<b>零点在极点左侧</b>，高频增益大（a 倍）；转折频率小的是零点 1/(aT)。</li>
+<li>超前网络是<b>极点在零点左侧</b>，高频增益大（a 倍）；转折频率小的是零点 1/(aT)。</li>
 <li>设计时 <code>φ_m</code> 要在所需相角基础上<b>加</b> 5°～12° 的补偿量，不是减。</li>
 </ul></div>
 

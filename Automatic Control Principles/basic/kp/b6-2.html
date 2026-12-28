@@ -79,7 +79,7 @@
 <h3>1. 传递函数与零极点位置</h3>
 <div class="formula-card"><div class="fc-title">无源/有源超前网络（本课程采用形式）</div><ul>
 <li><code>G_c(s) = (1 + aTs)/(1 + Ts)</code>，其中 <code>a&gt;1</code>，<code>T&gt;0</code>。</li>
-<li><b>零点</b> <code>−1/(aT)</code>，<b>极点</b> <code>−1/T</code>。因为 <code>a&gt;1</code>，所以 <code>1/(aT)&lt;1/T</code>，即<b>零点在极点的左侧</b>（更靠近负实轴无穷远处）——这是超前网络的结构特征。</li>
+<li><b>零点</b> <code>−1/(aT)</code>，<b>极点</b> <code>−1/T</code>。因为 <code>a&gt;1</code>，所以 <code>1/(aT)&lt;1/T</code>，即 <code>−1/T &lt; −1/(aT)</code>：<b>极点在零点左侧</b>（零点更靠近虚轴/原点，低频侧先由零点提供超前相角）——这是超前网络的结构特征，也是第 3 套第 5 题选 B 的依据。</li>
 <li>低频增益为 1（0 dB）；高频增益为 <code>a</code>（<code>20lg a</code> dB），即高频段增益是低频段的 a 倍。</li>
 </ul></div>
 <h3>2. 三个核心公式</h3>
@@ -103,7 +103,7 @@
 <li><b>不适用</b>：想要大幅提高稳态精度（它对低频增益和系统型别没有改善，需靠滞后校正或滞后-超前校正）。</li>
 </ul>
 <div class="tip-box"><div class="tb-title">易错提醒</div><ul>
-<li>超前网络是“零点在极点左边”；“极点在零点左边”是滞后网络。</li>
+<li>超前网络是“<b>极点</b>在零点左边”；“零点在极点左边”是滞后网络。</li>
 <li>超前校正放大的是<b>高频</b>增益 a 倍，不是低频增益；低频增益仍为 1。</li>
 <li>超前校正不适合用来“大幅减小稳态误差”。</li>
 </ul></div>
@@ -165,7 +165,7 @@
 <div class="q-row exp"><span class="lbl">【解析】</span>串联超前校正网络 <code>Gc=(1+aTs)/(1+Ts)（a&gt;1）</code> 的相频特性为正（超前），在截止频率附近<b>提供相位超前、提高相位裕量</b>，从而减小超调、改善动态性能，C 正确。A 提供的是相位超前不是滞后（滞后网络才滞后）；B 增大的是高频增益 a 倍，这不是它的“主要作用”；D 它提高而不是降低截止频率。</div>
 <div class="q-formula"><div class="qf-title">公式与计算方式</div><code>φm=arcsin[(a−1)/(a+1)]</code>，<code>ωm=1/(T√a)</code>，<code>γ=180°+φ(ωc)</code>。</div>
 </div></details></article>
-<article class="q-card" id="q-S3-05" data-qid="S3-05" data-type="单选题" data-answer="A" data-col="basic" data-src="模拟试卷（第3套）· 第5题" data-href="basic/kp/b6-2.html#q-S3-05">
+<article class="q-card" id="q-S3-05" data-qid="S3-05" data-type="单选题" data-answer="B" data-col="basic" data-src="模拟试卷（第3套）· 第5题" data-href="basic/kp/b6-2.html#q-S3-05">
 <div class="q-head"><span class="q-no">04</span><span class="q-type ">单选题</span>
 <span class="q-src">出处：模拟试卷（第3套）· 第5题</span></div>
 <div class="q-stem">超前校正网络的传递函数特征是（  ）。</div>
@@ -179,9 +179,9 @@
 <button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
 <button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
 <details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
-<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．零点在极点左侧</span></div>
-<div class="q-row exp"><span class="lbl">【解析】</span>超前网络 <code>Gc=(1+aTs)/(1+Ts)（a&gt;1）</code>：零点 <code>−1/(aT)</code>，极点 <code>−1/T</code>，因 a&gt;1 有 <code>1/(aT)&lt;1/T</code>，即<b>零点在极点左侧</b>，A 正确。极点在零点左侧是滞后网络的结构特征（B 错）；C、D 说只有极点或只有零点都不对，超前网络同时有一个零点和一个极点。</div>
-<div class="q-formula"><div class="qf-title">公式与计算方式</div>超前：零点 <code>−1/(aT)</code> ＜ 极点 <code>−1/T</code>；滞后：极点 <code>−1/(βT)</code> ＜ 零点 <code>−1/T</code>。</div>
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．极点在零点左侧</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前校正网络 <code>Gc(s)=(1+aTs)/(1+Ts)</code>（<code>a&gt;1</code>）的零点为 <code>−1/(aT)</code>、极点为 <code>−1/T</code>。因 <code>a&gt;1</code>，有 <code>1/(aT)&lt;1/T</code>，在 s 平面上 <code>−1/T &lt; −1/(aT)</code>，即<b>极点 −1/T 在零点 −1/(aT) 的左侧</b>（零点更靠近虚轴/原点），所以结构特征是<b>极点在零点左侧</b>，答案选 <b>B</b>（原卷答案为 A，此处订正为 B）。A“零点在极点左侧”是滞后网络的结构特征；C、D 错在超前网络同时有一个零点和一个极点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>超前：<code>零点 −1/(aT)</code>，<code>极点 −1/T</code>（<code>a&gt;1</code>），<code>−1/T &lt; −1/(aT)</code> ⇒ 极点在零点左侧；<code>φm=arcsin[(a−1)/(a+1)]</code>，<code>ωm=1/(T√a)</code>。滞后：零点 <code>−1/T</code>、极点 <code>−1/(βT)</code>，零点在极点左侧。</div>
 </div></details></article>
 <footer class="chapter-footer"><button type="button" class="mark-done" data-lesson="b6-2" aria-pressed="false">标记为已完成</button>
 <div class="pager">

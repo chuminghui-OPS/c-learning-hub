@@ -135,7 +135,7 @@
 <div class="q-row exp"><span class="lbl">【解析】</span>信号流图中<b>节点表示系统变量（信号）</b>，支路表示信号间的传递函数（增益），箭头表示传递方向，A 正确。B 误差信号只是诸多变量之一，不是节点的定义；C 传递函数标在支路上；D 反馈通道是结构概念，不是节点。</div>
 <div class="q-formula"><div class="qf-title">公式与计算方式</div>信号流图：节点=变量，支路=传递函数；梅森公式 <code>P=(1/Δ)ΣP<sub>k</sub>Δ<sub>k</sub></code>。</div>
 </div></details></article>
-<article class="t-q" id="tq-5" data-qid="S3-05" data-type="单选题" data-answer="A" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第5题" data-kp-title="">
+<article class="t-q" id="tq-5" data-qid="S3-05" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第5题" data-kp-title="">
 <div class="q-head"><span class="q-no">5</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第5题</span></div>
 <div class="q-stem">超前校正网络的传递函数特征是（  ）。</div>
 <div class="q-opts" role="group" aria-label="选项">
@@ -146,9 +146,9 @@
 </div>
 <div class="q-foot"><span class="q-fb" role="status"></span></div>
 <details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
-<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．零点在极点左侧</span></div>
-<div class="q-row exp"><span class="lbl">【解析】</span>超前网络 <code>Gc=(1+aTs)/(1+Ts)（a&gt;1）</code>：零点 <code>−1/(aT)</code>，极点 <code>−1/T</code>，因 a&gt;1 有 <code>1/(aT)&lt;1/T</code>，即<b>零点在极点左侧</b>，A 正确。极点在零点左侧是滞后网络的结构特征（B 错）；C、D 说只有极点或只有零点都不对，超前网络同时有一个零点和一个极点。</div>
-<div class="q-formula"><div class="qf-title">公式与计算方式</div>超前：零点 <code>−1/(aT)</code> ＜ 极点 <code>−1/T</code>；滞后：极点 <code>−1/(βT)</code> ＜ 零点 <code>−1/T</code>。</div>
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">B．极点在零点左侧</span></div>
+<div class="q-row exp"><span class="lbl">【解析】</span>超前校正网络 <code>Gc(s)=(1+aTs)/(1+Ts)</code>（<code>a&gt;1</code>）的零点为 <code>−1/(aT)</code>、极点为 <code>−1/T</code>。因 <code>a&gt;1</code>，有 <code>1/(aT)&lt;1/T</code>，在 s 平面上 <code>−1/T &lt; −1/(aT)</code>，即<b>极点 −1/T 在零点 −1/(aT) 的左侧</b>（零点更靠近虚轴/原点），所以结构特征是<b>极点在零点左侧</b>，答案选 <b>B</b>（原卷答案为 A，此处订正为 B）。A“零点在极点左侧”是滞后网络的结构特征；C、D 错在超前网络同时有一个零点和一个极点。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div>超前：<code>零点 −1/(aT)</code>，<code>极点 −1/T</code>（<code>a&gt;1</code>），<code>−1/T &lt; −1/(aT)</code> ⇒ 极点在零点左侧；<code>φm=arcsin[(a−1)/(a+1)]</code>，<code>ωm=1/(T√a)</code>。滞后：零点 <code>−1/T</code>、极点 <code>−1/(βT)</code>，零点在极点左侧。</div>
 </div></details></article>
 <article class="t-q" id="tq-6" data-qid="S3-06" data-type="单选题" data-answer="B" data-score="2" data-col="basic" data-src="模拟试卷（第3套）· 第6题" data-kp-title="">
 <div class="q-head"><span class="q-no">6</span><span class="q-type ">单选题</span><span class="q-no">2 分</span><span class="t-flag" hidden></span><span class="q-src">模拟试卷（第3套） 第6题</span></div>
