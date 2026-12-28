@@ -410,3 +410,13 @@ button.q-opt:hover:not(:disabled) { background: var(--accent-soft); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+/* 首页答案核对表 */
+.audit-wrap { overflow-x: auto; margin: 12px 0 18px; -webkit-overflow-scrolling: touch; }
+.audit-table { width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.6; }
+.audit-table th, .audit-table td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+.audit-table th { background: var(--q-surface); font-weight: 700; white-space: nowrap; }
+.audit-table td:first-child { white-space: nowrap; font-family: var(--mono); }
+.audit-table .old { color: var(--red); font-weight: 600; white-space: nowrap; }
+.audit-table .ok { color: var(--ok); font-weight: 700; white-space: nowrap; }
+.audit-warn { border-left: 4px solid var(--red); background: var(--red-bg); }
+.audit-warn .box-title { color: var(--red); }
