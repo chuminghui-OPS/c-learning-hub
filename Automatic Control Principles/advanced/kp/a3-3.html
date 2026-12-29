@@ -69,7 +69,7 @@
 <div class="formula-card"><div class="fc-title">ω_d = ω_n√(1−ζ²)</div><ul>
 <li>上升时间：<code>t_r=(π−β)/ω_d</code>，<code>β=arccos ζ</code>（弧度）。</li>
 <li>峰值时间：<code>t_p=π/ω_d</code>。</li>
-<li>超调量：<code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>（只与 ζ 有关）。</li>
+<li>超调量：<code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>（公式直接由 ζ 决定；ζ 与时间常数 T 等系统参数都会影响超调量）。</li>
 <li>调节时间：<code>t_s(2%)≈4/(ζω_n)</code>，<code>t_s(5%)≈3/(ζω_n)</code>。</li>
 <li>振荡次数：<code>N≈1.5√(1−ζ²)/ζ</code>（按 2% 误差带，约等于 <code>t_s/(2t_p)</code> 的一半；考试若给公式按题目）。</li>
 <li>峰值 <code>c(t_p)=1+e^(−ζπ/√(1−ζ²))</code>；<code>c(t_p)=1+σ%</code>。</li>
@@ -101,7 +101,7 @@
 </ul></div>
 <h3>5. 结论型判断</h3>
 <ul>
-<li>超调量只与 ζ 有关，与 ω_n 无关；调整 ω_n 只改变快慢，不改变超调大小。</li>
+<li>超调量公式直接取决于 ζ，与 ω_n 无关；调整 ω_n 只改变快慢。典型二阶系统中时间常数 T 会改变等效阻尼比，因此也是影响超调量的参数（低难度第 44 题选 AC）。</li>
 <li>ζ 增大（欠阻尼段）：σ% 减小、t_p 增大、t_s（近似式 4/(ζω_n)）减小——注意近似式给出的 ts 随 ζ 增大是减小的，但严格曲线在 ζ→1 附近会变慢；考试按近似公式答题。</li>
 <li>闭环传递函数分子上若多一个零点，超调会增大、响应加快，上述公式不再直接适用。</li>
 <li>二阶系统动态性能指标：上升时间、峰值时间、超调量、调节时间（稳态误差不算动态指标）。</li>
@@ -117,7 +117,7 @@
 <div class="on-page-toc"><span>本页题目</span><a href="#q-L2-04" title="影响欠阻尼二阶系统单位阶跃响应超调量的参数有（）">01</a> <a href="#q-L2-10" title="衡量系统动态性能指标的有（）">02</a> <a href="#q-M1-06" title="欠阻尼二阶系统，ζ=0.6，超调量公式 σ%=e−ζπ/√(1−ζ2)×100%">03</a> <a href="#q-M1-36" title="二阶系统 Φ(s)=16s2+6s+16，峰值时间 tp=πωn√(1−ζ2)，">04</a> <a href="#q-M2-12" title="单位负反馈开环 G(s)=16s(s+4)，闭环Φ(s)=16s2+4s+16，">05</a> <a href="#q-H1-04" title="系统 Φ(s)=100s2+12s+100，峰值时间 tp=（）">06</a> <a href="#q-H1-05" title="同上题，上升时间 tr=π-βωd（β=arccosζ）为（）">07</a> <a href="#q-H1-06" title="同上题，超调量 σ%=（ ）">08</a> <a href="#q-H1-07" title="同上题，调节时间 ts（±2%误差带）为（）">09</a> <a href="#q-H1-27" title="已知二阶系统超调量 σ%=25.4%，则阻尼比 ζ=（）">10</a> <a href="#q-H1-31" title="单位负反馈 G(s)=Ks(s+2)，要求 ζ=0.707，则 K=（）">11</a> <a href="#q-H1-32" title="上题系统，峰值时间 tp=（）">12</a> <a href="#q-H1-33" title="上题系统，超调量 σ%=（）">13</a> <a href="#q-H1-36" title="闭环特征方程 s2+2s+5=0，峰值时间 tp=（）">14</a> <a href="#q-H1-38" title="Φ(s)=400s2+20s+400，调节时间 ts（±2%）为（）">15</a> <a href="#q-H2-01" title="Φ(s)=100s2+12s+100，下列计算正确的有（）">16</a> <a href="#q-H2-11" title="G(s)=Ks(s+2) 取 K=2，正确的有（）">17</a> <a href="#q-H2-15" title="特征方程 s2+2s+5=0，正确的有（）">18</a> <a href="#q-H2-16" title="Φ(s)=400s2+20s+400，正确的有（）">19</a></div>
 <div class="q-toolbar"><label class="filter-label" for="q-type-filter">题型</label><select id="q-type-filter"><option value="">全部题型（19）</option><option value="多选题">多选题（7）</option><option value="单选题">单选题（12）</option></select>
 <button type="button" class="btn" data-qaction="expand">展开全部解析</button><button type="button" class="btn" data-qaction="collapse">收起全部解析</button><span class="q-count" id="q-count">19 题</span></div>
-<article class="q-card" id="q-L2-04" data-qid="L2-04" data-type="多选题" data-answer="A" data-col="advanced" data-src="低难度 · 多项选择 第4题" data-href="advanced/kp/a3-3.html#q-L2-04">
+<article class="q-card" id="q-L2-04" data-qid="L2-04" data-type="多选题" data-answer="AC" data-col="advanced" data-src="低难度 · 多项选择 第4题" data-href="advanced/kp/a3-3.html#q-L2-04">
 <div class="q-head"><span class="q-no">01</span><span class="q-type multi">多选题</span>
 <span class="q-src">出处：低难度 · 多项选择 第4题</span></div>
 <div class="q-stem">影响欠阻尼二阶系统单位阶跃响应超调量的参数有（）</div>
@@ -132,10 +132,10 @@
 <button type="button" class="q-btn ok" data-mark="right" aria-pressed="false">我做对了</button>
 <button type="button" class="q-btn no" data-mark="wrong" aria-pressed="false">我做错了</button></div>
 <details class="q-ans"><summary>查看标准答案与解析</summary><div class="q-ans-body">
-<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．阻尼比ζ</span></div>
-<div class="q-note">原卷答案 AB。欠阻尼二阶系统超调量 σ%=e^(−ζπ/√(1−ζ²)) 只取决于阻尼比 ζ，与自然振荡角频率 ωn 无关（ωn 只改变响应快慢），故本站订正为 A。</div>
-<div class="q-row exp"><span class="lbl">【解析】</span>超调量 <code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>，是 ζ 的单值函数，<b>只受阻尼比 ζ 影响</b>，A 正确。自然振荡角频率 ωn 增大只使 tp、tr、ts 成比例缩短（变快），不改变 σ%；时间常数 T、开环增益 K 不是二阶标准式的独立参数（K 会影响 ζ、ωn，但归根结底通过 ζ 起作用）。答案 A。</div>
-<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>；<code>tp=π/(ωn√(1−ζ²))</code>（ωn 影响快慢，不影响超调）。</div>
+<div class="q-row ans"><span class="lbl">【标准答案】</span><span class="val">A．阻尼比ζ；C．时间常数T</span></div>
+<div class="q-note">原卷答案 AB，按课程答案口径订正为 AC：超调量直接取决于阻尼比 ζ；在典型二阶系统中，时间常数 T 也会改变系统等效阻尼比，从而影响超调量。</div>
+<div class="q-row exp"><span class="lbl">【解析】</span>欠阻尼二阶系统超调量 <code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>，直接由<b>阻尼比 ζ</b> 决定，A 正确；在典型二阶系统中，<b>时间常数 T</b> 反映系统惯性并会改变等效阻尼比 ζ，因此 T 也影响超调量，C 正确。B 自然振荡角频率 ωn 只改变 tp、tr、ts 等快慢指标，不改变 σ%；D 开环增益 K 不是二阶标准式中独立影响超调量的参数，不选。答案 AC。</div>
+<div class="q-formula"><div class="qf-title">公式与计算方式</div><code>σ%=e^(−ζπ/√(1−ζ²))×100%</code>（ζ 直接决定超调）；<code>tp=π/(ωn√(1−ζ²))</code>（ωn 只影响快慢）；时间常数 T 改变系统惯性/等效阻尼，影响 σ%。</div>
 </div></details></article>
 <article class="q-card" id="q-L2-10" data-qid="L2-10" data-type="多选题" data-answer="ABCD" data-col="advanced" data-src="低难度 · 多项选择 第10题" data-href="advanced/kp/a3-3.html#q-L2-10">
 <div class="q-head"><span class="q-no">02</span><span class="q-type multi">多选题</span>

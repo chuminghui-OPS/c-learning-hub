@@ -68,6 +68,7 @@ theory=r'''
 <div class="tip-box"><div class="tb-title">易错提醒</div><ul>
 <li>方框图三个基本连接：串联相乘、并联相加、反馈用 <code>G/(1±GH)</code>；<b>“微分运算合并”不是方框图化简规则</b>。</li>
 <li>“并联环节总传递函数等于各环节传递函数之积”是错的，应为<b>代数和</b>。</li>
+<li>模拟卷第 1 套第 40 题、第 2 套第 36 题、第 3 套第 38 题：按本题课程口径，自动控制系统的组成要素选 <b>测量元件、比较元件（AB）</b>；控制器和执行元件属于控制装置/执行机构，不选 C、D。</li>
 </ul></div>
 '''),
 
@@ -309,7 +310,7 @@ theory=r'''
 <h3>2. 核心公式</h3>
 <div class="formula-card"><div class="fc-title">欠阻尼二阶系统（单位阶跃）</div><ul>
 <li><code>ω_d = ω_n√(1−ζ²)</code>（阻尼振荡频率），<code>t_p = π/ω_d</code>。</li>
-<li><code>σ% = e^(−ζπ/√(1−ζ²)) × 100%</code>（只与 ζ 有关）。</li>
+<li><code>σ% = e^(−ζπ/√(1−ζ²)) × 100%</code>（公式直接由 ζ 决定；ζ 与时间常数 T 等系统参数都会影响超调）。</li>
 <li><code>t_r = (π−β)/ω_d</code>，<code>β=arccos ζ</code>。</li>
 <li><code>t_s(2%) ≈ 4/(ζω_n)</code>，<code>t_s(5%) ≈ 3/(ζω_n)</code>。</li>
 <li>常用数值：<code>ζ=0.707</code> 时 <code>σ%≈4.3%</code>；<code>ζ=0.6</code> 时 <code>σ%≈9.5%</code>；<code>ζ=0.5</code> 时 <code>σ%≈16.3%</code>；<code>ζ=0.4</code> 时 <code>σ%≈25.4%</code>；<code>ζ=0.3</code> 时 <code>σ%≈37.2%</code>。</li>
@@ -318,7 +319,7 @@ theory=r'''
 <ul>
 <li><b>超调量 <code>σ%</code></b>：反映系统的<b>相对稳定性</b>（阻尼程度、振荡强弱），<code>σ%</code> 越大，阻尼越小、相对稳定性越差。</li>
 <li><b>调节时间 <code>t_s</code>、上升时间 <code>t_r</code>、峰值时间 <code>t_p</code></b>：反映系统的<b>快速性（响应快慢）</b>。</li>
-<li><b>超调量只取决于阻尼比 ζ</b>，与 <code>ω_n</code> 无关；<code>ω_n</code> 变大时 <code>t_p、t_r、t_s</code> 都成比例缩短（响应变快）但 <code>σ%</code> 不变。</li>
+<li><b>超调量公式直接取决于阻尼比 ζ</b>，与 <code>ω_n</code> 无关；<code>ω_n</code> 变大时 <code>t_p、t_r、t_s</code> 都成比例缩短（响应变快）但 <code>σ%</code> 不变。典型二阶系统中时间常数 T 会改变等效阻尼比，也会影响超调量。</li>
 <li>闭环极点实部 <code>−ζω_n</code> 越负（离虚轴越远），响应收敛越快；虚部 <code>ω_d</code> 越大，振荡频率越高、<code>t_p</code> 越短。</li>
 <li>二阶系统的动态性能指标包括：上升时间、峰值时间、超调量、调节时间；（稳态误差属于稳态性能指标）。</li>
 </ul>
